@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poorbaughs Full Proof Plan</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#101820;color:#f5f5f5;line-height:1.6}
+header{padding:48px 22px;text-align:center;background:linear-gradient(135deg,#142b25,#243d32)}
+header h1{font-size:36px;margin:0 0 12px}
+header p{font-size:17px;color:#d5e5da}
+nav{position:sticky;top:0;background:#17221e;padding:12px;text-align:center;z-index:5}
+nav a{color:#fff;margin:0 10px;text-decoration:none;font-size:14px}
+main{max-width:850px;margin:auto;padding:20px}
+section{background:#1b2924;padding:24px;border-radius:16px;margin:20px 0}
+h2{color:#a8d5b6;margin-top:0}
+.hero{text-align:center}
+.button{display:inline-block;background:#65b77d;color:#102016;padding:14px 24px;border-radius:10px;text-decoration:none;font-weight:bold;margin:10px 0}
+.button:hover{background:#83d69b}
+.price{font-size:30px;font-weight:bold}
+ul{padding-left:22px}
+.small{font-size:13px;color:#bdc9c1}
+footer{text-align:center;padding:30px;color:#b9c3bd}
+input[type=number]{width:100%;padding:12px;border-radius:8px;border:0;margin:7px 0 15px}
+.result{font-size:18px;font-weight:bold;color:#a8d5b6}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Poorbaughs Full Proof Plan</h1>
+<p>Build better habits. Make smarter choices. Create lasting progress.</p>
+<a class="button" href="#membership">Get Started</a>
+</header>
+
+<nav>
+<a href="#program">Program</a>
+<a href="#nutrition">Nutrition</a>
+<a href="#movement">Movement</a>
+<a href="#membership">Membership</a>
+</nav>
+
+<main>
+<section class="hero">
+<h2>Your journey starts here</h2>
+<p>A straightforward weight-management education program focused on practical nutrition, movement, consistency, and everyday habits.</p>
+</section>
+
+<section id="program">
+<h2>What You'll Get</h2>
+<ul>
+<li>Simple nutrition education</li>
+<li>Meal-planning guidance</li>
+<li>Beginner-friendly workout ideas</li>
+<li>Weekly progress and habit tracking</li>
+<li>A practical four-week starting roadmap</li>
+</ul>
+</section>
+
+<section id="nutrition">
+<h2>Nutrition Basics</h2>
+<p>Build meals around a balance of protein, vegetables and fruit, fiber-rich carbohydrates, and healthy fats.</p>
+<ul>
+<li>Choose water regularly.</li>
+<li>Include protein in your meals.</li>
+<li>Plan meals before you get hungry.</li>
+<li>Pay attention to portions without obsessing over them.</li>
+<li>Focus on consistency instead of perfection.</li>
+</ul>
+</section>
+
+<section id="movement">
+<h2>Beginner Movement Plan</h2>
+<p>Start at a comfortable level and adjust to your abilities.</p>
+<ul>
+<li>Walk for 10–20 minutes at a comfortable pace.</li>
+<li>Try chair squats or bodyweight squats.</li>
+<li>Try wall push-ups.</li>
+<li>Stretch gently after activity.</li>
+<li>Allow recovery time between harder workouts.</li>
+</ul>
+<p>Stop if you experience pain, dizziness, or unusual shortness of breath.</p>
+</section>
+
+<section>
+<h2>Your Four-Week Roadmap</h2>
+<h3>Week 1 — Build your foundation</h3>
+<p>Track your habits, drink water, and establish a realistic routine.</p>
+<h3>Week 2 — Improve your meals</h3>
+<p>Practice balanced meals and plan ahead.</p>
+<h3>Week 3 — Build consistency</h3>
+<p>Find movement you enjoy and gradually build your routine.</p>
+<h3>Week 4 — Review your progress</h3>
+<p>Look at your habits, celebrate improvements, and set your next goals.</p>
+</section>
+
+<section>
+<h2>Daily Habit Tracker</h2>
+<p>Check off the habits you complete each day.</p>
+<label><input type="checkbox"> Drank enough water</label><br>
+<label><input type="checkbox"> Ate balanced meals</label><br>
+<label><input type="checkbox"> Got some movement</label><br>
+<label><input type="checkbox"> Got adequate rest</label><br>
+<label><input type="checkbox"> Made time for myself</label>
+</section>
+
+<section>
+<h2>Calorie Needs Estimator</h2>
+<p>This rough estimate is for general education, not a medical prescription.</p>
+<label>Age</label>
+<input type="number" id="age" min="18" max="100" placeholder="Your age">
+<label>Height in centimeters</label>
+<input type="number" id="height" placeholder="Example: 175">
+<label>Weight in kilograms</label>
+<input type="number" id="weight" placeholder="Example: 85">
+<label>Activity level</label>
+<select id="activity" style="width:100%;padding:12px;border-radius:8px">
+<option value="1.2">Mostly sitting</option>
+<option value="1.375">Light activity</option>
+<option value="1.55">Moderate activity</option>
+<option value="1.725">Very active</option>
+</select>
+<button class="button" onclick="estimate()">Estimate maintenance calories</button>
+<p class="result" id="result"></p>
+</section>
+
+<section id="membership" class="hero">
+<h2>Become a Member</h2>
+<p>Get access to the Poorbaughs weight-loss education program.</p>
+<div class="price">$1.99/month</div>
+<p><strong>First 30 days free.</strong> Then $1.99 per month. Cancel anytime through PayPal.</p>
+<a class="button" href="https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=P-60V162577E767543YNMRRDJA">Subscribe with PayPal</a>
+<p class="small">PayPal handles subscription checkout and billing. Review the terms shown by PayPal before subscribing.</p>
+</section>
+
+<section>
+<h2>Important Health Information</h2>
+<p>This website provides general educational information only. It does not provide medical advice, diagnosis, or treatment. Weight-management needs differ from person to person. Speak with a qualified healthcare professional before making significant dietary or exercise changes.</p>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Poorbaughs Full Proof Plan</p>
+<p>Educational resources for healthier everyday habits.</p>
+</footer>
+
+<script>
+function estimate(){
+ const age=Number(document.getElementById('age').value);
+ const height=Number(document.getElementById('height').value);
+ const weight=Number(document.getElementById('weight').value);
+ const activity=Number(document.getElementById('activity').value);
+ const result=document.getElementById('result');
+ if(!age||!height||!weight||age<18||height<100||weight<30){
+ result.textContent="Please enter valid adult measurements.";
+ return;
+ }
+ const bmr=10*weight+6.25*height-5*age-78;
+ const maintenance=Math.round(bmr*activity);
+ result.textContent="Estimated maintenance: "+maintenance+" calories/day. This is a rough estimate, not a prescribed target.";
+}
+</script>
+</body>
+</html>
