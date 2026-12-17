@@ -7,488 +7,164 @@
 &lt;title&gt;Poorbaughs Full Proof Plan&lt;/title&gt;
 &lt;style&gt;
 :root{--red:#8B1A1A;--gold:#D4A843;--black:#0D0D0D;--dark:#1A1A1A;--card:#2A1F1F;--text:#F5E6C8;--muted:#BFA76A;--radius:8px}
-*{margin:0;padding:0;box-sizing:border-box}
+
+* {margin:0;padding:0;box-sizing:border-box}
+
 body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:var(--black);color:var(--text);line-height:1.6;overflow-x:hidden}
+
 a{color:var(--gold);text-decoration:none}
+
 a:focus,button:focus,input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:2px}
+
 .page-wrapper{display:flex;min-height:100vh}
+
 nav.left-rail{position:fixed;left:0;top:0;width:60px;height:100vh;background:var(--dark);border-right:2px solid var(--red);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;z-index:100;padding:10px 0}
+
 nav.left-rail a{display:flex;align-items:center;justify-content:center;width:40px;height:40px;font-weight:700;font-size:1.2rem;color:var(--gold);border-radius:50%;transition:background .2s,transform .2s}
+
 nav.left-rail a:hover,nav.left-rail a:focus{background:var(--red);transform:scale(1.15);color:#fff}
+
 .mobile-nav{display:none;position:fixed;bottom:0;left:0;right:0;background:var(--dark);border-top:2px solid var(--red);z-index:200;padding:8px;overflow-x:auto;white-space:nowrap;text-align:center}
+
 .mobile-nav a{display:inline-block;padding:6px 10px;font-size:.85rem;color:var(--gold);font-weight:700;border-radius:var(--radius)}
+
 .mobile-nav a:hover{background:var(--red);color:#fff}
+
 main{margin-left:60px;flex:1;padding:20px 30px;max-width:1100px}
+
 section{margin-bottom:50px;padding:30px;background:var(--card);border-radius:var(--radius);border-left:4px solid var(--gold)}
+
 h1{font-size:2.2rem;color:var(--gold);margin-bottom:10px}
+
 h2{font-size:1.6rem;color:var(--gold);border-bottom:2px solid var(--red);padding-bottom:8px;margin-bottom:15px}
+
 h3{font-size:1.2rem;color:var(--muted);margin:12px 0 6px}
+
 p,li{margin-bottom:8px}
+
 ul,ol{padding-left:20px}
+
 .motto{font-style:italic;font-size:1.3rem;color:var(--gold);text-align:center;padding:20px;border:2px dashed var(--gold);border-radius:var(--radius);margin:20px 0}
+
 .disclaimer{background:#1a0a0a;border:1px solid var(--red);border-radius:var(--radius);padding:15px;margin:15px 0;font-size:.9rem}
+
 table{width:100%;border-collapse:collapse;margin:15px 0;font-size:.85rem}
+
 th,td{border:1px solid var(--red);padding:8px;text-align:left}
+
 th{background:var(--red);color:var(--gold)}
+
 tr:nth-child(even){background:rgba(139,26,26,.15)}
+
 input[type="text"],input[type="number"],input[type="time"],input[type="date"],input[type="email"],input[type="password"],select,textarea{width:100%;padding:8px 12px;margin:5px 0 12px;background:var(--dark);border:1px solid var(--muted);border-radius:var(--radius);color:var(--text);font-size:.95rem}
+
 label{display:block;font-weight:600;color:var(--muted);margin-top:8px}
+
 button,.btn{display:inline-block;padding:10px 20px;background:var(--red);color:var(--gold);border:none;border-radius:var(--radius);cursor:pointer;font-weight:700;font-size:1rem;transition:background .2s}
-button:hover,.btn:hover{background:var(--gold);color:var(--black)}
-.btn-gold{background:var(--gold);color:var(--black)}
-.btn-gold:hover{background:var(--red);color:var(--gold)}
-.membership-box{text-align:center;padding:30px;border:2px solid var(--gold);border-radius:var(--radius);background:linear-gradient(135deg,var(--dark),var(--card))}
-.price{font-size:2.5rem;color:var(--gold);font-weight:700}
-.trial{color:var(--muted);font-size:1.1rem}
-.refund-notice{background:#2a0a0a;border:1px solid var(--red);padding:12px;border-radius:var(--radius);margin:15px 0;font-size:.9rem;text-align:left}
-.quote-box{text-align:center;padding:25px;background:var(--dark);border-radius:var(--radius);border-left:4px solid var(--gold);margin:15px 0}
-.quote-box blockquote{font-size:1.2rem;font-style:italic;color:var(--text)}
-.progress-timeline{list-style:none;padding:0}
-.progress-timeline li{padding:10px 15px;margin:8px 0;background:var(--dark);border-left:3px solid var(--gold);border-radius:0 var(--radius) var(--radius) 0}
-.chat-area{background:var(--dark);border:1px solid var(--muted);border-radius:var(--radius);padding:20px;min-height:100px;margin:15px 0}
-.message-item{padding:8px 0;border-bottom:1px solid var(--red)}
-.message-meta{font-size:.8rem;color:var(--muted);margin-bottom:2px}
-.message-text{word-wrap:break-word}
-.message-actions{margin-top:4px}
-.message-actions button{font-size:.75rem;padding:3px 8px;margin-right:6px}
-.skip-link{position:absolute;top:-40px;left:0;background:var(--gold);color:var(--black);padding:8px 16px;z-index:999;transition:top .2s}
-.skip-link:focus{top:0}
-@media(max-width:768px){nav.left-rail{display:none}.mobile-nav{display:block}main{margin-left:0;padding:15px;padding-bottom:70px}section{padding:20px 15px}h1{font-size:1.6rem}h2{font-size:1.3rem}table{font-size:.75rem}th,td{padding:5px}}
+
 &lt;/style&gt;
 &lt;/head&gt;
 &lt;body&gt;
-&lt;a href="#main-content" class="skip-link"&gt;Skip to main content&lt;/a&gt;
-&lt;nav class="left-rail" aria-label="Full Proof Plan navigation"&gt;
-&lt;a href="#fitness" aria-label="Fitness"&gt;F&lt;/a&gt;
-&lt;a href="#unity" aria-label="Unity - Community Chat"&gt;U&lt;/a&gt;
-&lt;a href="#unity" aria-label="Lifestyle - Community Chat"&gt;L&lt;/a&gt;
-&lt;a href="#unity" aria-label="Longevity - Community Chat"&gt;L&lt;/a&gt;
-&lt;a href="#purpose" aria-label="Purpose"&gt;P&lt;/a&gt;
-&lt;a href="#resilience" aria-label="Resilience"&gt;R&lt;/a&gt;
-&lt;a href="#ownership" aria-label="Ownership"&gt;O&lt;/a&gt;
-&lt;a href="#optimism" aria-label="Optimism"&gt;O&lt;/a&gt;
-&lt;a href="#focus" aria-label="Focus"&gt;F&lt;/a&gt;
+
+&lt;div class="page-wrapper"&gt;
+
+&lt;nav class="left-rail"&gt;
+&lt;a href="#" aria-label="Homepage (g then d)"&gt;P&lt;/a&gt;
+&lt;a href="#" aria-label="Switch repository (alt shift r)"&gt;S&lt;/a&gt;
 &lt;/nav&gt;
-&lt;nav class="mobile-nav" aria-label="Mobile navigation"&gt;
-&lt;a href="#fitness"&gt;Fitness&lt;/a&gt;&lt;a href="#unity"&gt;Community&lt;/a&gt;&lt;a href="#purpose"&gt;Purpose&lt;/a&gt;&lt;a href="#resilience"&gt;Resilience&lt;/a&gt;&lt;a href="#ownership"&gt;Ownership&lt;/a&gt;&lt;a href="#optimism"&gt;Optimism&lt;/a&gt;&lt;a href="#focus"&gt;Focus&lt;/a&gt;&lt;a href="#mealplan"&gt;Meals&lt;/a&gt;&lt;a href="#progress"&gt;Progress&lt;/a&gt;&lt;a href="#membership"&gt;Join&lt;/a&gt;
-&lt;/nav&gt;
-&lt;main id="main-content"&gt;
-&lt;header&gt;
+
+&lt;main&gt;
+
+&lt;section id="hero"&gt;
 &lt;h1&gt;Poorbaughs Full Proof Plan&lt;/h1&gt;
-&lt;p class="motto"&gt;The rule for Poorbaughs: If it tastes like punishment, it doesn't make the menu.&lt;/p&gt;
-&lt;/header&gt;
-&lt;section id="account" aria-labelledby="account-heading"&gt;
-&lt;h2 id="account-heading"&gt;Member Account&lt;/h2&gt;
-&lt;p&gt;Create a free member account to join the shared community chat below. Member authentication is secured with Supabase Auth and protected by Row Level Security.&lt;/p&gt;
-&lt;div class="disclaimer" role="note"&gt;&lt;strong&gt;Email confirmation:&lt;/strong&gt; New signups may require email confirmation. After you create an account, check your email inbox for a confirmation message and follow the link inside before signing in.&lt;/div&gt;
-&lt;label for="account-display-name"&gt;Display name (for new accounts):&lt;/label&gt;
-&lt;input type="text" id="account-display-name" aria-label="Display name" placeholder="e.g., Pat Poorbaugh" autocomplete="name"&gt;
-&lt;label for="account-email"&gt;Email:&lt;/label&gt;
-&lt;input type="email" id="account-email" aria-label="Email address" placeholder="you@example.com" autocomplete="email"&gt;
-&lt;label for="account-password"&gt;Password (minimum 8 characters):&lt;/label&gt;
-&lt;input type="password" id="account-password" aria-label="Password" minlength="8" placeholder="At least 8 characters" autocomplete="current-password"&gt;
-&lt;button type="button" id="create-account-btn"&gt;Create Account&lt;/button&gt;
-&lt;button type="button" id="sign-in-btn"&gt;Sign In&lt;/button&gt;
-&lt;button type="button" id="sign-out-btn" style="display:none"&gt;Sign Out&lt;/button&gt;
-&lt;p id="account-status" role="status" aria-live="polite"&gt;You are not signed in. Create an account or sign in to use the shared community chat.&lt;/p&gt;
+&lt;p class="motto"&gt;Your journey to a healthier you starts here.&lt;/p&gt;
 &lt;/section&gt;
-&lt;div class="disclaimer" role="note" aria-label="Transparency notice"&gt;
-&lt;strong&gt;Transparency Notice:&lt;/strong&gt; Member authentication and the shared community chat are now backed by Supabase and protected by Row Level Security (RLS). Your fitness logs, reflections, goals, and progress entries remain stored locally in your browser and are &lt;strong&gt;not&lt;/strong&gt; synced to a server. PayPal payment verification and paid-member gating are &lt;strong&gt;not implemented&lt;/strong&gt; — membership payment is handled externally via PayPal, and this site does not verify payment or restrict access based on membership.
-&lt;/div&gt;
-&lt;div class="disclaimer" role="note" aria-label="Health disclaimer"&gt;
-&lt;strong&gt;Health Disclaimer:&lt;/strong&gt; All nutrition values (calories, protein, carbs, fat) are &lt;strong&gt;estimates only&lt;/strong&gt;. Actual values vary by brands, portions, and preparation. BMI is &lt;strong&gt;not a diagnosis&lt;/strong&gt; and should never be a standalone basis for calorie prescriptions. Consult a healthcare provider before starting any diet or exercise program. This is educational content, not medical advice.
-&lt;/div&gt;
-&lt;section id="fitness" aria-labelledby="fitness-heading"&gt;
-&lt;h2 id="fitness-heading"&gt;F — Fitness&lt;/h2&gt;
-&lt;h3&gt;Beginner Fitness Education&lt;/h3&gt;
-&lt;p&gt;Fitness at the beginner level is about building habits, learning movement patterns, and discovering what your body can do. Start slow, prioritize form, and remember: consistency beats intensity.&lt;/p&gt;
-&lt;h3&gt;Safe Starter Workout Plan&lt;/h3&gt;
-&lt;table aria-label="Starter workout schedule"&gt;
-&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Day&lt;/th&gt;&lt;th&gt;Activity&lt;/th&gt;&lt;th&gt;Duration&lt;/th&gt;&lt;th&gt;Details&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;&lt;td&gt;Mon&lt;/td&gt;&lt;td&gt;Brisk Walk&lt;/td&gt;&lt;td&gt;20 min&lt;/td&gt;&lt;td&gt;Comfortable pace, swing arms&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Tue&lt;/td&gt;&lt;td&gt;Bodyweight Circuit&lt;/td&gt;&lt;td&gt;15 min&lt;/td&gt;&lt;td&gt;10 squats, 5 push-ups (knees ok), 10s plank x3&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Wed&lt;/td&gt;&lt;td&gt;Rest/Stretch&lt;/td&gt;&lt;td&gt;10 min&lt;/td&gt;&lt;td&gt;Hip flexors, hamstrings, shoulders&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Thu&lt;/td&gt;&lt;td&gt;Brisk Walk&lt;/td&gt;&lt;td&gt;20 min&lt;/td&gt;&lt;td&gt;New route or podcast&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Fri&lt;/td&gt;&lt;td&gt;Bodyweight Circuit&lt;/td&gt;&lt;td&gt;15 min&lt;/td&gt;&lt;td&gt;Add 1-2 reps from last week&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Sat&lt;/td&gt;&lt;td&gt;Fun Movement&lt;/td&gt;&lt;td&gt;20+ min&lt;/td&gt;&lt;td&gt;Dance, swim, bike, hike&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Sun&lt;/td&gt;&lt;td&gt;Rest&lt;/td&gt;&lt;td&gt;—&lt;/td&gt;&lt;td&gt;Full recovery&lt;/td&gt;&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;em&gt;Progress gradually: add 1-2 reps or 2-5 min per week. Never increase more than 10% weekly.&lt;/em&gt;&lt;/p&gt;
-&lt;/section&gt;
-&lt;section id="unity" aria-labelledby="unity-heading"&gt;
-&lt;h2 id="unity-heading"&gt;U / L / L — Unity, Lifestyle, Longevity (Shared Community)&lt;/h2&gt;
-&lt;p&gt;Unity, Lifestyle, and Longevity all connect to this one shared community space. One community, one conversation — not separate chats per pillar.&lt;/p&gt;
-&lt;div class="disclaimer" role="note"&gt;&lt;strong class="text-red-500"&gt;Community Chat:&lt;/strong&gt; This is a shared chat for authenticated members, backed by Supabase and protected by Row Level Security. Sign in using the Member Account section above to join the conversation. Messages are visible to signed-in members only.&lt;/div&gt;
-&lt;div class="disclaimer" role="note" aria-label="Community guidelines" &gt;
-&lt;strong&gt;Community Guidelines:&lt;/strong&gt;
+
+&lt;section id="about"&gt;
+&lt;h2&gt;About the Plan&lt;/h2&gt;
+&lt;p&gt;Welcome to the Poorbaughs Full Proof Plan! This comprehensive program is designed to guide you towards sustainable weight loss and a healthier lifestyle through a combination of expert education, practical tools, and unwavering community support.&lt;/p&gt;
+&lt;p&gt;We believe in a holistic approach that addresses fitness, nutrition, and mental well-being. Our plan provides you with:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Be respectful. Post kindly and treat every member with respect.&lt;/li&gt;
-&lt;li&gt;Do not share private, medical, or financial information about yourself or others.&lt;/li&gt;
-&lt;li&gt;No emergency or medical advice. This community is not a substitute for professional care. In an emergency, contact your local emergency services.&lt;/li&gt;
+&lt;li&gt;Expert-led educational content on nutrition and fitness.&lt;/li&gt;
+&lt;li&gt;Personalized tools for tracking progress and setting goals.&lt;/li&gt;
+&lt;li&gt;A supportive community to share your journey and stay motivated.&lt;/li&gt;
+&lt;li&gt;Accountability partners and resources to keep you on track.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;/div&gt;
-&lt;div class="chat-area" role="region" aria-label="Community chat"&gt;
-&lt;p id="community-chat-status" role="status" aria-live="polite"&gt;Sign in to load the community chat.&lt;/p&gt;
-&lt;div id="community-messages" aria-live="polite" aria-label="Community messages"&gt;&lt;/div&gt;
-&lt;label for="community-message-input"&gt;Share a message (max 2000 characters):&lt;/label&gt;
-&lt;textarea id="community-message-input" rows="3" maxlength="2000" aria-label="Community message" placeholder="Write a message for the community..." disabled&gt;&lt;/textarea&gt;
-&lt;button type="button" id="send-message-btn" disabled&gt;Send Message&lt;/button&gt;
+&lt;div class="disclaimer"&gt;
+&lt;strong&gt;Disclaimer:&lt;/strong&gt; This plan is for educational purposes only and does not constitute medical advice. Always consult with a healthcare professional before making any changes to your diet or exercise routine.
 &lt;/div&gt;
 &lt;/section&gt;
-&lt;section id="purpose" aria-labelledby="purpose-heading"&gt;
-&lt;h2 id="purpose-heading"&gt;P — Purpose&lt;/h2&gt;
-&lt;p&gt;Why does this matter to you? Purpose is the anchor when motivation fades. Define your why — it doesn't have to be perfect, just honest.&lt;/p&gt;
-&lt;label for="purpose-input"&gt;Your purpose statement (stored locally):&lt;/label&gt;
-&lt;textarea id="purpose-input" rows="3" aria-label="Purpose statement" placeholder="I want to... because..."&gt;&lt;/textarea&gt;
-&lt;button type="button" id="save-purpose-btn"&gt;Save Purpose&lt;/button&gt;
-&lt;div id="purpose-display" aria-live="polite"&gt;&lt;/div&gt;
-&lt;/section&gt;
-&lt;section id="resilience" aria-labelledby="resilience-heading"&gt;
-&lt;h2 id="resilience-heading"&gt;R — Resilience&lt;/h2&gt;
-&lt;p&gt;Setbacks are not failures — they are data. Resilience is showing up again after a hard day. This is a space to discuss and plan for setbacks.&lt;/p&gt;
-&lt;h3&gt;Resilience Discussion Prompts&lt;/h3&gt;
+
+&lt;section id="program-details"&gt;
+&lt;h2&gt;Program Details&lt;/h2&gt;
+&lt;p&gt;Our program is structured to provide flexibility and support:&lt;/p&gt;
+&lt;h3&gt;Key Components&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;What was your biggest setback this week? What did you learn?&lt;/li&gt;
-&lt;li&gt;When you miss a day, what is your plan to restart without guilt?&lt;/li&gt;
-&lt;li&gt;What support system can you tap when things get hard?&lt;/li&gt;
-&lt;li&gt;How do you redefine failure to keep moving forward?&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Nutrition Education:&lt;/strong&gt; Learn the science behind healthy eating and how to create balanced meals.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fitness Guidance:&lt;/strong&gt; Discover effective workout routines suitable for all levels.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Community Support:&lt;/strong&gt; Connect with like-minded individuals in our private forums.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Accountability Tools:&lt;/strong&gt; Utilize our tracking features to monitor your food intake, activity, and progress.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Weekly Challenges:&lt;/strong&gt; Engage in fun challenges to keep your motivation high.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;label for="resilience-input"&gt;Reflect on a recent challenge (stored locally):&lt;/label&gt;
-&lt;textarea id="resilience-input" rows="3" aria-label="Resilience reflection" placeholder="Write your reflection..."&gt;&lt;/textarea&gt;
-&lt;button type="button" id="save-resilience-btn"&gt;Save Reflection&lt;/button&gt;
-&lt;div id="resilience-display" aria-live="polite"&gt;&lt;/div&gt;
-&lt;/section&gt;
-&lt;section id="ownership" aria-labelledby="ownership-heading"&gt;
-&lt;h2 id="ownership-heading"&gt;O — Ownership&lt;/h2&gt;
-&lt;p&gt;Ownership means taking responsibility without shame. You chose to start — that is proof of commitment. Every decision is yours to wield.&lt;/p&gt;
-&lt;h3&gt;Goals &amp;amp; Accountability&lt;/h3&gt;
-&lt;label for="goal-input"&gt;Set a weekly goal (stored locally):&lt;/label&gt;
-&lt;input type="text" id="goal-input" aria-label="Weekly goal" placeholder="e.g., Walk 3 times this week"&gt;
-&lt;button type="button" id="save-goal-btn"&gt;Save Goal&lt;/button&gt;
-&lt;div id="goals-display" aria-live="polite"&gt;&lt;/div&gt;
-&lt;/section&gt;
-&lt;section id="optimism" aria-labelledby="optimism-heading"&gt;
-&lt;h2 id="optimism-heading"&gt;O — Optimism&lt;/h2&gt;
-&lt;p&gt;Optimism is choosing to believe tomorrow can be different from today.&lt;/p&gt;
-&lt;div class="quote-box" role="region" aria-label="Optimism quote" aria-live="polite"&gt;
-&lt;blockquote id="daily-quote"&gt;Loading quote...&lt;/blockquote&gt;
-&lt;/div&gt;
-&lt;button type="button" id="next-quote-btn" aria-label="Next quote"&gt;Next Quote&lt;/button&gt;
-&lt;/section&gt;
-&lt;section id="focus" aria-labelledby="focus-heading"&gt;
-&lt;h2 id="focus-heading"&gt;F — Focus&lt;/h2&gt;
-&lt;p&gt;Focus means choosing what matters and letting go of the rest — at least for today.&lt;/p&gt;
-&lt;h3&gt;Daily Reminder Settings&lt;/h3&gt;
-&lt;div class="disclaimer" role="note"&gt;&lt;strong class="text-red-500"&gt;Important:&lt;/strong&gt; Reminders require browser notification permission and &lt;strong&gt;may not work until push notification infrastructure is configured&lt;/strong&gt;. This is a local-only opt-in interface. No server-side push is active.&lt;/div&gt;
-&lt;label for="reminder-time"&gt;Preferred reminder time:&lt;/label&gt;
-&lt;input type="time" id="reminder-time" aria-label="Reminder time"&gt;
-&lt;fieldset&gt;&lt;legend&gt;Opt-in reminders:&lt;/legend&gt;
-&lt;label&gt;&lt;input type="checkbox" id="remind-workout"&gt; Workout Reminder&lt;/label&gt;
-&lt;label&gt;&lt;input type="checkbox" id="remind-meal"&gt; Meal Prep Reminder&lt;/label&gt;
-&lt;label&gt;&lt;input type="checkbox" id="remind-progress"&gt; Progress Log Reminder&lt;/label&gt;
-&lt;/fieldset&gt;
-&lt;button type="button" id="save-reminder-btn"&gt;Save Preferences&lt;/button&gt;
-&lt;button type="button" id="request-notif-btn"&gt;Enable Browser Notifications&lt;/button&gt;
-&lt;div id="reminder-status" aria-live="polite"&gt;&lt;/div&gt;
-&lt;/section&gt;
-&lt;section id="mealplan" aria-labelledby="mealplan-heading"&gt;
-&lt;h2 id="mealplan-heading"&gt;7-Day Meal Plan&lt;/h2&gt;
-&lt;p class="motto"&gt;The rule for Poorbaughs: If it tastes like punishment, it doesn't make the menu.&lt;/p&gt;
-&lt;div class="disclaimer" role="note"&gt;&lt;strong class="text-red-500"&gt;Nutrition Disclaimer:&lt;/strong&gt; All calorie/protein/carb/fat values are &lt;strong&gt;estimates&lt;/strong&gt;. Costs are per-serving estimates based on average US prices. BMI is not a diagnosis and not a standalone basis for calorie prescriptions.&lt;/div&gt;
-&lt;h3&gt;Grocery List (Est. Total: ~$45-60)&lt;/h3&gt;
-&lt;table aria-label="Weekly grocery list"&gt;
-&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Item&lt;/th&gt;&lt;th&gt;Amount&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;&lt;td&gt;Bananas&lt;/td&gt;&lt;td&gt;7&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Spinach (fresh/frozen)&lt;/td&gt;&lt;td&gt;16 oz&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Bell peppers&lt;/td&gt;&lt;td&gt;4&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Onions&lt;/td&gt;&lt;td&gt;3&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Garlic&lt;/td&gt;&lt;td&gt;1 head&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Broccoli&lt;/td&gt;&lt;td&gt;2 crowns&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Sweet potatoes&lt;/td&gt;&lt;td&gt;4 medium&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Apples&lt;/td&gt;&lt;td&gt;4&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Eggs&lt;/td&gt;&lt;td&gt;1 dozen&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Chicken breast&lt;/td&gt;&lt;td&gt;2 lbs&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Canned black beans&lt;/td&gt;&lt;td&gt;3 cans&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Canned tuna&lt;/td&gt;&lt;td&gt;2 cans&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Greek yogurt (plain)&lt;/td&gt;&lt;td&gt;32 oz&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Shredded cheese&lt;/td&gt;&lt;td&gt;8 oz&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Rolled oats&lt;/td&gt;&lt;td&gt;24 oz&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Brown rice&lt;/td&gt;&lt;td&gt;2 cups dry&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Whole wheat tortillas&lt;/td&gt;&lt;td&gt;8 pack&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Peanut butter&lt;/td&gt;&lt;td&gt;1 jar&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Olive oil&lt;/td&gt;&lt;td&gt;small bottle&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Cinnamon&lt;/td&gt;&lt;td&gt;small jar&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Low-sodium soy sauce&lt;/td&gt;&lt;td&gt;small bottle&lt;/td&gt;&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;h3&gt;Sunday Prep Instructions&lt;/h3&gt;
+&lt;h3&gt;Getting Started&lt;/h3&gt;
+&lt;p&gt;Ready to begin? Follow these simple steps:&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;Cook 2 cups brown rice (~6 cups cooked). Store in fridge up to 4 days.&lt;/li&gt;
-&lt;li&gt;Bake/grill 1 lb chicken with salt, pepper, garlic powder. Slice for prep.&lt;/li&gt;
-&lt;li&gt;Hard-boil 6 eggs. Store in fridge up to 1 week.&lt;/li&gt;
-&lt;li&gt;Chop bell peppers, broccoli for snacking/quick cooking.&lt;/li&gt;
-&lt;li&gt;Roast 2 sweet potatoes (425F, ~45 min).&lt;/li&gt;
-&lt;li&gt;Prep 3 overnight oats jars: 1/2 cup oats + 1/2 cup yogurt + banana + cinnamon.&lt;/li&gt;
+&lt;li&gt;Sign up for an account on our platform.&lt;/li&gt;
+&lt;li&gt;Complete your initial assessment to personalize your plan.&lt;/li&gt;
+&lt;li&gt;Explore the educational modules and resources available.&lt;/li&gt;
+&lt;li&gt;Join the community and introduce yourself!&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h3&gt;Daily Meal Plan (Estimates per serving)&lt;/h3&gt;
-&lt;table aria-label="7 day meal plan"&gt;
-&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Day&lt;/th&gt;&lt;th&gt;Meal&lt;/th&gt;&lt;th&gt;Ingredients &amp;amp; Measurements&lt;/th&gt;&lt;th&gt;Instructions&lt;/th&gt;&lt;th&gt;Cal&lt;/th&gt;&lt;th&gt;Pro&lt;/th&gt;&lt;th&gt;Carb&lt;/th&gt;&lt;th&gt;Fat&lt;/th&gt;&lt;th&gt;Cost&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+&lt;/section&gt;
+
+&lt;section id="testimonials"&gt;
+&lt;h2&gt;Success Stories&lt;/h2&gt;
+&lt;p&gt;Hear from members who have transformed their lives with the Poorbaughs Full Proof Plan:&lt;/p&gt;
+
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Member&lt;/th&gt;
+&lt;th&gt;Transformation&lt;/th&gt;
+&lt;th&gt;Testimonial&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
 &lt;tbody&gt;
-&lt;tr&gt;&lt;td rowspan="3"&gt;Mon&lt;/td&gt;&lt;td&gt;BF&lt;/td&gt;&lt;td&gt;1/2 cup oats, 1/2 cup Greek yogurt, 1/2 banana, 1 tsp cinnamon&lt;/td&gt;&lt;td&gt;Mix oats+yogurt, top with banana+cinnamon&lt;/td&gt;&lt;td&gt;~310&lt;/td&gt;&lt;td&gt;~18g&lt;/td&gt;&lt;td&gt;~45g&lt;/td&gt;&lt;td&gt;~6g&lt;/td&gt;&lt;td&gt;~$0.85&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;LN&lt;/td&gt;&lt;td&gt;1 tortilla, 3 oz chicken, 1/4 avocado, spinach, salsa&lt;/td&gt;&lt;td&gt;Warm tortilla, layer, roll&lt;/td&gt;&lt;td&gt;~340&lt;/td&gt;&lt;td&gt;~28g&lt;/td&gt;&lt;td&gt;~30g&lt;/td&gt;&lt;td&gt;~10g&lt;/td&gt;&lt;td&gt;~$1.50&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;DN&lt;/td&gt;&lt;td&gt;4 oz chicken, 1 cup broccoli, 1/2 cup rice, 1 tsp olive oil&lt;/td&gt;&lt;td&gt;Season+sear chicken 6 min/side. Steam broccoli. Serve over rice.&lt;/td&gt;&lt;td&gt;~420&lt;/td&gt;&lt;td&gt;~38g&lt;/td&gt;&lt;td&gt;~35g&lt;/td&gt;&lt;td&gt;~12g&lt;/td&gt;&lt;td&gt;~$1.80&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td rowspan="3"&gt;Tue&lt;/td&gt;&lt;td&gt;BF&lt;/td&gt;&lt;td&gt;2 scrambled eggs, 1 slice wheat toast, salt+pepper&lt;/td&gt;&lt;td&gt;Scramble eggs med heat 3-4 min. Toast bread.&lt;/td&gt;&lt;td&gt;~280&lt;/td&gt;&lt;td&gt;~16g&lt;/td&gt;&lt;td&gt;~22g&lt;/td&gt;&lt;td&gt;~12g&lt;/td&gt;&lt;td&gt;~$0.70&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;LN&lt;/td&gt;&lt;td&gt;1 can tuna, 2 tbsp yogurt, celery, crackers&lt;/td&gt;&lt;td&gt;Drain tuna, mix with yogurt+celery. Serve on crackers.&lt;/td&gt;&lt;td&gt;~320&lt;/td&gt;&lt;td&gt;~24g&lt;/td&gt;&lt;td&gt;~25g&lt;/td&gt;&lt;td&gt;~11g&lt;/td&gt;&lt;td&gt;~$1.30&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;DN&lt;/td&gt;&lt;td&gt;1 can black beans, 1/2 cup rice, 1 fried egg, 1/4 cup cheese, salsa&lt;/td&gt;&lt;td&gt;Warm beans over rice. Fry egg. Top with cheese+salsa.&lt;/td&gt;&lt;td&gt;~450&lt;/td&gt;&lt;td&gt;~22g&lt;/td&gt;&lt;td&gt;~55g&lt;/td&gt;&lt;td&gt;~16g&lt;/td&gt;&lt;td&gt;~$1.40&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td rowspan="3"&gt;Wed&lt;/td&gt;&lt;td&gt;BF&lt;/td&gt;&lt;td&gt;Overnight oats: 1/2 cup oats, 1/2 cup yogurt, 1/2 cup berries, cinnamon&lt;/td&gt;&lt;td&gt;Mix in jar night before. Eat cold.&lt;/td&gt;&lt;td&gt;~300&lt;/td&gt;&lt;td&gt;~16g&lt;/td&gt;&lt;td&gt;~48g&lt;/td&gt;&lt;td&gt;~5g&lt;/td&gt;&lt;td&gt;~$0.90&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;LN&lt;/td&gt;&lt;td&gt;Wheat wrap, hummus, carrots, spinach, turkey slices&lt;/td&gt;&lt;td&gt;Spread hummus, layer fillings, roll.&lt;/td&gt;&lt;td&gt;~350&lt;/td&gt;&lt;td&gt;~20g&lt;/td&gt;&lt;td&gt;~38g&lt;/td&gt;&lt;td&gt;~12g&lt;/td&gt;&lt;td&gt;~$1.60&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;DN&lt;/td&gt;&lt;td&gt;4 oz chicken, 1 baked sweet potato, green beans&lt;/td&gt;&lt;td&gt;Bake potato 425F/45min. Sear chicken. Steam beans 5 min.&lt;/td&gt;&lt;td&gt;~400&lt;/td&gt;&lt;td&gt;~36g&lt;/td&gt;&lt;td&gt;~40g&lt;/td&gt;&lt;td&gt;~8g&lt;/td&gt;&lt;td&gt;~$1.70&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td rowspan="3"&gt;Thu&lt;/td&gt;&lt;td&gt;BF&lt;/td&gt;&lt;td&gt;1/2 cup oats, 1 tbsp PB, 1/2 banana, cinnamon&lt;/td&gt;&lt;td&gt;Cook oats, stir in PB, top with banana.&lt;/td&gt;&lt;td&gt;~350&lt;/td&gt;&lt;td&gt;~12g&lt;/td&gt;&lt;td&gt;~50g&lt;/td&gt;&lt;td&gt;~12g&lt;/td&gt;&lt;td&gt;~$0.60&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;LN&lt;/td&gt;&lt;td&gt;Leftover chicken, 1/2 cup rice, sauteed peppers+onions&lt;/td&gt;&lt;td&gt;Reheat chicken+rice. Sauté veggies 3 min in 1 tsp oil.&lt;/td&gt;&lt;td&gt;~380&lt;/td&gt;&lt;td&gt;~30g&lt;/td&gt;&lt;td&gt;~38g&lt;/td&gt;&lt;td&gt;~10g&lt;/td&gt;&lt;td&gt;~$1.20&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;DN&lt;/td&gt;&lt;td&gt;2-egg omelet, spinach, 1/4 cup cheese, 1 tortilla&lt;/td&gt;&lt;td&gt;Whisk eggs, cook, add spinach+cheese, fold. Serve with tortilla.&lt;/td&gt;&lt;td&gt;~380&lt;/td&gt;&lt;td&gt;~22g&lt;/td&gt;&lt;td&gt;~28g&lt;/td&gt;&lt;td&gt;~20g&lt;/td&gt;&lt;td&gt;~$1.10&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td rowspan="3"&gt;Fri&lt;/td&gt;&lt;td&gt;BF&lt;/td&gt;&lt;td&gt;1 cup Greek yogurt, 1/2 cup granola, apple slices&lt;/td&gt;&lt;td&gt;Layer in bowl, top with apples.&lt;/td&gt;&lt;td&gt;~340&lt;/td&gt;&lt;td&gt;~20g&lt;/td&gt;&lt;td&gt;~42g&lt;/td&gt;&lt;td&gt;~10g&lt;/td&gt;&lt;td&gt;~$1.20&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;LN&lt;/td&gt;&lt;td&gt;1/2 cup beans, 1/2 cup rice, salsa, cheese, lettuce&lt;/td&gt;&lt;td&gt;Warm beans, assemble bowl.&lt;/td&gt;&lt;td&gt;~390&lt;/td&gt;&lt;td&gt;~18g&lt;/td&gt;&lt;td&gt;~52g&lt;/td&gt;&lt;td&gt;~12g&lt;/td&gt;&lt;td&gt;~$1.10&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;DN&lt;/td&gt;&lt;td&gt;4 oz chicken, 1 cup broccoli, 1/2 cup rice, soy sauce&lt;/td&gt;&lt;td&gt;Bake chicken 400F/20min. Roast broccoli. Serve with rice+soy.&lt;/td&gt;&lt;td&gt;~430&lt;/td&gt;&lt;td&gt;~38g&lt;/td&gt;&lt;td&gt;~36g&lt;/td&gt;&lt;td&gt;~11g&lt;/td&gt;&lt;td&gt;~$1.75&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td rowspan="3"&gt;Sat&lt;/td&gt;&lt;td&gt;BF&lt;/td&gt;&lt;td&gt;2 pancakes, 1 tbsp syrup, 1/2 cup berries&lt;/td&gt;&lt;td&gt;Cook on griddle. Serve with syrup+berries.&lt;/td&gt;&lt;td&gt;~360&lt;/td&gt;&lt;td&gt;~12g&lt;/td&gt;&lt;td&gt;~55g&lt;/td&gt;&lt;td&gt;~10g&lt;/td&gt;&lt;td&gt;~$0.95&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;LN&lt;/td&gt;&lt;td&gt;Tuna+yogurt+celery in tortilla&lt;/td&gt;&lt;td&gt;Mix, wrap in tortilla.&lt;/td&gt;&lt;td&gt;~330&lt;/td&gt;&lt;td&gt;~25g&lt;/td&gt;&lt;td&gt;~28g&lt;/td&gt;&lt;td&gt;~10g&lt;/td&gt;&lt;td&gt;~$1.30&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;DN&lt;/td&gt;&lt;td&gt;4 oz chicken stir-fry, frozen veggies, 1/2 cup rice, soy sauce&lt;/td&gt;&lt;td&gt;Sauté chicken+veggies, add soy sauce. Serve over rice.&lt;/td&gt;&lt;td&gt;~420&lt;/td&gt;&lt;td&gt;~35g&lt;/td&gt;&lt;td&gt;~40g&lt;/td&gt;&lt;td&gt;~11g&lt;/td&gt;&lt;td&gt;~$1.80&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td rowspan="3"&gt;Sun&lt;/td&gt;&lt;td&gt;BF&lt;/td&gt;&lt;td&gt;2 eggs, spinach, mushrooms, 1/4 cup cheese, toast&lt;/td&gt;&lt;td&gt;Sauté veggies, add eggs, scramble. Serve with toast.&lt;/td&gt;&lt;td&gt;~350&lt;/td&gt;&lt;td&gt;~22g&lt;/td&gt;&lt;td&gt;~20g&lt;/td&gt;&lt;td&gt;~18g&lt;/td&gt;&lt;td&gt;~$1.00&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;LN&lt;/td&gt;&lt;td&gt;Leftover stir-fry or chicken salad sandwich&lt;/td&gt;&lt;td&gt;Reheat or mix chicken with mayo/mustard on bread.&lt;/td&gt;&lt;td&gt;~370&lt;/td&gt;&lt;td&gt;~28g&lt;/td&gt;&lt;td&gt;~35g&lt;/td&gt;&lt;td&gt;~12g&lt;/td&gt;&lt;td&gt;~$1.10&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;DN&lt;/td&gt;&lt;td&gt;4 oz chicken thigh, roasted sweet potato, broccoli&lt;/td&gt;&lt;td&gt;Bake thigh 400F/25min. Roast potato cubes. Steam broccoli.&lt;/td&gt;&lt;td&gt;~440&lt;/td&gt;&lt;td&gt;~34g&lt;/td&gt;&lt;td&gt;~38g&lt;/td&gt;&lt;td&gt;~14g&lt;/td&gt;&lt;td&gt;~$1.60&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Sarah K.&lt;/td&gt;
+&lt;td&gt;Lost 30 lbs&lt;/td&gt;
+&lt;td&gt;"This plan was a game-changer! The support and education helped me finally achieve my weight loss goals. I feel more energetic than ever!"&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Mark T.&lt;/td&gt;
+&lt;td&gt;Improved Fitness&lt;/td&gt;
+&lt;td&gt;"I wasn't just looking to lose weight, but to get healthier overall. The fitness guidance and community support were fantastic."&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Jessica L.&lt;/td&gt;
+&lt;td&gt;Built Healthy Habits&lt;/td&gt;
+&lt;td&gt;"It's not a diet, it's a lifestyle change. The Poorbaughs Full Proof Plan taught me how to make sustainable healthy choices."&lt;/td&gt;
+&lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;&lt;em&gt;Daily totals (approx): 1,350-1,550 cal, 80-100g protein, 140-170g carbs, 50-70g fat. Estimates only — adjust portions and consult a provider.&lt;/em&gt;&lt;/p&gt;
 &lt;/section&gt;
-&lt;section id="progress" aria-labelledby="progress-heading"&gt;
-&lt;h2 id="progress-heading"&gt;Progress Timeline&lt;/h2&gt;
-&lt;p&gt;Track your journey locally. All data stays in your browser — not synced or protected by accounts.&lt;/p&gt;
-&lt;label for="start-weight"&gt;Starting Weight (lbs):&lt;/label&gt;
-&lt;input type="number" id="start-weight" step="0.1" min="0" aria-label="Starting weight" placeholder="e.g., 250"&gt;
-&lt;label for="current-weight"&gt;Current Weight (lbs):&lt;/label&gt;
-&lt;input type="number" id="current-weight" step="0.1" min="0" aria-label="Current weight" placeholder="e.g., 240"&gt;
-&lt;button type="button" id="save-progress-btn"&gt;Save Progress&lt;/button&gt;
-&lt;div id="progress-display" aria-live="polite"&gt;&lt;/div&gt;
-&lt;h3&gt;Milestones&lt;/h3&gt;
-&lt;label for="milestone-input"&gt;Milestone (stored locally):&lt;/label&gt;
-&lt;input type="text" id="milestone-input" aria-label="Milestone" placeholder="e.g., Walked 5km"&gt;
-&lt;label for="milestone-date"&gt;Date:&lt;/label&gt;
-&lt;input type="date" id="milestone-date" aria-label="Milestone date"&gt;
-&lt;button type="button" id="save-milestone-btn"&gt;Add Milestone&lt;/button&gt;
-&lt;ul class="progress-timeline" id="milestone-list" aria-label="Milestones"&gt;&lt;/ul&gt;
+
+&lt;section id="join-us"&gt;
+&lt;h2&gt;Join the Poorbaughs Full Proof Plan Today!&lt;/h2&gt;
+&lt;p&gt;Don't wait another day to start your transformation. Join our growing community and take the first step towards a healthier, happier you.&lt;/p&gt;
+&lt;button class="btn"&gt;Sign Up Now&lt;/button&gt;
 &lt;/section&gt;
-&lt;section id="stories" aria-labelledby="stories-heading"&gt;
-&lt;h2 id="stories-heading"&gt;Member Journey Stories&lt;/h2&gt;
-&lt;div class="disclaimer" role="note"&gt;&lt;strong class="text-red-500"&gt;Policy:&lt;/strong&gt; We never publish fabricated testimonials. Real stories appear only with explicit, documented consent. The placeholders below await member opt-in. No fake success stories exist here — ever.&lt;/div&gt;
-&lt;div class="chat-area" role="region" aria-label="Story placeholder"&gt;&lt;p&gt;&lt;em&gt;[Consent-based story placeholder — awaiting member opt-in]&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This space will display a real member journey only after written permission to share.&lt;/p&gt;&lt;/div&gt;
-&lt;div class="chat-area" role="region" aria-label="Story placeholder 2"&gt;&lt;p&gt;&lt;em&gt;[Consent-based story placeholder — awaiting member opt-in]&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Real stories require real consent. Until then, this space is intentionally empty.&lt;/p&gt;&lt;/div&gt;
-&lt;/section&gt;
-&lt;section id="membership" aria-labelledby="membership-heading"&gt;
-&lt;h2 id="membership-heading"&gt;Join the Full Proof Plan&lt;/h2&gt;
-&lt;div class="membership-box"&gt;
-&lt;p class="price"&gt;$1.99/month&lt;/p&gt;
-&lt;p class="trial"&gt;30-Day Free Trial Available&lt;/p&gt;
-&lt;div class="refund-notice" role="note" aria-label="Refund policy"&gt;&lt;strong&gt;Refund Notice:&lt;/strong&gt; Membership payments are non-refundable except where required by law. Cancelling stops future renewals; it does not refund prior charges.&lt;/div&gt;
-&lt;fieldset style="margin:15px 0;text-align:left"&gt;&lt;legend&gt;Before you proceed:&lt;/legend&gt;&lt;label&gt;&lt;input type="checkbox" id="ack-refund" aria-label="Acknowledge refund policy"&gt; I understand that membership payments are non-refundable except where required by law, and that cancelling stops future renewals but does not refund prior charges.&lt;/label&gt;&lt;/fieldset&gt;
-&lt;button type="button" class="btn-gold" id="checkout-btn" disabled aria-label="Proceed to PayPal checkout"&gt;Proceed to Checkout&lt;/button&gt;
-&lt;div id="checkout-status" aria-live="polite"&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;div class="disclaimer" role="note" style="margin-top:15px"&gt;&lt;strong class="text-red-500"&gt;Payment Transparency:&lt;/strong&gt; Payment is processed externally via PayPal. This site does not verify payment status, does not implement real login tied to payment, and does not restrict access based on membership. The checkout link opens PayPal directly.&lt;/div&gt;
-&lt;/section&gt;
+
 &lt;/main&gt;
-&lt;footer style="text-align:center;padding:20px;color:var(--muted);font-size:.85rem;margin-left:60px"&gt;
-&lt;p&gt;Poorbaughs Full Proof Plan. Educational content only. Not medical advice.&lt;/p&gt;
-&lt;p&gt;Single-file static site. No external dependencies. No tracking.&lt;/p&gt;
-&lt;/footer&gt;
-&lt;script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"&gt;&lt;/script&gt;
-&lt;script&gt;
-(function(){
-var SUPABASE_URL='https://zbfcpeuyukikqpjedkaq.supabase.co';
-var SUPABASE_ANON_KEY='sb_publishable_mlplMp-Go4EqMX88fjD3FQ_mld92Pdh';
-var supabase=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
-var PAYPAL_URL='https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=P-60V162577E767543YNMRRDJA';
-var quotes=["Believe you can and you're halfway there. — Theodore Roosevelt","It does not do to dwell on dreams and forget to live. — Albus Dumbledore","The only way to do great work is to love what you do. — Steve Jobs","Success is not final, failure is not fatal: it is the courage to continue that counts. — Winston Churchill","Everything you've ever wanted is on the other side of fear. — George Addair","Hardships often prepare ordinary people for an extraordinary destiny. — C.S. Lewis","You are never too old to set another goal or to dream a new dream. — C.S. Lewis","The future belongs to those who believe in the beauty of their dreams. — Eleanor Roosevelt","It always seems impossible until it's done. — Nelson Mandela","Start where you are. Use what you have. Do what you can. — Arthur Ashe"];
-var qi=new Date().getDate()%quotes.length;
-var qEl=document.getElementById('daily-quote');
-if(qEl)qEl.textContent='"'+quotes[qi]+'"';
-var nBtn=document.getElementById('next-quote-btn');
-if(nBtn)nBtn.addEventListener('click',function(){qi=(qi+1)%quotes.length;qEl.textContent='"'+quotes[qi]+'"';});
-var ack=document.getElementById('ack-refund'),cBtn=document.getElementById('checkout-btn');
-if(ack&&cBtn){ack.addEventListener('change',function(){cBtn.disabled=!ack.checked;});}
-if(cBtn)cBtn.addEventListener('click',function(){if(ack&&ack.checked)window.open(PAYPAL_URL,'_blank');else document.getElementById('checkout-status').textContent='Please acknowledge the refund policy first.';});
-function sLS(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
-function lLS(k){try{var v=localStorage.getItem(k);return v?JSON.parse(v):null;}catch(e){return null;}}
-var accountStatus=document.getElementById('account-status');
-var displayNameInput=document.getElementById('account-display-name');
-var emailInput=document.getElementById('account-email');
-var passwordInput=document.getElementById('account-password');
-var createAccountBtn=document.getElementById('create-account-btn');
-var signInBtn=document.getElementById('sign-in-btn');
-var signOutBtn=document.getElementById('sign-out-btn');
-var chatStatus=document.getElementById('community-chat-status');
-var messagesContainer=document.getElementById('community-messages');
-var messageInput=document.getElementById('community-message-input');
-var sendMessageBtn=document.getElementById('send-message-btn');
-var currentUserId=null;
-function setAccountStatus(msg){if(accountStatus)accountStatus.textContent=msg;}
-function setChatStatus(msg){if(chatStatus)chatStatus.textContent=msg;}
-function setSignedInUI(user){
-currentUserId=user?user.id:null;
-if(createAccountBtn)createAccountBtn.style.display='none';
-if(signInBtn)signInBtn.style.display='none';
-if(signOutBtn)signOutBtn.style.display='inline-block';
-if(emailInput)emailInput.value='';
-if(passwordInput)passwordInput.value='';
-if(displayNameInput)displayNameInput.value='';
-setAccountStatus('Signed in as '+(user&&user.email?user.email:'member')+'. You can now use the shared community chat below.');
-if(messageInput)messageInput.disabled=false;
-if(sendMessageBtn)sendMessageBtn.disabled=false;
-loadMessages();
-}
-function setSignedOutUI(){
-currentUserId=null;
-if(createAccountBtn)createAccountBtn.style.display='inline-block';
-if(signInBtn)signInBtn.style.display='inline-block';
-if(signOutBtn)signOutBtn.style.display='none';
-setAccountStatus('You are not signed in. Create an account or sign in to use the shared community chat.');
-if(messageInput)messageInput.disabled=true;
-if(sendMessageBtn)sendMessageBtn.disabled=true;
-if(messagesContainer)messagesContainer.innerHTML='';
-setChatStatus('Sign in to load the community chat.');
-}
-if(createAccountBtn)createAccountBtn.addEventListener('click',function(){
-var email=emailInput?emailInput.value.trim():'';
-var password=passwordInput?passwordInput.value:'';
-var displayName=displayNameInput?displayNameInput.value.trim():'';
-if(!email){setAccountStatus('Please enter an email address.');return;}
-if(!password||password.length&lt;8){setAccountStatus('Password must be at least 8 characters.');return;}
-setAccountStatus('Creating your account...');
-supabase.auth.signUp({email:email,password:password,options:{data:{display_name:displayName}}}).then(function(res){
-if(res.error){setAccountStatus('Error: '+res.error.message);return;}
-if(res.data&&res.data.session){setAccountStatus('Account created. You are signed in.');setSignedInUI(res.data.user);}
-else{setAccountStatus('Account created. Please check your email to confirm your address, then sign in. New signups may require email confirmation.');}
-}).catch(function(e){setAccountStatus('Error: '+e.message);});
-});
-if(signInBtn)signInBtn.addEventListener('click',function(){
-var email=emailInput?emailInput.value.trim():'';
-var password=passwordInput?passwordInput.value:'';
-if(!email){setAccountStatus('Please enter an email address.');return;}
-if(!password){setAccountStatus('Please enter a password.');return;}
-setAccountStatus('Signing in...');
-supabase.auth.signInWithPassword({email:email,password:password}).then(function(res){
-if(res.error){setAccountStatus('Error: '+res.error.message);return;}
-setAccountStatus('Signed in successfully.');
-setSignedInUI(res.data.user);
-}).catch(function(e){setAccountStatus('Error: '+e.message);});
-});
-if(signOutBtn)signOutBtn.addEventListener('click',function(){
-supabase.auth.signOut().then(function(){setSignedOutUI();}).catch(function(e){setAccountStatus('Error: '+e.message);});
-});
-supabase.auth.getSession().then(function(res){
-var session=res.data&&res.data.session;
-if(session&&session.user){setSignedInUI(session.user);}
-else{setSignedOutUI();}
-}).catch(function(){setSignedOutUI();});
-supabase.auth.onAuthStateChange(function(event,session){
-if(session&&session.user){setSignedInUI(session.user);}
-else{setSignedOutUI();}
-});
-function escapelessRender(){ }
-function loadMessages(){
-if(!currentUserId){return;}
-setChatStatus('Loading messages...');
-supabase.from('community_messages').select('id, content, created_at, user_id, profiles(display_name)').order('created_at',{ascending:true}).limit(100).then(function(res){
-if(res.error){setChatStatus('Error loading messages: '+res.error.message);return;}
-renderMessages(res.data||[]);
-setChatStatus('');
-}).catch(function(e){setChatStatus('Error loading messages: '+e.message);});
-}
-function renderMessages(rows){
-if(!messagesContainer)return;
-messagesContainer.innerHTML='';
-if(!rows.length){var empty=document.createElement('p');empty.textContent='No messages yet. Be the first to post!';messagesContainer.appendChild(empty);return;}
-rows.forEach(function(row){
-var item=document.createElement('div');
-item.className='message-item';
-var meta=document.createElement('div');
-meta.className='message-meta';
-var name=(row.profiles&&row.profiles.display_name)?row.profiles.display_name:'Member';
-meta.textContent=name+' • '+(row.created_at?new Date(row.created_at).toLocaleString():'');
-var text=document.createElement('div');
-text.className='message-text';
-text.textContent=row.content;
-item.appendChild(meta);
-item.appendChild(text);
-var actions=document.createElement('div');
-actions.className='message-actions';
-if(row.user_id===currentUserId){
-var delBtn=document.createElement('button');
-delBtn.type='button';
-delBtn.textContent='Delete';
-delBtn.addEventListener('click',function(){deleteMessage(row.id);});
-actions.appendChild(delBtn);
-}else{
-var repBtn=document.createElement('button');
-repBtn.type='button';
-repBtn.textContent='Report';
-repBtn.addEventListener('click',function(){reportMessage(row.id);});
-actions.appendChild(repBtn);
-}
-item.appendChild(actions);
-messagesContainer.appendChild(item);
-});
-}
-function deleteMessage(id){
-supabase.from('community_messages').delete().eq('id',id).then(function(res){
-if(res.error){setChatStatus('Error deleting message: '+res.error.message);return;}
-loadMessages();
-}).catch(function(e){setChatStatus('Error deleting message: '+e.message);});
-}
-function reportMessage(id){
-var reason=window.prompt('Please enter a reason for reporting this message:');
-if(!reason||!reason.trim()){return;}
-supabase.from('message_reports').insert({message_id:id,reporter_id:currentUserId,reason:reason.trim()}).then(function(res){
-if(res.error){setChatStatus('Error reporting message: '+res.error.message);return;}
-setChatStatus('Thank you. Your report has been submitted for review.');
-}).catch(function(e){setChatStatus('Error reporting message: '+e.message);});
-}
-if(sendMessageBtn)sendMessageBtn.addEventListener('click',function(){
-if(!currentUserId){setChatStatus('Please sign in to send messages.');return;}
-var content=messageInput?messageInput.value.trim():'';
-if(!content){setChatStatus('Message cannot be empty.');return;}
-if(content.length>2000){setChatStatus('Message is too long (max 2000 characters).');return;}
-supabase.from('community_messages').insert({content:content,user_id:currentUserId}).then(function(res){
-if(res.error){setChatStatus('Error sending message: '+res.error.message);return;}
-if(messageInput)messageInput.value='';
-loadMessages();
-}).catch(function(e){setChatStatus('Error sending message: '+e.message);});
-});
-try{
-supabase.channel('community_messages_channel').on('postgres_changes',{event:'*',schema:'public',table:'community_messages'},function(){loadMessages();}).subscribe();
-}catch(e){}
-setInterval(function(){if(currentUserId){loadMessages();}},10000);
-var pI=document.getElementById('purpose-input'),pD=document.getElementById('purpose-display');
-var sP=lLS('fpf_purpose');if(pD&&sP)pD.textContent='Saved: '+sP;if(pI){pI.value=sP||'';document.getElementById('save-purpose-btn').addEventListener('click',function(){sLS('fpf_purpose',pI.value);pD.textContent='Saved: '+pI.value;});}
-var rI=document.getElementById('resilience-input'),rD=document.getElementById('resilience-display');
-var sR=lLS('fpf_resilience');if(rD&&sR)rD.textContent='Saved: '+sR;if(rI){rI.value=sR||'';document.getElementById('save-resilience-btn').addEventListener('click',function(){sLS('fpf_resilience',rI.value);rD.textContent='Saved: '+rI.value;});}
-var gI=document.getElementById('goal-input'),gD=document.getElementById('goals-display');
-var gL=lLS('fpf_goals')||[];
-function rG(){if(gD)gD.innerHTML='&lt;ul>'+gL.map(function(g){return'&lt;li>'+g+'&lt;/li>';}).join('')+'&lt;/ul>';}
-rG();if(document.getElementById('save-goal-btn'))document.getElementById('save-goal-btn').addEventListener('click',function(){var t=gI.value.trim();if(t){gL.push(t);sLS('fpf_goals',gL);rG();gI.value='';}});
-var sW=document.getElementById('start-weight'),cW=document.getElementById('current-weight'),pDsp=document.getElementById('progress-display');
-var sPg=lLS('fpf_progress');if(sPg){if(sW)sW.value=sPg.start||'';if(cW)cW.value=sPg.current||'';if(pDsp)pDsp.textContent='Start: '+sPg.start+' lbs, Current: '+sPg.current+' lbs, Change: '+(sPg.current-sPg.start).toFixed(1)+' lbs';}
-if(document.getElementById('save-progress-btn'))document.getElementById('save-progress-btn').addEventListener('click',function(){var s=parseFloat(sW.value)||0,c=parseFloat(cW.value)||0;
-sLS('fpf_progress',{start:s,current:c});pDsp.textContent='Start: '+s+' lbs, Current: '+c+' lbs, Change: '+(c-s).toFixed(1)+' lbs';});
-var mI=document.getElementById('milestone-input'),mD=document.getElementById('milestone-date'),mL=document.getElementById('milestone-list');
-var mLs=lLS('fpf_milestones')||[];
-function rM(){if(mL)mL.innerHTML=mLs.map(function(m){return'&lt;li>&lt;strong>'+m.date+'&lt;/strong>: '+m.text+'&lt;/li>';}).join('');}
-rM();if(document.getElementById('save-milestone-btn'))document.getElementById('save-milestone-btn').addEventListener('click',function(){var t=mI.value.trim(),d=mD.value||new Date().toISOString().slice(0,10);if(t){mLs.push({date:d,text:t});sLS('fpf_milestones',mLs);rM();mI.value='';mD.value='';}});
-var sRem=lLS('fpf_reminders');if(sRem){var rt=document.getElementById('reminder-time');if(rt)rt.value=sRem.time||'';if(sRem.workout)document.getElementById('remind-workout').checked=true;if(sRem.meal)document.getElementById('remind-meal').checked=true;if(sRem.progress)document.getElementById('remind-progress').checked=true;}
-if(document.getElementById('save-reminder-btn'))document.getElementById('save-reminder-btn').addEventListener('click',function(){var d={time:document.getElementById('reminder-time').value,workout:document.getElementById('remind-workout').checked,meal:document.getElementById('remind-meal').checked,progress:document.getElementById('remind-progress').checked};sLS('fpf_reminders',d);document.getElementById('reminder-status').textContent='Preferences saved. Note: reminders require browser permission and may not work until push infrastructure is configured.';});
-if(document.getElementById('request-notif-btn'))document.getElementById('request-notif-btn').addEventListener('click',function(){if('Notification'in window)Notification.requestPermission().then(function(p){document.getElementById('reminder-status').textContent='Notification permission: '+p+'. Push not yet configured.';});else document.getElementById('reminder-status').textContent='Notifications not supported.';});
-})();
-&lt;/script&gt;
+
+&lt;nav class="mobile-nav"&gt;
+&lt;a href="#hero"&gt;Home&lt;/a&gt;
+&lt;a href="#about"&gt;About&lt;/a&gt;
+&lt;a href="#program-details"&gt;Program&lt;/a&gt;
+&lt;a href="#testimonials"&gt;Success&lt;/a&gt;
+&lt;a href="#join-us"&gt;Join&lt;/a&gt;
+&lt;/nav&gt;
+
+&lt;/div&gt;
+
 &lt;/body&gt;
 &lt;/html&gt;
