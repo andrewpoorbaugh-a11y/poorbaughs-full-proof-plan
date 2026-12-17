@@ -121,7 +121,7 @@ button:hover,.btn:hover{background:var(--gold);color:var(--black)}
 &lt;h2 id="unity-heading"&gt;U / L / L — Unity, Lifestyle, Longevity (Shared Community)&lt;/h2&gt;
 &lt;p&gt;Unity, Lifestyle, and Longevity all connect to this one shared community space. One community, one conversation — not separate chats per pillar.&lt;/p&gt;
 &lt;div class="disclaimer" role="note"&gt;&lt;strong class="text-red-500"&gt;Community Chat:&lt;/strong&gt; This is a shared chat for authenticated members, backed by Supabase and protected by Row Level Security. Sign in using the Member Account section above to join the conversation. Messages are visible to signed-in members only.&lt;/div&gt;
-&lt;div class="disclaimer" role="note" aria-label="Community guidelines"&gt;
+&lt;div class="disclaimer" role="note" aria-label="Community guidelines" &gt;
 &lt;strong&gt;Community Guidelines:&lt;/strong&gt;
 &lt;ul&gt;
 &lt;li&gt;Be respectful. Post kindly and treat every member with respect.&lt;/li&gt;
@@ -388,10 +388,12 @@ supabase.auth.signOut().then(function(){setSignedOutUI();}).catch(function(e){se
 });
 supabase.auth.getSession().then(function(res){
 var session=res.data&&res.data.session;
-if(session&&session.user){setSignedInUI(session.user);}else{setSignedOutUI();}
+if(session&&session.user){setSignedInUI(session.user);}
+else{setSignedOutUI();}
 }).catch(function(){setSignedOutUI();});
 supabase.auth.onAuthStateChange(function(event,session){
-if(session&&session.user){setSignedInUI(session.user);}else{setSignedOutUI();}
+if(session&&session.user){setSignedInUI(session.user);}
+else{setSignedOutUI();}
 });
 function escapelessRender(){ }
 function loadMessages(){
@@ -456,7 +458,7 @@ if(sendMessageBtn)sendMessageBtn.addEventListener('click',function(){
 if(!currentUserId){setChatStatus('Please sign in to send messages.');return;}
 var content=messageInput?messageInput.value.trim():'';
 if(!content){setChatStatus('Message cannot be empty.');return;}
-if(content.length&gt;2000){setChatStatus('Message is too long (max 2000 characters).');return;}
+if(content.length>2000){setChatStatus('Message is too long (max 2000 characters).');return;}
 supabase.from('community_messages').insert({content:content,user_id:currentUserId}).then(function(res){
 if(res.error){setChatStatus('Error sending message: '+res.error.message);return;}
 if(messageInput)messageInput.value='';
@@ -473,14 +475,15 @@ var rI=document.getElementById('resilience-input'),rD=document.getElementById('r
 var sR=lLS('fpf_resilience');if(rD&&sR)rD.textContent='Saved: '+sR;if(rI){rI.value=sR||'';document.getElementById('save-resilience-btn').addEventListener('click',function(){sLS('fpf_resilience',rI.value);rD.textContent='Saved: '+rI.value;});}
 var gI=document.getElementById('goal-input'),gD=document.getElementById('goals-display');
 var gL=lLS('fpf_goals')||[];
-function rG(){if(gD)gD.innerHTML='&lt;ul&gt;'+gL.map(function(g){return'&lt;li&gt;'+g+'&lt;/li&gt;';}).join('')+'&lt;/ul&gt;';}
+function rG(){if(gD)gD.innerHTML='&lt;ul>'+gL.map(function(g){return'&lt;li>'+g+'&lt;/li>';}).join('')+'&lt;/ul>';}
 rG();if(document.getElementById('save-goal-btn'))document.getElementById('save-goal-btn').addEventListener('click',function(){var t=gI.value.trim();if(t){gL.push(t);sLS('fpf_goals',gL);rG();gI.value='';}});
 var sW=document.getElementById('start-weight'),cW=document.getElementById('current-weight'),pDsp=document.getElementById('progress-display');
 var sPg=lLS('fpf_progress');if(sPg){if(sW)sW.value=sPg.start||'';if(cW)cW.value=sPg.current||'';if(pDsp)pDsp.textContent='Start: '+sPg.start+' lbs, Current: '+sPg.current+' lbs, Change: '+(sPg.current-sPg.start).toFixed(1)+' lbs';}
-if(document.getElementById('save-progress-btn'))document.getElementById('save-progress-btn').addEventListener('click',function(){var s=parseFloat(sW.value)||0,c=parseFloat(cW.value)||0;sLS('fpf_progress',{start:s,current:c});pDsp.textContent='Start: '+s+' lbs, Current: '+c+' lbs, Change: '+(c-s).toFixed(1)+' lbs';});
+if(document.getElementById('save-progress-btn'))document.getElementById('save-progress-btn').addEventListener('click',function(){var s=parseFloat(sW.value)||0,c=parseFloat(cW.value)||0;
+sLS('fpf_progress',{start:s,current:c});pDsp.textContent='Start: '+s+' lbs, Current: '+c+' lbs, Change: '+(c-s).toFixed(1)+' lbs';});
 var mI=document.getElementById('milestone-input'),mD=document.getElementById('milestone-date'),mL=document.getElementById('milestone-list');
 var mLs=lLS('fpf_milestones')||[];
-function rM(){if(mL)mL.innerHTML=mLs.map(function(m){return'&lt;li&gt;&lt;strong&gt;'+m.date+'&lt;/strong&gt;: '+m.text+'&lt;/li&gt;';}).join('');}
+function rM(){if(mL)mL.innerHTML=mLs.map(function(m){return'&lt;li>&lt;strong>'+m.date+'&lt;/strong>: '+m.text+'&lt;/li>';}).join('');}
 rM();if(document.getElementById('save-milestone-btn'))document.getElementById('save-milestone-btn').addEventListener('click',function(){var t=mI.value.trim(),d=mD.value||new Date().toISOString().slice(0,10);if(t){mLs.push({date:d,text:t});sLS('fpf_milestones',mLs);rM();mI.value='';mD.value='';}});
 var sRem=lLS('fpf_reminders');if(sRem){var rt=document.getElementById('reminder-time');if(rt)rt.value=sRem.time||'';if(sRem.workout)document.getElementById('remind-workout').checked=true;if(sRem.meal)document.getElementById('remind-meal').checked=true;if(sRem.progress)document.getElementById('remind-progress').checked=true;}
 if(document.getElementById('save-reminder-btn'))document.getElementById('save-reminder-btn').addEventListener('click',function(){var d={time:document.getElementById('reminder-time').value,workout:document.getElementById('remind-workout').checked,meal:document.getElementById('remind-meal').checked,progress:document.getElementById('remind-progress').checked};sLS('fpf_reminders',d);document.getElementById('reminder-status').textContent='Preferences saved. Note: reminders require browser permission and may not work until push infrastructure is configured.';});
