@@ -31,7 +31,7 @@ table{width:100%;border-collapse:collapse;margin:15px 0;font-size:.85rem}
 th,td{border:1px solid var(--red);padding:8px;text-align:left}
 th{background:var(--red);color:var(--gold)}
 tr:nth-child(even){background:rgba(139,26,26,.15)}
-input[type="text"],input[type="number"],input[type="time"],input[type="date"],select,textarea{width:100%;padding:8px 12px;margin:5px 0 12px;background:var(--dark);border:1px solid var(--muted);border-radius:var(--radius);color:var(--text);font-size:.95rem}
+input[type="text"],input[type="number"],input[type="time"],input[type="date"],input[type="email"],input[type="password"],select,textarea{width:100%;padding:8px 12px;margin:5px 0 12px;background:var(--dark);border:1px solid var(--muted);border-radius:var(--radius);color:var(--text);font-size:.95rem}
 label{display:block;font-weight:600;color:var(--muted);margin-top:8px}
 button,.btn{display:inline-block;padding:10px 20px;background:var(--red);color:var(--gold);border:none;border-radius:var(--radius);cursor:pointer;font-weight:700;font-size:1rem;transition:background .2s}
 button:hover,.btn:hover{background:var(--gold);color:var(--black)}
@@ -46,6 +46,11 @@ button:hover,.btn:hover{background:var(--gold);color:var(--black)}
 .progress-timeline{list-style:none;padding:0}
 .progress-timeline li{padding:10px 15px;margin:8px 0;background:var(--dark);border-left:3px solid var(--gold);border-radius:0 var(--radius) var(--radius) 0}
 .chat-area{background:var(--dark);border:1px solid var(--muted);border-radius:var(--radius);padding:20px;min-height:100px;margin:15px 0}
+.message-item{padding:8px 0;border-bottom:1px solid var(--red)}
+.message-meta{font-size:.8rem;color:var(--muted);margin-bottom:2px}
+.message-text{word-wrap:break-word}
+.message-actions{margin-top:4px}
+.message-actions button{font-size:.75rem;padding:3px 8px;margin-right:6px}
 .skip-link{position:absolute;top:-40px;left:0;background:var(--gold);color:var(--black);padding:8px 16px;z-index:999;transition:top .2s}
 .skip-link:focus{top:0}
 @media(max-width:768px){nav.left-rail{display:none}.mobile-nav{display:block}main{margin-left:0;padding:15px;padding-bottom:70px}section{padding:20px 15px}h1{font-size:1.6rem}h2{font-size:1.3rem}table{font-size:.75rem}th,td{padding:5px}}
@@ -72,8 +77,23 @@ button:hover,.btn:hover{background:var(--gold);color:var(--black)}
 &lt;h1&gt;Poorbaughs Full Proof Plan&lt;/h1&gt;
 &lt;p class="motto"&gt;The rule for Poorbaughs: If it tastes like punishment, it doesn't make the menu.&lt;/p&gt;
 &lt;/header&gt;
+&lt;section id="account" aria-labelledby="account-heading"&gt;
+&lt;h2 id="account-heading"&gt;Member Account&lt;/h2&gt;
+&lt;p&gt;Create a free member account to join the shared community chat below. Member authentication is secured with Supabase Auth and protected by Row Level Security.&lt;/p&gt;
+&lt;div class="disclaimer" role="note"&gt;&lt;strong&gt;Email confirmation:&lt;/strong&gt; New signups may require email confirmation. After you create an account, check your email inbox for a confirmation message and follow the link inside before signing in.&lt;/div&gt;
+&lt;label for="account-display-name"&gt;Display name (for new accounts):&lt;/label&gt;
+&lt;input type="text" id="account-display-name" aria-label="Display name" placeholder="e.g., Pat Poorbaugh" autocomplete="name"&gt;
+&lt;label for="account-email"&gt;Email:&lt;/label&gt;
+&lt;input type="email" id="account-email" aria-label="Email address" placeholder="you@example.com" autocomplete="email"&gt;
+&lt;label for="account-password"&gt;Password (minimum 8 characters):&lt;/label&gt;
+&lt;input type="password" id="account-password" aria-label="Password" minlength="8" placeholder="At least 8 characters" autocomplete="current-password"&gt;
+&lt;button type="button" id="create-account-btn"&gt;Create Account&lt;/button&gt;
+&lt;button type="button" id="sign-in-btn"&gt;Sign In&lt;/button&gt;
+&lt;button type="button" id="sign-out-btn" style="display:none"&gt;Sign Out&lt;/button&gt;
+&lt;p id="account-status" role="status" aria-live="polite"&gt;You are not signed in. Create an account or sign in to use the shared community chat.&lt;/p&gt;
+&lt;/section&gt;
 &lt;div class="disclaimer" role="note" aria-label="Transparency notice"&gt;
-&lt;strong&gt;Transparency Notice:&lt;/strong&gt; This is a static educational membership site. Profile data, progress entries, and chat messages are stored only in your browser's local storage — they are &lt;strong&gt;not&lt;/strong&gt; securely synced, not protected by member accounts, and not transmitted to any server. Real login, private chat, push notifications, and payment verification are &lt;strong&gt;not yet implemented&lt;/strong&gt;. Membership payment is handled externally via PayPal.
+&lt;strong&gt;Transparency Notice:&lt;/strong&gt; Member authentication and the shared community chat are now backed by Supabase and protected by Row Level Security (RLS). Your fitness logs, reflections, goals, and progress entries remain stored locally in your browser and are &lt;strong&gt;not&lt;/strong&gt; synced to a server. PayPal payment verification and paid-member gating are &lt;strong&gt;not implemented&lt;/strong&gt; — membership payment is handled externally via PayPal, and this site does not verify payment or restrict access based on membership.
 &lt;/div&gt;
 &lt;div class="disclaimer" role="note" aria-label="Health disclaimer"&gt;
 &lt;strong&gt;Health Disclaimer:&lt;/strong&gt; All nutrition values (calories, protein, carbs, fat) are &lt;strong&gt;estimates only&lt;/strong&gt;. Actual values vary by brands, portions, and preparation. BMI is &lt;strong&gt;not a diagnosis&lt;/strong&gt; and should never be a standalone basis for calorie prescriptions. Consult a healthcare provider before starting any diet or exercise program. This is educational content, not medical advice.
@@ -100,12 +120,21 @@ button:hover,.btn:hover{background:var(--gold);color:var(--black)}
 &lt;section id="unity" aria-labelledby="unity-heading"&gt;
 &lt;h2 id="unity-heading"&gt;U / L / L — Unity, Lifestyle, Longevity (Shared Community)&lt;/h2&gt;
 &lt;p&gt;Unity, Lifestyle, and Longevity all connect to this one shared community space. One community, one conversation — not separate chats per pillar.&lt;/p&gt;
-&lt;div class="disclaimer" role="note"&gt;&lt;strong&gt;Chat Notice:&lt;/strong&gt; Real-time private chat is &lt;strong&gt;not yet implemented&lt;/strong&gt;. Messages below are stored only in your browser locally and never transmitted to other users.&lt;/div&gt;
-&lt;div class="chat-area" role="region" aria-label="Community journal placeholder"&gt;
-&lt;label for="chat-input"&gt;Local journal entry (stored in browser only):&lt;/label&gt;
-&lt;textarea id="chat-input" rows="3" aria-label="Journal input" placeholder="Write your thoughts here...&lt;/textarea&gt;
-&lt;button type="button" id="save-chat-btn"&gt;Save to Local Journal&lt;/button&gt;
-&lt;div id="chat-log" aria-live="polite"&gt;&lt;/div&gt;
+&lt;div class="disclaimer" role="note"&gt;&lt;strong class="text-red-500"&gt;Community Chat:&lt;/strong&gt; This is a shared chat for authenticated members, backed by Supabase and protected by Row Level Security. Sign in using the Member Account section above to join the conversation. Messages are visible to signed-in members only.&lt;/div&gt;
+&lt;div class="disclaimer" role="note" aria-label="Community guidelines"&gt;
+&lt;strong&gt;Community Guidelines:&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Be respectful. Post kindly and treat every member with respect.&lt;/li&gt;
+&lt;li&gt;Do not share private, medical, or financial information about yourself or others.&lt;/li&gt;
+&lt;li&gt;No emergency or medical advice. This community is not a substitute for professional care. In an emergency, contact your local emergency services.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="chat-area" role="region" aria-label="Community chat"&gt;
+&lt;p id="community-chat-status" role="status" aria-live="polite"&gt;Sign in to load the community chat.&lt;/p&gt;
+&lt;div id="community-messages" aria-live="polite" aria-label="Community messages"&gt;&lt;/div&gt;
+&lt;label for="community-message-input"&gt;Share a message (max 2000 characters):&lt;/label&gt;
+&lt;textarea id="community-message-input" rows="3" maxlength="2000" aria-label="Community message" placeholder="Write a message for the community..." disabled&gt;&lt;/textarea&gt;
+&lt;button type="button" id="send-message-btn" disabled&gt;Send Message&lt;/button&gt;
 &lt;/div&gt;
 &lt;/section&gt;
 &lt;section id="purpose" aria-labelledby="purpose-heading"&gt;
@@ -152,7 +181,7 @@ button:hover,.btn:hover{background:var(--gold);color:var(--black)}
 &lt;h2 id="focus-heading"&gt;F — Focus&lt;/h2&gt;
 &lt;p&gt;Focus means choosing what matters and letting go of the rest — at least for today.&lt;/p&gt;
 &lt;h3&gt;Daily Reminder Settings&lt;/h3&gt;
-&lt;div class="disclaimer" role="note"&gt;&lt;strong&gt;Important:&lt;/strong&gt; Reminders require browser notification permission and &lt;strong&gt;may not work until push notification infrastructure is configured&lt;/strong&gt;. This is a local-only opt-in interface. No server-side push is active.&lt;/div&gt;
+&lt;div class="disclaimer" role="note"&gt;&lt;strong class="text-red-500"&gt;Important:&lt;/strong&gt; Reminders require browser notification permission and &lt;strong&gt;may not work until push notification infrastructure is configured&lt;/strong&gt;. This is a local-only opt-in interface. No server-side push is active.&lt;/div&gt;
 &lt;label for="reminder-time"&gt;Preferred reminder time:&lt;/label&gt;
 &lt;input type="time" id="reminder-time" aria-label="Reminder time"&gt;
 &lt;fieldset&gt;&lt;legend&gt;Opt-in reminders:&lt;/legend&gt;
@@ -167,7 +196,7 @@ button:hover,.btn:hover{background:var(--gold);color:var(--black)}
 &lt;section id="mealplan" aria-labelledby="mealplan-heading"&gt;
 &lt;h2 id="mealplan-heading"&gt;7-Day Meal Plan&lt;/h2&gt;
 &lt;p class="motto"&gt;The rule for Poorbaughs: If it tastes like punishment, it doesn't make the menu.&lt;/p&gt;
-&lt;div class="disclaimer" role="note"&gt;&lt;strong&gt;Nutrition Disclaimer:&lt;/strong&gt; All calorie/protein/carb/fat values are &lt;strong&gt;estimates&lt;/strong&gt;. Costs are per-serving estimates based on average US prices. BMI is not a diagnosis and not a standalone basis for calorie prescriptions.&lt;/div&gt;
+&lt;div class="disclaimer" role="note"&gt;&lt;strong class="text-red-500"&gt;Nutrition Disclaimer:&lt;/strong&gt; All calorie/protein/carb/fat values are &lt;strong&gt;estimates&lt;/strong&gt;. Costs are per-serving estimates based on average US prices. BMI is not a diagnosis and not a standalone basis for calorie prescriptions.&lt;/div&gt;
 &lt;h3&gt;Grocery List (Est. Total: ~$45-60)&lt;/h3&gt;
 &lt;table aria-label="Weekly grocery list"&gt;
 &lt;thead&gt;&lt;tr&gt;&lt;th&gt;Item&lt;/th&gt;&lt;th&gt;Amount&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
@@ -252,7 +281,7 @@ button:hover,.btn:hover{background:var(--gold);color:var(--black)}
 &lt;/section&gt;
 &lt;section id="stories" aria-labelledby="stories-heading"&gt;
 &lt;h2 id="stories-heading"&gt;Member Journey Stories&lt;/h2&gt;
-&lt;div class="disclaimer" role="note"&gt;&lt;strong&gt;Policy:&lt;/strong&gt; We never publish fabricated testimonials. Real stories appear only with explicit, documented consent. The placeholders below await member opt-in. No fake success stories exist here — ever.&lt;/div&gt;
+&lt;div class="disclaimer" role="note"&gt;&lt;strong class="text-red-500"&gt;Policy:&lt;/strong&gt; We never publish fabricated testimonials. Real stories appear only with explicit, documented consent. The placeholders below await member opt-in. No fake success stories exist here — ever.&lt;/div&gt;
 &lt;div class="chat-area" role="region" aria-label="Story placeholder"&gt;&lt;p&gt;&lt;em&gt;[Consent-based story placeholder — awaiting member opt-in]&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This space will display a real member journey only after written permission to share.&lt;/p&gt;&lt;/div&gt;
 &lt;div class="chat-area" role="region" aria-label="Story placeholder 2"&gt;&lt;p&gt;&lt;em&gt;[Consent-based story placeholder — awaiting member opt-in]&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Real stories require real consent. Until then, this space is intentionally empty.&lt;/p&gt;&lt;/div&gt;
 &lt;/section&gt;
@@ -266,15 +295,19 @@ button:hover,.btn:hover{background:var(--gold);color:var(--black)}
 &lt;button type="button" class="btn-gold" id="checkout-btn" disabled aria-label="Proceed to PayPal checkout"&gt;Proceed to Checkout&lt;/button&gt;
 &lt;div id="checkout-status" aria-live="polite"&gt;&lt;/div&gt;
 &lt;/div&gt;
-&lt;div class="disclaimer" role="note" style="margin-top:15px"&gt;&lt;strong&gt;Payment Transparency:&lt;/strong&gt; Payment is processed externally via PayPal. This site does not verify payment status, does not implement real login tied to payment, and does not restrict access based on membership. The checkout link opens PayPal directly.&lt;/div&gt;
+&lt;div class="disclaimer" role="note" style="margin-top:15px"&gt;&lt;strong class="text-red-500"&gt;Payment Transparency:&lt;/strong&gt; Payment is processed externally via PayPal. This site does not verify payment status, does not implement real login tied to payment, and does not restrict access based on membership. The checkout link opens PayPal directly.&lt;/div&gt;
 &lt;/section&gt;
 &lt;/main&gt;
 &lt;footer style="text-align:center;padding:20px;color:var(--muted);font-size:.85rem;margin-left:60px"&gt;
 &lt;p&gt;Poorbaughs Full Proof Plan. Educational content only. Not medical advice.&lt;/p&gt;
 &lt;p&gt;Single-file static site. No external dependencies. No tracking.&lt;/p&gt;
 &lt;/footer&gt;
+&lt;script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"&gt;&lt;/script&gt;
 &lt;script&gt;
 (function(){
+var SUPABASE_URL='https://zbfcpeuyukikqpjedkaq.supabase.co';
+var SUPABASE_ANON_KEY='sb_publishable_mlplMp-Go4EqMX88fjD3FQ_mld92Pdh';
+var supabase=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
 var PAYPAL_URL='https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=P-60V162577E767543YNMRRDJA';
 var quotes=["Believe you can and you're halfway there. — Theodore Roosevelt","It does not do to dwell on dreams and forget to live. — Albus Dumbledore","The only way to do great work is to love what you do. — Steve Jobs","Success is not final, failure is not fatal: it is the courage to continue that counts. — Winston Churchill","Everything you've ever wanted is on the other side of fear. — George Addair","Hardships often prepare ordinary people for an extraordinary destiny. — C.S. Lewis","You are never too old to set another goal or to dream a new dream. — C.S. Lewis","The future belongs to those who believe in the beauty of their dreams. — Eleanor Roosevelt","It always seems impossible until it's done. — Nelson Mandela","Start where you are. Use what you have. Do what you can. — Arthur Ashe"];
 var qi=new Date().getDate()%quotes.length;
@@ -283,22 +316,165 @@ if(qEl)qEl.textContent='"'+quotes[qi]+'"';
 var nBtn=document.getElementById('next-quote-btn');
 if(nBtn)nBtn.addEventListener('click',function(){qi=(qi+1)%quotes.length;qEl.textContent='"'+quotes[qi]+'"';});
 var ack=document.getElementById('ack-refund'),cBtn=document.getElementById('checkout-btn');
-if(ack&amp;&amp;cBtn){ack.addEventListener('change',function(){cBtn.disabled=!ack.checked;});}
-if(cBtn)cBtn.addEventListener('click',function(){if(ack&amp;&amp;ack.checked)window.open(PAYPAL_URL,'_blank');else document.getElementById('checkout-status').textContent='Please acknowledge the refund policy first.';});
+if(ack&&cBtn){ack.addEventListener('change',function(){cBtn.disabled=!ack.checked;});}
+if(cBtn)cBtn.addEventListener('click',function(){if(ack&&ack.checked)window.open(PAYPAL_URL,'_blank');else document.getElementById('checkout-status').textContent='Please acknowledge the refund policy first.';});
 function sLS(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
 function lLS(k){try{var v=localStorage.getItem(k);return v?JSON.parse(v):null;}catch(e){return null;}}
-var cI=document.getElementById('chat-input'),cL=document.getElementById('chat-log'),cB=document.getElementById('save-chat-btn');
-var cM=lLS('fpf_chat')||[];
-function rC(){if(cL)cL.innerHTML=cM.map(function(m){return'&lt;p style="padding:4px 0;border-bottom:1px solid var(--red)"&gt;'+m+'&lt;/p&gt;';}).join('');}
-rC();if(cB&amp;&amp;cI)cB.addEventListener('click',function(){var t=cI.value.trim();if(t){cM.push(new Date().toLocaleString()+': '+t);sLS('fpf_chat',cM);rC();cI.value='';}});
+var accountStatus=document.getElementById('account-status');
+var displayNameInput=document.getElementById('account-display-name');
+var emailInput=document.getElementById('account-email');
+var passwordInput=document.getElementById('account-password');
+var createAccountBtn=document.getElementById('create-account-btn');
+var signInBtn=document.getElementById('sign-in-btn');
+var signOutBtn=document.getElementById('sign-out-btn');
+var chatStatus=document.getElementById('community-chat-status');
+var messagesContainer=document.getElementById('community-messages');
+var messageInput=document.getElementById('community-message-input');
+var sendMessageBtn=document.getElementById('send-message-btn');
+var currentUserId=null;
+function setAccountStatus(msg){if(accountStatus)accountStatus.textContent=msg;}
+function setChatStatus(msg){if(chatStatus)chatStatus.textContent=msg;}
+function setSignedInUI(user){
+currentUserId=user?user.id:null;
+if(createAccountBtn)createAccountBtn.style.display='none';
+if(signInBtn)signInBtn.style.display='none';
+if(signOutBtn)signOutBtn.style.display='inline-block';
+if(emailInput)emailInput.value='';
+if(passwordInput)passwordInput.value='';
+if(displayNameInput)displayNameInput.value='';
+setAccountStatus('Signed in as '+(user&&user.email?user.email:'member')+'. You can now use the shared community chat below.');
+if(messageInput)messageInput.disabled=false;
+if(sendMessageBtn)sendMessageBtn.disabled=false;
+loadMessages();
+}
+function setSignedOutUI(){
+currentUserId=null;
+if(createAccountBtn)createAccountBtn.style.display='inline-block';
+if(signInBtn)signInBtn.style.display='inline-block';
+if(signOutBtn)signOutBtn.style.display='none';
+setAccountStatus('You are not signed in. Create an account or sign in to use the shared community chat.');
+if(messageInput)messageInput.disabled=true;
+if(sendMessageBtn)sendMessageBtn.disabled=true;
+if(messagesContainer)messagesContainer.innerHTML='';
+setChatStatus('Sign in to load the community chat.');
+}
+if(createAccountBtn)createAccountBtn.addEventListener('click',function(){
+var email=emailInput?emailInput.value.trim():'';
+var password=passwordInput?passwordInput.value:'';
+var displayName=displayNameInput?displayNameInput.value.trim():'';
+if(!email){setAccountStatus('Please enter an email address.');return;}
+if(!password||password.length&lt;8){setAccountStatus('Password must be at least 8 characters.');return;}
+setAccountStatus('Creating your account...');
+supabase.auth.signUp({email:email,password:password,options:{data:{display_name:displayName}}}).then(function(res){
+if(res.error){setAccountStatus('Error: '+res.error.message);return;}
+if(res.data&&res.data.session){setAccountStatus('Account created. You are signed in.');setSignedInUI(res.data.user);}
+else{setAccountStatus('Account created. Please check your email to confirm your address, then sign in. New signups may require email confirmation.');}
+}).catch(function(e){setAccountStatus('Error: '+e.message);});
+});
+if(signInBtn)signInBtn.addEventListener('click',function(){
+var email=emailInput?emailInput.value.trim():'';
+var password=passwordInput?passwordInput.value:'';
+if(!email){setAccountStatus('Please enter an email address.');return;}
+if(!password){setAccountStatus('Please enter a password.');return;}
+setAccountStatus('Signing in...');
+supabase.auth.signInWithPassword({email:email,password:password}).then(function(res){
+if(res.error){setAccountStatus('Error: '+res.error.message);return;}
+setAccountStatus('Signed in successfully.');
+setSignedInUI(res.data.user);
+}).catch(function(e){setAccountStatus('Error: '+e.message);});
+});
+if(signOutBtn)signOutBtn.addEventListener('click',function(){
+supabase.auth.signOut().then(function(){setSignedOutUI();}).catch(function(e){setAccountStatus('Error: '+e.message);});
+});
+supabase.auth.getSession().then(function(res){
+var session=res.data&&res.data.session;
+if(session&&session.user){setSignedInUI(session.user);}else{setSignedOutUI();}
+}).catch(function(){setSignedOutUI();});
+supabase.auth.onAuthStateChange(function(event,session){
+if(session&&session.user){setSignedInUI(session.user);}else{setSignedOutUI();}
+});
+function escapelessRender(){ }
+function loadMessages(){
+if(!currentUserId){return;}
+setChatStatus('Loading messages...');
+supabase.from('community_messages').select('id, content, created_at, user_id, profiles(display_name)').order('created_at',{ascending:true}).limit(100).then(function(res){
+if(res.error){setChatStatus('Error loading messages: '+res.error.message);return;}
+renderMessages(res.data||[]);
+setChatStatus('');
+}).catch(function(e){setChatStatus('Error loading messages: '+e.message);});
+}
+function renderMessages(rows){
+if(!messagesContainer)return;
+messagesContainer.innerHTML='';
+if(!rows.length){var empty=document.createElement('p');empty.textContent='No messages yet. Be the first to post!';messagesContainer.appendChild(empty);return;}
+rows.forEach(function(row){
+var item=document.createElement('div');
+item.className='message-item';
+var meta=document.createElement('div');
+meta.className='message-meta';
+var name=(row.profiles&&row.profiles.display_name)?row.profiles.display_name:'Member';
+meta.textContent=name+' • '+(row.created_at?new Date(row.created_at).toLocaleString():'');
+var text=document.createElement('div');
+text.className='message-text';
+text.textContent=row.content;
+item.appendChild(meta);
+item.appendChild(text);
+var actions=document.createElement('div');
+actions.className='message-actions';
+if(row.user_id===currentUserId){
+var delBtn=document.createElement('button');
+delBtn.type='button';
+delBtn.textContent='Delete';
+delBtn.addEventListener('click',function(){deleteMessage(row.id);});
+actions.appendChild(delBtn);
+}else{
+var repBtn=document.createElement('button');
+repBtn.type='button';
+repBtn.textContent='Report';
+repBtn.addEventListener('click',function(){reportMessage(row.id);});
+actions.appendChild(repBtn);
+}
+item.appendChild(actions);
+messagesContainer.appendChild(item);
+});
+}
+function deleteMessage(id){
+supabase.from('community_messages').delete().eq('id',id).then(function(res){
+if(res.error){setChatStatus('Error deleting message: '+res.error.message);return;}
+loadMessages();
+}).catch(function(e){setChatStatus('Error deleting message: '+e.message);});
+}
+function reportMessage(id){
+var reason=window.prompt('Please enter a reason for reporting this message:');
+if(!reason||!reason.trim()){return;}
+supabase.from('message_reports').insert({message_id:id,reporter_id:currentUserId,reason:reason.trim()}).then(function(res){
+if(res.error){setChatStatus('Error reporting message: '+res.error.message);return;}
+setChatStatus('Thank you. Your report has been submitted for review.');
+}).catch(function(e){setChatStatus('Error reporting message: '+e.message);});
+}
+if(sendMessageBtn)sendMessageBtn.addEventListener('click',function(){
+if(!currentUserId){setChatStatus('Please sign in to send messages.');return;}
+var content=messageInput?messageInput.value.trim():'';
+if(!content){setChatStatus('Message cannot be empty.');return;}
+if(content.length&gt;2000){setChatStatus('Message is too long (max 2000 characters).');return;}
+supabase.from('community_messages').insert({content:content,user_id:currentUserId}).then(function(res){
+if(res.error){setChatStatus('Error sending message: '+res.error.message);return;}
+if(messageInput)messageInput.value='';
+loadMessages();
+}).catch(function(e){setChatStatus('Error sending message: '+e.message);});
+});
+try{
+supabase.channel('community_messages_channel').on('postgres_changes',{event:'*',schema:'public',table:'community_messages'},function(){loadMessages();}).subscribe();
+}catch(e){}
+setInterval(function(){if(currentUserId){loadMessages();}},10000);
 var pI=document.getElementById('purpose-input'),pD=document.getElementById('purpose-display');
-var sP=lLS('fpf_purpose');if(pD&amp;&amp;sP)pD.textContent='Saved: '+sP;if(pI){pI.value=sP||'';document.getElementById('save-purpose-btn').addEventListener('click',function(){sLS('fpf_purpose',pI.value);pD.textContent='Saved: '+pI.value;});}
+var sP=lLS('fpf_purpose');if(pD&&sP)pD.textContent='Saved: '+sP;if(pI){pI.value=sP||'';document.getElementById('save-purpose-btn').addEventListener('click',function(){sLS('fpf_purpose',pI.value);pD.textContent='Saved: '+pI.value;});}
 var rI=document.getElementById('resilience-input'),rD=document.getElementById('resilience-display');
-var sR=lLS('fpf_resilience');if(rD&amp;&amp;sR)rD.textContent='Saved: '+sR;if(rI){rI.value=sR||'';document.getElementById('save-resilience-btn').addEventListener('click',function(){sLS('fpf_resilience',rI.value);rD.textContent='Saved: '+rI.value;});}
+var sR=lLS('fpf_resilience');if(rD&&sR)rD.textContent='Saved: '+sR;if(rI){rI.value=sR||'';document.getElementById('save-resilience-btn').addEventListener('click',function(){sLS('fpf_resilience',rI.value);rD.textContent='Saved: '+rI.value;});}
 var gI=document.getElementById('goal-input'),gD=document.getElementById('goals-display');
 var gL=lLS('fpf_goals')||[];
 function rG(){if(gD)gD.innerHTML='&lt;ul&gt;'+gL.map(function(g){return'&lt;li&gt;'+g+'&lt;/li&gt;';}).join('')+'&lt;/ul&gt;';}
-rG();if(gI)document.getElementById('save-goal-btn').addEventListener('click',function(){var t=gI.value.trim();if(t){gL.push(t);sLS('fpf_goals',gL);rG();gI.value='';}});
+rG();if(document.getElementById('save-goal-btn'))document.getElementById('save-goal-btn').addEventListener('click',function(){var t=gI.value.trim();if(t){gL.push(t);sLS('fpf_goals',gL);rG();gI.value='';}});
 var sW=document.getElementById('start-weight'),cW=document.getElementById('current-weight'),pDsp=document.getElementById('progress-display');
 var sPg=lLS('fpf_progress');if(sPg){if(sW)sW.value=sPg.start||'';if(cW)cW.value=sPg.current||'';if(pDsp)pDsp.textContent='Start: '+sPg.start+' lbs, Current: '+sPg.current+' lbs, Change: '+(sPg.current-sPg.start).toFixed(1)+' lbs';}
 if(document.getElementById('save-progress-btn'))document.getElementById('save-progress-btn').addEventListener('click',function(){var s=parseFloat(sW.value)||0,c=parseFloat(cW.value)||0;sLS('fpf_progress',{start:s,current:c});pDsp.textContent='Start: '+s+' lbs, Current: '+c+' lbs, Change: '+(c-s).toFixed(1)+' lbs';});
