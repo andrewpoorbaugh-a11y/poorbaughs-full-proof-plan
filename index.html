@@ -1,166 +1,365 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Poorbaughs Full Proof Plan</title>
-<style>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;Poorbaughs Full Proof Plan&lt;/title&gt;
+&lt;style&gt;
+:root{--bg:#0a0a0c;--panel:#141419;--panel2:#1c1c23;--red:#d21f2b;--red2:#8f121b;--gold:#d4af37;--gold2:#f0cd6d;--blue:#0055ff;--ink:#f3efe6;--mut:#aba59b}
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#101820;color:#f5f5f5;line-height:1.6}
-header{padding:48px 22px;text-align:center;background:linear-gradient(135deg,#142b25,#243d32)}
-header h1{font-size:36px;margin:0 0 12px}
-header p{font-size:17px;color:#d5e5da}
-nav{position:sticky;top:0;background:#17221e;padding:12px;text-align:center;z-index:5}
-nav a{color:#fff;margin:0 10px;text-decoration:none;font-size:14px}
-main{max-width:850px;margin:auto;padding:20px}
-section{background:#1b2924;padding:24px;border-radius:16px;margin:20px 0}
-h2{color:#a8d5b6;margin-top:0}
-.hero{text-align:center}
-.button{display:inline-block;background:#65b77d;color:#102016;padding:14px 24px;border-radius:10px;text-decoration:none;font-weight:bold;margin:10px 0}
-.button:hover{background:#83d69b}
-.price{font-size:30px;font-weight:bold}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--ink);line-height:1.65}
+h1,h2,h3,.brand,nav a,.btn,.tag,.price{font-family:Arial,Helvetica,sans-serif}
+header{padding:44px 22px;text-align:center;background:linear-gradient(135deg,#0a0a0c 0%,#171015 55%,#2a0d12 100%);border-bottom:2px solid var(--gold)}
+.brand{font-size:36px;margin:0 0 10px;letter-spacing:1px;color:var(--gold2);text-transform:uppercase}
+.brand span{color:var(--red)}
+header p{font-size:17px;color:var(--mut);margin:0 auto;max-width:720px}
+nav{position:sticky;top:0;z-index:50;background:#0c0c10;border-bottom:1px solid var(--gold);padding:10px 8px;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.6)}
+nav a{color:var(--gold2);margin:0 8px;text-decoration:none;font-size:14px;font-weight:bold;letter-spacing:.5px;padding:7px 12px;border-radius:8px;border:1px solid transparent}
+nav a:hover{border-color:var(--gold);color:#fff;background:#191922}
+main{max-width:920px;margin:auto;padding:20px}
+section{background:var(--panel);padding:26px;border-radius:16px;margin:22px 0;border:1px solid #26262e}
+h2{color:var(--gold2);margin-top:0}
+.bluepanel{border-radius:16px;padding:44px 28px;text-align:center;background:radial-gradient(120% 140% at 20% 10%,#00c8ff 0%,#0055ff 45%,#002a9e 100%);border:1px solid #3d7bff;color:#fff}
+.bluepanel h2{color:#fff;font-size:30px;margin:0 0 10px;text-shadow:0 2px 10px rgba(0,0,20,.5)}
+.bluepanel p{max-width:660px;margin:8px auto;color:#eaf4ff}
+.panelnote{font-size:12px;color:#d8e9ff;margin-top:18px;font-style:italic}
+.card{background:var(--panel2);border:1px solid #2c2c36;border-radius:14px;padding:20px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;padding:13px 26px;border-radius:10px;text-decoration:none;font-weight:bold;margin:10px 6px 0 0;border:1px solid var(--gold);cursor:pointer;font-size:15px}
+.btn:hover{filter:brightness(1.15)}
+.btn.alt{background:#101014;color:var(--gold2)}
+.price{font-size:34px;font-weight:bold;color:var(--gold2)}
+.tag{display:inline-block;background:#101014;color:var(--red);border:1px solid var(--red);border-radius:999px;padding:4px 14px;font-size:12px;font-weight:bold;letter-spacing:1.5px}
 ul{padding-left:22px}
-.small{font-size:13px;color:#bdc9c1}
-footer{text-align:center;padding:30px;color:#b9c3bd}
-input[type=number]{width:100%;padding:12px;border-radius:8px;border:0;margin:7px 0 15px}
-.result{font-size:18px;font-weight:bold;color:#a8d5b6}
-</style>
-</head>
-<body>
+.small{font-size:13px;color:var(--mut)}
+.caveat{border-left:4px solid var(--red);background:#1a1013;padding:12px 16px;border-radius:0 10px 10px 0;font-size:14px;color:#e8d9c9;margin:14px 0}
+input,select{width:100%;padding:11px;border-radius:8px;border:1px solid #3a3a45;background:#0e0e12;color:var(--ink);margin:6px 0 14px;font-size:15px}
+label{font-size:14px;color:var(--gold2);font-weight:bold}
+.result{font-size:17px;font-weight:bold;color:var(--gold2)}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{border:1px solid #2c2c36;padding:9px 12px;text-align:left;font-size:14px}
+th{background:#101014;color:var(--gold2)}
+.expcard{display:inline-block;background:#101014;border:2px solid #3a3a45;border-radius:14px;padding:18px 22px;margin:10px;cursor:pointer;min-width:230px;text-align:center}
+.expcard:hover{border-color:var(--gold)}
+.expcard.active{border-color:var(--red);background:#1d1013}
+.expcard b{display:block;color:var(--gold2);font-size:16px}
+.hidden{display:none}
+.err{color:#ff6b74;font-size:14px;font-weight:bold}
+#onboarding{border:2px solid var(--gold);background:linear-gradient(160deg,#141419,#1d1216)}
+footer{text-align:center;padding:32px 20px;color:var(--mut);border-top:1px solid #26262e}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
 
-<header>
-<h1>Poorbaughs Full Proof Plan</h1>
-<p>Build better habits. Make smarter choices. Create lasting progress.</p>
-<a class="button" href="#membership">Get Started</a>
-</header>
+&lt;section id="onboarding" class="hidden"&gt;
+&lt;h2&gt;Welcome! Quick Profile Setup&lt;/h2&gt;
+&lt;p&gt;Before we personalize anything, tell us where you are starting from. Pick exactly one workout experience choice:&lt;/p&gt;
+&lt;div style="text-align:center"&gt;
+&lt;div class="expcard" id="expNone" onclick="pickExp('No workout experience')"&gt;&lt;b&gt;No workout experience&lt;/b&gt;&lt;span class="small"&gt;Complete beginner or getting back to it&lt;/span&gt;&lt;/div&gt;
+&lt;div class="expcard" id="expSome" onclick="pickExp('Some workout experience')"&gt;&lt;b&gt;Some workout experience&lt;/b&gt;&lt;span class="small"&gt;You have trained before, on and off&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id="profileFields" class="hidden"&gt;
+&lt;label for="fAge"&gt;Age&lt;/label&gt;
+&lt;input type="number" id="fAge" min="18" max="120" placeholder="Your age (18+)"&gt;
+&lt;label for="fHeight"&gt;Height&lt;/label&gt;
+&lt;input type="number" id="fHeight" min="50" max="270" placeholder="Example: 175 (cm) or 69 (inches)"&gt;
+&lt;label for="fWeight"&gt;Starting weight&lt;/label&gt;
+&lt;input type="number" id="fWeight" min="50" max="700" step="0.1" placeholder="Example: 85 (kg) or 187 (lb)"&gt;
+&lt;label for="fUnits"&gt;Units&lt;/label&gt;
+&lt;select id="fUnits"&gt;&lt;option value="metric"&gt;Metric (cm, kg)&lt;/option&gt;&lt;option value="imperial"&gt;Imperial (inches, lb)&lt;/option&gt;&lt;/select&gt;
+&lt;label for="fGoal"&gt;Your goal&lt;/label&gt;
+&lt;select id="fGoal"&gt;
+&lt;option value=""&gt;Choose a goal...&lt;/option&gt;
+&lt;option&gt;Lose weight&lt;/option&gt;
+&lt;option&gt;Build strength and muscle&lt;/option&gt;
+&lt;option&gt;Improve overall health and energy&lt;/option&gt;
+&lt;option&gt;Build consistent habits&lt;/option&gt;
+&lt;/select&gt;
+&lt;p class="err hidden" id="formErr"&gt;&lt;/p&gt;
+&lt;button class="btn" onclick="saveProfile()"&gt;Save My Profile&lt;/button&gt;
+&lt;p class="small"&gt;&lt;strong&gt;Privacy notice: this profile is stored only in your browser, on this device (local storage). It is not a real cloud account, nothing is uploaded to us, and we cannot sync, share, or recover it. Clearing browser data erases it.&lt;/strong&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;/section&gt;
 
-<nav>
-<a href="#program">Program</a>
-<a href="#nutrition">Nutrition</a>
-<a href="#movement">Movement</a>
-<a href="#membership">Membership</a>
-</nav>
+&lt;header&gt;
+&lt;h1 class="brand"&gt;Poorbaughs &lt;span&gt;Full Proof Plan&lt;/span&gt;&lt;/h1&gt;
+&lt;p&gt;Black-tie discipline. Everyday habits. Premium guidance for gradual, realistic progress.&lt;/p&gt;
+&lt;/header&gt;
 
-<main>
-<section class="hero">
-<h2>Your journey starts here</h2>
-<p>A straightforward weight-management education program focused on practical nutrition, movement, consistency, and everyday habits.</p>
-</section>
+&lt;nav&gt;
+&lt;a href="#profile"&gt;My Profile&lt;/a&gt;
+&lt;a href="#progress"&gt;Progress&lt;/a&gt;
+&lt;a href="#mealprep"&gt;Meal Prep&lt;/a&gt;
+&lt;a href="#plan"&gt;The Plan&lt;/a&gt;
+&lt;a href="#membership"&gt;Membership&lt;/a&gt;
+&lt;a href="#fuelgear"&gt;Fuel &amp; Gear&lt;/a&gt;
+&lt;/nav&gt;
 
-<section id="program">
-<h2>What You'll Get</h2>
-<ul>
-<li>Simple nutrition education</li>
-<li>Meal-planning guidance</li>
-<li>Beginner-friendly workout ideas</li>
-<li>Weekly progress and habit tracking</li>
-<li>A practical four-week starting roadmap</li>
-</ul>
-</section>
+&lt;main&gt;
 
-<section id="nutrition">
-<h2>Nutrition Basics</h2>
-<p>Build meals around a balance of protein, vegetables and fruit, fiber-rich carbohydrates, and healthy fats.</p>
-<ul>
-<li>Choose water regularly.</li>
-<li>Include protein in your meals.</li>
-<li>Plan meals before you get hungry.</li>
-<li>Pay attention to portions without obsessing over them.</li>
-<li>Focus on consistency instead of perfection.</li>
-</ul>
-</section>
+&lt;section id="home"&gt;
+&lt;div class="bluepanel"&gt;
+&lt;h2&gt;Gradual, Realistic Progress&lt;/h2&gt;
+&lt;p&gt;The Full Proof Plan is built around steady habits, practical nutrition, and beginner-friendly movement. Progress is usually gradual and different for everyone. We do not show extreme before-and-after transformations, and we make no guarantees about weight loss or specific results.&lt;/p&gt;
+&lt;a class="btn" href="#membership"&gt;Become a Member&lt;/a&gt;
+&lt;p class="panelnote"&gt;The vivid blue panel above is stylized illustrative artwork. It is not a photograph of any real person, and no one pictured or implied is an actual customer.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/section&gt;
 
-<section id="movement">
-<h2>Beginner Movement Plan</h2>
-<p>Start at a comfortable level and adjust to your abilities.</p>
-<ul>
-<li>Walk for 10–20 minutes at a comfortable pace.</li>
-<li>Try chair squats or bodyweight squats.</li>
-<li>Try wall push-ups.</li>
-<li>Stretch gently after activity.</li>
-<li>Allow recovery time between harder workouts.</li>
-</ul>
-<p>Stop if you experience pain, dizziness, or unusual shortness of breath.</p>
-</section>
+&lt;section id="profile"&gt;
+&lt;h2&gt;My Profile&lt;/h2&gt;
+&lt;div id="profileEmpty"&gt;
+&lt;p&gt;No profile saved yet on this device. Use the setup prompt at the top of the page, or the button below, to create one.&lt;/p&gt;
+&lt;button class="btn alt" onclick="showOnboarding(true)"&gt;Set Up My Profile&lt;/button&gt;
+&lt;/div&gt;
+&lt;div id="profileSummary" class="hidden"&gt;
+&lt;div class="card" id="profileCard"&gt;&lt;/div&gt;
+&lt;button class="btn alt" onclick="showOnboarding(true)"&gt;Edit My Profile&lt;/button&gt;
+&lt;button class="btn alt" onclick="clearProfile()"&gt;Delete Saved Profile&lt;/button&gt;
+&lt;p class="small"&gt;&lt;strong&gt;Reminder: your profile lives only in this browser on this device. It is not a real cloud account. No data is sent to Poorbaughs, and there is no login, password, or sync.&lt;/strong&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;/section&gt;
 
-<section>
-<h2>Your Four-Week Roadmap</h2>
-<h3>Week 1 — Build your foundation</h3>
-<p>Track your habits, drink water, and establish a realistic routine.</p>
-<h3>Week 2 — Improve your meals</h3>
-<p>Practice balanced meals and plan ahead.</p>
-<h3>Week 3 — Build consistency</h3>
-<p>Find movement you enjoy and gradually build your routine.</p>
-<h3>Week 4 — Review your progress</h3>
-<p>Look at your habits, celebrate improvements, and set your next goals.</p>
-</section>
+&lt;section id="progress"&gt;
+&lt;h2&gt;Progress: BMI Estimate and Weight Check-Ins&lt;/h2&gt;
+&lt;div class="caveat"&gt;BMI is only a rough screening measure. It is not a diagnosis, it does not measure body fat or fitness, and it does not account for muscle mass, bone density, age, sex, or ethnicity. Use it as one loose data point, never as a verdict on your health, and talk to a qualified healthcare professional about your individual situation.&lt;/div&gt;
+&lt;div class="card"&gt;
+&lt;h3&gt;BMI Estimate&lt;/h3&gt;
+&lt;label for="bmiHeight"&gt;Height (cm or inches)&lt;/label&gt;
+&lt;input type="number" id="bmiHeight" placeholder="Example: 175 (cm) or 69 (in)"&gt;
+&lt;label for="bmiWeight"&gt;Weight (kg or lb)&lt;/label&gt;
+&lt;input type="number" id="bmiWeight" placeholder="Example: 85 (kg) or 187 (lb)"&gt;
+&lt;label for="bmiUnits"&gt;Units&lt;/label&gt;
+&lt;select id="bmiUnits"&gt;&lt;option value="metric"&gt;Metric (cm, kg)&lt;/option&gt;&lt;option value="imperial"&gt;Imperial (inches, lb)&lt;/option&gt;&lt;/select&gt;
+&lt;button class="btn" onclick="calcBMI()"&gt;Estimate My BMI&lt;/button&gt;
+&lt;p class="result" id="bmiResult"&gt;&lt;/p&gt;
+&lt;p class="small"&gt;Your values are used only in this browser session to compute BMI. Nothing is uploaded anywhere.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="card"&gt;
+&lt;h3&gt;Weight Check-In History&lt;/h3&gt;
+&lt;p class="small"&gt;Log your weight regularly to see your ongoing trend. Trends over weeks matter far more than any single number. Stored locally on this device only.&lt;/p&gt;
+&lt;label for="ckDate"&gt;Date&lt;/label&gt;
+&lt;input type="date" id="ckDate"&gt;
+&lt;label for="ckWeight"&gt;Weight&lt;/label&gt;
+&lt;input type="number" id="ckWeight" step="0.1" placeholder="Weight value"&gt;
+&lt;label for="ckUnits"&gt;Units&lt;/label&gt;
+&lt;select id="ckUnits"&gt;&lt;option value="kg"&gt;kg&lt;/option&gt;&lt;option value="lb"&gt;lb&lt;/option&gt;&lt;/select&gt;
+&lt;button class="btn" onclick="addCheckin()"&gt;Add Check-In&lt;/button&gt;
+&lt;p id="ckSummary" class="result"&gt;&lt;/p&gt;
+&lt;div id="ckTableWrap"&gt;&lt;/div&gt;
+&lt;button class="btn alt" onclick="clearCheckins()"&gt;Clear Check-In History&lt;/button&gt;
+&lt;/div&gt;
+&lt;/section&gt;
 
-<section>
-<h2>Daily Habit Tracker</h2>
-<p>Check off the habits you complete each day.</p>
-<label><input type="checkbox"> Drank enough water</label><br>
-<label><input type="checkbox"> Ate balanced meals</label><br>
-<label><input type="checkbox"> Got some movement</label><br>
-<label><input type="checkbox"> Got adequate rest</label><br>
-<label><input type="checkbox"> Made time for myself</label>
-</section>
+&lt;section id="mealprep"&gt;
+&lt;h2&gt;Meal Prep&lt;/h2&gt;
+&lt;div class="bluepanel" style="padding:22px"&gt;
+&lt;p style="margin:0"&gt;Practical kitchen guidance: prep once, eat well all week.&lt;/p&gt;
+&lt;p class="panelnote" style="margin-top:8px"&gt;Stylized blue panel. Illustrative artwork only, not a photo of any real customer or meal.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="card"&gt;
+&lt;h3&gt;A Simple Weekly Prep Routine&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Pick 2-3 proteins you like (chicken, turkey, eggs, tofu, Greek yogurt, canned fish) and cook them in one batch.&lt;/li&gt;
+&lt;li&gt;Cook a big pot of a fiber-rich carbohydrate: rice, oats, potatoes, pasta, or beans.&lt;/li&gt;
+&lt;li&gt;Wash and chop vegetables you will actually eat; keep some options that need no cooking (bagged salad, baby carrots, fruit).&lt;/li&gt;
+&lt;li&gt;Assemble simple balanced plates: protein + vegetable/fruit + fiber-rich carb + a healthy fat.&lt;/li&gt;
+&lt;li&gt;Plan meals before you get hungry, and keep visible water nearby during the day.&lt;/li&gt;
+&lt;li&gt;Portion into containers so the healthy choice is the easy choice.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="card"&gt;
+&lt;h3&gt;Food Safety Basics&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Refrigerate cooked food within 2 hours of cooking.&lt;/li&gt;
+&lt;li&gt;Most cooked leftovers keep 3-4 days in the fridge; freeze what you will not eat in time.&lt;/li&gt;
+&lt;li&gt;Reheat leftovers until steaming hot all the way through.&lt;/li&gt;
+&lt;li&gt;Wash surfaces and hands, and keep raw and ready-to-eat foods separate.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="caveat"&gt;This meal-prep guidance is general education only. We do not derive medical meal prescriptions, calorie targets, or diet plans from your BMI or from any single number. Individual nutrition needs vary widely; for personalized guidance, consult a registered dietitian or your healthcare professional.&lt;/div&gt;
+&lt;/section&gt;
 
-<section>
-<h2>Calorie Needs Estimator</h2>
-<p>This rough estimate is for general education, not a medical prescription.</p>
-<label>Age</label>
-<input type="number" id="age" min="18" max="100" placeholder="Your age">
-<label>Height in centimeters</label>
-<input type="number" id="height" placeholder="Example: 175">
-<label>Weight in kilograms</label>
-<input type="number" id="weight" placeholder="Example: 85">
-<label>Activity level</label>
-<select id="activity" style="width:100%;padding:12px;border-radius:8px">
-<option value="1.2">Mostly sitting</option>
-<option value="1.375">Light activity</option>
-<option value="1.55">Moderate activity</option>
-<option value="1.725">Very active</option>
-</select>
-<button class="button" onclick="estimate()">Estimate maintenance calories</button>
-<p class="result" id="result"></p>
-</section>
+&lt;section id="plan"&gt;
+&lt;h2&gt;The Plan&lt;/h2&gt;
+&lt;div class="card"&gt;
+&lt;h3&gt;Your Four-Week Roadmap&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Week 1 - Build your foundation:&lt;/strong&gt; track your habits, drink water, and establish a realistic routine.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Week 2 - Improve your meals:&lt;/strong&gt; practice balanced plates and plan ahead with one batch-cook session.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Week 3 - Build consistency:&lt;/strong&gt; find movement you enjoy and gradually build your routine.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Week 4 - Review your progress:&lt;/strong&gt; look at your habits and check-ins, celebrate real improvements, and set your next goal.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="card"&gt;
+&lt;h3&gt;Beginner Movement Ideas&lt;/h3&gt;
+&lt;p&gt;Start at a comfortable level and adjust to your abilities. If you chose "No workout experience" in your profile, treat these as gentle entry points; if you chose "Some workout experience", use them as a warm-up base and build gradually.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Walk for 10-20 minutes at a comfortable pace.&lt;/li&gt;
+&lt;li&gt;Try chair squats or bodyweight squats.&lt;/li&gt;
+&lt;li&gt;Try wall push-ups.&lt;/li&gt;
+&lt;li&gt;Stretch gently after activity.&lt;/li&gt;
+&lt;li&gt;Allow recovery time between harder workouts.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Stop if you experience pain, dizziness, or unusual shortness of breath.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="card"&gt;
+&lt;h3&gt;Daily Habit Tracker&lt;/h3&gt;
+&lt;label&gt;&lt;input type="checkbox" style="width:auto;margin-right:8px"&gt; Drank enough water&lt;/label&gt;&lt;br&gt;
+&lt;label&gt;&lt;input type="checkbox" style="width:auto;margin-right:8px"&gt; Ate balanced meals&lt;/label&gt;&lt;br&gt;
+&lt;label&gt;&lt;input type="checkbox" style="width:auto;margin-right:8px"&gt; Got some movement&lt;/label&gt;&lt;br&gt;
+&lt;label&gt;&lt;input type="checkbox" style="width:auto;margin-right:8px"&gt; Got adequate rest&lt;/label&gt;&lt;br&gt;
+&lt;label&gt;&lt;input type="checkbox" style="width:auto;margin-right:8px"&gt; Made time for myself&lt;/label&gt;
+&lt;/div&gt;
+&lt;/section&gt;
 
-<section id="membership" class="hero">
-<h2>Become a Member</h2>
-<p>Get access to the Poorbaughs weight-loss education program.</p>
-<div class="price">$1.99/month</div>
-<p><strong>First 30 days free.</strong> Then $1.99 per month. Cancel anytime through PayPal.</p>
-<a class="button" href="https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=P-60V162577E767543YNMRRDJA">Subscribe with PayPal</a>
-<p class="small">PayPal handles subscription checkout and billing. Review the terms shown by PayPal before subscribing.</p>
-</section>
+&lt;section id="membership"&gt;
+&lt;h2&gt;Membership&lt;/h2&gt;
+&lt;p&gt;Get access to the Poorbaughs weight-management education program.&lt;/p&gt;
+&lt;div class="price"&gt;$1.99/month&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;First 30 days free.&lt;/strong&gt; Then $1.99 per month. Cancel anytime through PayPal.&lt;/p&gt;
+&lt;a class="btn" href="https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=P-60V162577E767543YNMRRDJA" target="_blank" rel="noopener"&gt;Subscribe with PayPal&lt;/a&gt;
+&lt;p class="small"&gt;PayPal handles subscription checkout and billing. Review the terms shown by PayPal before subscribing.&lt;/p&gt;
+&lt;div class="caveat"&gt;We make no guarantees about weight loss or specific results. Membership provides educational content and tools; your results depend on your own actions and vary from person to person.&lt;/div&gt;
+&lt;/section&gt;
 
-<section>
-<h2>Important Health Information</h2>
-<p>This website provides general educational information only. It does not provide medical advice, diagnosis, or treatment. Weight-management needs differ from person to person. Speak with a qualified healthcare professional before making significant dietary or exercise changes.</p>
-</section>
-</main>
+&lt;section id="fuelgear"&gt;
+&lt;h2&gt;Fuel &amp; Gear&lt;/h2&gt;
+&lt;p&gt;A future home for Poorbaughs-branded essentials. Nothing is for sale yet, and no products can be purchased on this page.&lt;/p&gt;
+&lt;div class="grid"&gt;
+&lt;div class="card" style="text-align:center"&gt;&lt;span class="tag"&gt;COMING SOON&lt;/span&gt;&lt;h3&gt;Protein Products&lt;/h3&gt;&lt;p class="small"&gt;Idea stage only. No protein products are available for purchase right now.&lt;/p&gt;&lt;/div&gt;
+&lt;div class="card" style="text-align:center"&gt;&lt;span class="tag"&gt;COMING SOON&lt;/span&gt;&lt;h3&gt;Energy Drinks&lt;/h3&gt;&lt;p class="small"&gt;Idea stage only. No energy drinks are available for purchase right now.&lt;/p&gt;&lt;/div&gt;
+&lt;div class="card" style="text-align:center"&gt;&lt;span class="tag"&gt;COMING SOON&lt;/span&gt;&lt;h3&gt;Apparel&lt;/h3&gt;&lt;p class="small"&gt;Idea stage only. No apparel is available for purchase right now.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p class="small"&gt;There are no checkout buttons, prices, or purchase links on this tab. When products launch, details will be announced here first.&lt;/p&gt;
+&lt;/section&gt;
 
-<footer>
-<p>© 2026 Poorbaughs Full Proof Plan</p>
-<p>Educational resources for healthier everyday habits.</p>
-</footer>
+&lt;section id="disclaimer"&gt;
+&lt;h2&gt;Important Health Information&lt;/h2&gt;
+&lt;p&gt;This website provides general educational information only. It does not provide medical advice, diagnosis, or treatment. Weight-management needs differ from person to person. Speak with a qualified healthcare professional before making significant dietary or exercise changes.&lt;/p&gt;
+&lt;p&gt;BMI, shown on this site, is only a rough screening measure and not a diagnosis. We avoid weight-loss guarantees and never promise specific results. Any imagery on this site is stylized illustrative artwork; no depicted person is an actual customer, and no misleading results are presented.&lt;/p&gt;
+&lt;/section&gt;
 
-<script>
-function estimate(){
- const age=Number(document.getElementById('age').value);
- const height=Number(document.getElementById('height').value);
- const weight=Number(document.getElementById('weight').value);
- const activity=Number(document.getElementById('activity').value);
- const result=document.getElementById('result');
- if(!age||!height||!weight||age<18||height<100||weight<30){
- result.textContent="Please enter valid adult measurements.";
- return;
- }
- const bmr=10*weight+6.25*height-5*age-78;
- const maintenance=Math.round(bmr*activity);
- result.textContent="Estimated maintenance: "+maintenance+" calories/day. This is a rough estimate, not a prescribed target.";
+&lt;/main&gt;
+
+&lt;footer&gt;
+&lt;p&gt;&amp;copy; 2026 Poorbaughs Full Proof Plan&lt;/p&gt;
+&lt;p class="small"&gt;Educational resources for healthier everyday habits. Profile and check-in data are stored only in your browser on your device (local storage) - not in a cloud account. This site provides general educational information only and is not medical advice. Consult a healthcare professional before making significant changes.&lt;/p&gt;
+&lt;/footer&gt;
+
+&lt;script&gt;
+var PKEY='pfp_profile_v1';
+var CKEY='pfp_checkins_v1';
+var pendingExp='';
+function $(id){return document.getElementById(id);}
+function loadProfile(){try{return JSON.parse(localStorage.getItem(PKEY));}catch(e){return null;}}
+function loadCheckins(){try{return JSON.parse(localStorage.getItem(CKEY))||[];}catch(e){return [];}}
+function toKg(v,u){return (u==='lb'||u==='imperial')?v*0.45359237:v;}
+function toM(v,u){return (u==='imperial'||u==='in')?v*0.0254:v/100;}
+function pickExp(e){
+pendingExp=e;
+$('expNone').className='expcard'+(e==='No workout experience'?' active':'');
+$('expSome').className='expcard'+(e==='Some workout experience'?' active':'');
+$('profileFields').classList.remove('hidden');
 }
-</script>
-</body>
-</html>
+function showOnboarding(pre){
+var ob=$('onboarding');
+ob.classList.remove('hidden');
+var p=loadProfile();
+if(p){
+pendingExp=p.experience;
+$('expNone').className='expcard'+(p.experience==='No workout experience'?' active':'');
+$('expSome').className='expcard'+(p.experience==='Some workout experience'?' active':'');
+$('profileFields').classList.remove('hidden');
+$('fAge').value=p.age;$('fHeight').value=p.height;$('fWeight').value=p.weight;$('fUnits').value=p.units;$('fGoal').value=p.goal;
+}else if(pre){$('profileFields').classList.remove('hidden');}
+ob.scrollIntoView({behavior:'smooth'});
+}
+function saveProfile(){
+var err=$('formErr');err.classList.add('hidden');
+if(!pendingExp){err.textContent='Please choose one of the two workout experience options.';err.classList.remove('hidden');return;}
+var age=Number($('fAge').value),height=Number($('fHeight').value),weight=Number($('fWeight').value);
+var goal=$('fGoal').value,units=$('fUnits').value;
+if(!age||age&lt;18||age&gt;120){err.textContent='Please enter an age between 18 and 120.';err.classList.remove('hidden');return;}
+if(!height||height&lt;=0||!weight||weight&lt;=0){err.textContent='Please enter valid height and starting weight.';err.classList.remove('hidden');return;}
+if(!goal){err.textContent='Please choose a goal.';err.classList.remove('hidden');return;}
+var p={experience:pendingExp,age:age,height:height,weight:weight,goal:goal,units:units,savedAt:new Date().toISOString()};
+localStorage.setItem(PKEY,JSON.stringify(p));
+$('onboarding').classList.add('hidden');
+renderProfile();renderProgress();
+}
+function clearProfile(){
+if(confirm('Delete the profile saved in this browser? This cannot be undone.')){
+localStorage.removeItem(PKEY);renderProfile();
+}
+}
+function renderProfile(){
+var p=loadProfile();
+if(!p){$('profileEmpty').classList.remove('hidden');$('profileSummary').classList.add('hidden');return;}
+$('profileEmpty').classList.add('hidden');
+$('profileSummary').classList.remove('hidden');
+$('profileCard').innerHTML='&lt;p&gt;&lt;strong&gt;Workout experience:&lt;/strong&gt; '+p.experience+'&lt;/p&gt;'+
+'&lt;p&gt;&lt;strong&gt;Age:&lt;/strong&gt; '+p.age+'&lt;/p&gt;'+
+'&lt;p&gt;&lt;strong&gt;Height:&lt;/strong&gt; '+p.height+(p.units==='metric'?' cm':' in')+'&lt;/p&gt;'+
+'&lt;p&gt;&lt;strong&gt;Starting weight:&lt;/strong&gt; '+p.weight+(p.units==='metric'?' kg':' lb')+'&lt;/p&gt;'+
+'&lt;p&gt;&lt;strong&gt;Goal:&lt;/strong&gt; '+p.goal+'&lt;/p&gt;'+
+'&lt;p class="small"&gt;Saved on '+new Date(p.savedAt).toLocaleString()+' - stored only in this browser (device-local, not a cloud account).&lt;/p&gt;';
+}
+function calcBMI(){
+var h=Number($('bmiHeight').value),w=Number($('bmiWeight').value),u=$('bmiUnits').value;
+var out=$('bmiResult');
+if(!h||!w||h&lt;=0||w&lt;=0){out.textContent='Please enter valid height and weight.';return;}
+var m=toM(h,u==='metric'?'cm':'in'),k=toKg(w,u);
+var bmi=k/(m*m);
+var band;
+if(bmi&lt;18.5){band='Below the typical adult screening range';}
+else if(bmi&lt;25){band='Within the typical adult screening range';}
+else if(bmi&lt;30){band='Above the typical adult screening range';}
+else{band='Well above the typical adult screening range';}
+out.textContent='BMI estimate: '+bmi.toFixed(1)+' ('+band+'). Reminder: BMI is only a rough screening measure, not a diagnosis.';
+}
+function addCheckin(){
+var w=Number($('ckWeight').value),u=$('ckUnits').value,d=$('ckDate').value;
+if(!w||w&lt;=0){alert('Please enter a valid weight.');return;}
+if(!d){d=new Date().toISOString().slice(0,10);}
+var list=loadCheckins();
+list.push({date:d,weight:w,units:u});
+localStorage.setItem(CKEY,JSON.stringify(list));
+$('ckWeight').value='';
+renderCheckins();
+}
+function clearCheckins(){
+if(confirm('Clear all weight check-ins saved in this browser?')){localStorage.removeItem(CKEY);renderCheckins();}
+}
+function renderCheckins(){
+var list=loadCheckins().slice().sort(function(a,b){return a.date&lt;b.date?-1:1;});
+var wrap=$('ckTableWrap'),sum=$('ckSummary');
+if(!list.length){wrap.innerHTML='';sum.textContent='No check-ins yet on this device. Add your first one above.';return;}
+var rows='';
+for(var i=list.length-1;i&gt;=0;i--){rows+='&lt;tr&gt;&lt;td&gt;'+list[i].date+'&lt;/td&gt;&lt;td&gt;'+list[i].weight+' '+(list[i].units==='lb'?'lb':'kg')+' (&#8776; '+toKg(list[i].weight,list[i].units).toFixed(1)+' kg)&lt;/td&gt;&lt;/tr&gt;';}
+wrap.innerHTML='&lt;table&gt;&lt;tr&gt;&lt;th&gt;Date&lt;/th&gt;&lt;th&gt;Weight&lt;/th&gt;&lt;/tr&gt;'+rows+'&lt;/table&gt;';
+var p=loadProfile();
+var msg=list.length+' check-in(s) saved locally on this device.';
+if(p){
+var startKg=toKg(p.weight,p.units);
+var lastKg=toKg(list[list.length-1].weight,list[list.length-1].units);
+var diff=lastKg-startKg;
+msg+=' Change since starting weight: '+(diff&gt;0?'+':'')+diff.toFixed(1)+' kg. Small changes over time are normal and healthy - no guarantees are made about any result.';
+}
+sum.textContent=msg;
+}
+function renderProgress(){
+var p=loadProfile();
+if(p){
+$('bmiHeight').value=p.height;
+$('bmiWeight').value=p.weight;
+$('bmiUnits').value=p.units;
+$('ckUnits').value=p.units==='metric'?'kg':'lb';
+}
+$('ckDate').value=new Date().toISOString().slice(0,10);
+renderCheckins();
+}
+if(!loadProfile()){$('onboarding').classList.remove('hidden');}
+renderProfile();
+renderProgress();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
