@@ -177,6 +177,14 @@
       .f-dropdown,.f-chevron{transition:none}
       .js .panel.panel-enter{animation:none}
     }
+
+    /* Start Here tab: above FULLPROOF, visually distinct in gold */
+    .tab-start{background:var(--gold);color:#111;border-color:var(--gold);margin-bottom:.35rem}
+    .tab-start:hover{color:#111;background:#f0cd7d}
+    .tab-start[aria-selected="true"]{background:var(--gold);color:#111;border-color:#fff;box-shadow:0 0 0 2px var(--red-dark)}
+    .tab-start .letter-chip{background:var(--red);color:#fff}
+    .tab-start[aria-selected="true"] .letter-chip{background:var(--red-dark);color:#fff}
+    #path-none,#path-some{scroll-margin-top:5.6rem}
   </style>
 </head>
 <body>
@@ -193,8 +201,9 @@
     </section>
 
     <div class="sidebar">
-    <div class="tablist" role="tablist" aria-label="FULLPROOF sections" aria-orientation="vertical">
-      <button class="tab" role="tab" id="tab-fitness" aria-controls="panel-fitness f-dropdown" aria-selected="true" aria-expanded="false" title="Click F Fitness to drop down the intro below it"><span class="letter-chip" aria-hidden="true">F</span><span>Fitness</span><span class="f-chevron" aria-hidden="true">&#9662;</span></button>
+    <div class="tablist" role="tablist" aria-label="Start Here and FULLPROOF sections" aria-orientation="vertical">
+      <button class="tab tab-start" role="tab" id="tab-start" aria-controls="panel-start" aria-selected="true"><span class="letter-chip" aria-hidden="true">&#9733;</span><span>Start Here</span></button>
+      <button class="tab" role="tab" id="tab-fitness" aria-controls="panel-fitness f-dropdown" aria-selected="false" tabindex="-1" aria-expanded="false" title="Click F Fitness to drop down the intro below it"><span class="letter-chip" aria-hidden="true">F</span><span>Fitness</span><span class="f-chevron" aria-hidden="true">&#9662;</span></button>
     <div class="f-dropdown collapsed" id="f-dropdown" inert>
     <div class="f-dropdown-inner">
     <div class="rail-intro">
@@ -217,6 +226,39 @@
     </div>
     </div>
 
+    <!-- START HERE (above FULLPROOF; where visitors land) -->
+    <section class="panel" role="tabpanel" id="panel-start" aria-labelledby="tab-start" tabindex="0">
+      <h2>Start Here</h2>
+      <p class="motto">Your journey to a healthier you starts here.</p>
+      <p>Welcome to Poorbaughs Full Proof Plan — a fitness and lifestyle community, not just a workout program. Training by experience level, community support, cheap and tasty meal prep, and simple tools to track your progress, all in one place.</p>
+      <p class="free-line"><strong>Completely free right now</strong> — no subscription, no payment, and no sign-up required. Just start.</p>
+      <h3>First: What Is Your Experience?</h3>
+      <p><strong>Do you have no experience working out, or some experience?</strong> Pick one and we will take you to the right path in Fitness.</p>
+      <div class="choice-grid">
+        <button type="button" class="choice" data-experience="none" aria-pressed="false">
+          <strong>No experience</strong>
+          I am new to working out, or it has been a long time. Start me easy, with low-impact options for every movement and plenty of walking.
+        </button>
+        <button type="button" class="choice" data-experience="some" aria-pressed="false">
+          <strong>Some experience</strong>
+          I have worked out before and want the progressed version — more reps and rounds, optional dumbbells, and movement intervals.
+        </button>
+      </div>
+      <p class="experience-result" aria-live="polite"></p>
+      <h3>How It Works</h3>
+      <ol>
+        <li><strong>Pick your experience level above</strong> — it takes you to your path in <a href="#panel-fitness" data-tab-link="tab-fitness">F — Fitness</a>, with demonstration videos for every movement.</li>
+        <li><strong>Follow the 4-week plan</strong> in Fitness, scaled to your level, with low-impact options built in.</li>
+        <li><strong>Eat simple and cheap</strong> with the 7-day meal prep, macros, and short cooking videos in <a href="#ull-lifestyle" data-tab-link="tab-lifestyle">L — Lifestyle</a> (part of the combined Unity, Lifestyle &amp; Longevity section).</li>
+        <li><strong>Track your progress</strong> with the BMI calculator, calorie tools, and progress log in <a href="#panel-focus" data-tab-link="tab-focus">F — Focus</a>.</li>
+        <li><strong>Keep going</strong> with <a href="#panel-purpose" data-tab-link="tab-purpose">Purpose</a>, <a href="#panel-resilience" data-tab-link="tab-resilience">Resilience</a>, <a href="#panel-ownership" data-tab-link="tab-ownership">Ownership</a>, and <a href="#panel-optimism" data-tab-link="tab-optimism">Optimism</a> — your why, getting back on track, accountability, and mindset.</li>
+      </ol>
+      <p>The letters down the left spell <strong>FULLPROOF</strong> — Fitness, Unity, Lifestyle, Longevity, Purpose, Resilience, Ownership, Optimism, Focus. Click any tab and it takes you to that section.</p>
+      <p><a class="btn" href="#free-program" data-jump-tab="tab-fitness">Read the Full Free Program</a></p>
+      <p class="note">A paid membership may be offered later, but access today is free. Using the program now does not sign you up for anything. Questions? Email <a href="mailto:andrewpoorbaugh@gmail.com">andrewpoorbaugh@gmail.com</a>.</p>
+      <div class="disclaimer"><strong>Disclaimer:</strong> This plan is for general fitness and nutrition education only and is not medical advice. Consult a healthcare professional before starting a new exercise or diet program. Results vary and no specific outcome is guaranteed.</div>
+    </section>
+
     <!-- F: FITNESS -->
     <section class="panel" role="tabpanel" id="panel-fitness" aria-labelledby="tab-fitness" tabindex="0">
       <h2>F — Fitness</h2>
@@ -234,7 +276,7 @@
           I have worked out before and want the progressed version — more reps and rounds, optional dumbbells, and movement intervals.
         </button>
       </div>
-      <p id="experience-result" aria-live="polite"></p>
+      <p id="experience-result" class="experience-result" aria-live="polite"></p>
       <h3>How the plan fits together</h3>
       <ul>
         <li><strong>Fitness:</strong> a 4-week structure matched to your experience level.</li>
@@ -1015,7 +1057,8 @@ My one focus for next week: ___________________________</pre></div>
       /* ---------- Tabs ---------- */
       var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
 
-      /* FULLPROOF rail: all 9 tabs are ALWAYS visible, spelling FULLPROOF.
+      /* Rail: Start Here tab above FULLPROOF (default landing panel), then
+         all 9 FULLPROOF tabs ALWAYS visible, spelling FULLPROOF.
          Clicking F Fitness toggles ONLY the intro block dropping down under F
          (default pulled up; click F to drop it down) and shows the Fitness panel. Clicking any tab
          drops its content down in the main area and takes you to it.
@@ -1133,20 +1176,27 @@ My one focus for next week: ___________________________</pre></div>
         });
       });
 
-      /* ---------- Experience choice ---------- */
-      var expResult = document.getElementById("experience-result");
+      /* ---------- Experience choice (Start Here + Fitness, kept in sync) ---------- */
       document.querySelectorAll("[data-experience]").forEach(function (btn) {
         btn.addEventListener("click", function () {
           var level = btn.getAttribute("data-experience");
           document.querySelectorAll("[data-experience]").forEach(function (b) {
-            b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+            b.setAttribute("aria-pressed", b.getAttribute("data-experience") === level ? "true" : "false");
           });
           document.getElementById("path-none").classList.toggle("selected", level === "none");
           document.getElementById("path-some").classList.toggle("selected", level === "some");
-          expResult.textContent = level === "none"
-            ? "You picked: no experience. Your path is highlighted below in Fitness — start easy and build up."
-            : "You picked: some experience. Your progressed path is highlighted below in Fitness.";
-          gotoTab("tab-fitness");
+          var msg = level === "none"
+            ? "You picked: no experience. Your path is highlighted in Fitness — start easy and build up."
+            : "You picked: some experience. Your progressed path is highlighted in Fitness.";
+          document.querySelectorAll(".experience-result").forEach(function (el) { el.textContent = msg; });
+          /* Take them to their path in the Fitness panel */
+          activateTab(fitnessTab, {});
+          var path = document.getElementById(level === "none" ? "path-none" : "path-some");
+          if (path) {
+            path.setAttribute("tabindex", "-1");
+            path.scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth", block: "start" });
+            path.focus({ preventScroll: true });
+          }
         });
       });
 
