@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Poorbaughs Full Proof Plan — Completely Free Program</title>
-  <meta name="description" content="Poorbaughs Full Proof Plan: completely free workouts by experience level, full 4-week program, 7-day meal prep, and BMI and calorie tools. No subscription, payment, or sign-up required.">
+  <meta name="description" content="Poorbaughs Full Proof Plan: a completely free fitness and lifestyle community: workouts by experience level, full 4-week program, 7-day meal prep, and BMI and calorie tools. No subscription, payment, or sign-up required.">
   <link rel="canonical" href="https://poorbaughsfullproof.com/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d0d0d'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='700' fill='%23e3b959' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Poorbaughs Full Proof Plan">
   <meta property="og:title" content="Poorbaughs Full Proof Plan">
-  <meta property="og:description" content="Completely free: full workout program by experience level, 7-day meal prep, and BMI/calorie tools. No subscription or payment required.">
+  <meta property="og:description" content="Completely free fitness and lifestyle community: full workout program by experience level, 7-day meal prep, and BMI/calorie tools. No subscription or payment required.">
   <meta property="og:url" content="https://poorbaughsfullproof.com/">
   <!-- TODO: Add og:image once a real share image/logo exists. -->
   <meta name="twitter:card" content="summary">
@@ -105,9 +105,6 @@
     .tab{display:flex;align-items:center;gap:.7rem;text-align:left;width:100%}
     .letter-chip{flex:0 0 auto;width:2.1rem;height:2.1rem;display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#111;font-weight:900;font-size:1.25rem;border-radius:8px}
     .tab[aria-selected="true"] .letter-chip{background:#fff;color:var(--red-dark)}
-    .legal-nav{list-style:none;padding:.2rem;margin-top:.6rem;display:flex;flex-direction:column;gap:.5rem}
-    .legal-nav a{display:flex;align-items:center;gap:.7rem;background:var(--dark);color:var(--text);border:2px solid var(--red-dark);border-radius:var(--radius);padding:.55rem .8rem;font-weight:800;text-decoration:none}
-    .legal-nav a:hover{color:var(--gold)}
     .video-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin:1rem 0}
     .video-card{background:var(--dark);border:1px solid var(--red-dark);border-radius:var(--radius);padding:.9rem;scroll-margin-top:6rem}
     .video-card h4{margin:.2rem 0 .5rem}
@@ -126,9 +123,6 @@
       .tab{width:100%;min-height:44px;gap:.45rem;padding:.45rem .5rem;font-size:.83rem;line-height:1.25;border-radius:var(--radius)}
       .tab span:last-child{min-width:0;overflow-wrap:break-word}
       .letter-chip{width:1.6rem;height:1.6rem;font-size:1rem;border-radius:6px}
-      .legal-nav{flex-direction:column;overflow:visible;padding:.1rem}
-      .legal-nav a{min-height:44px;gap:.45rem;padding:.45rem .5rem;font-size:.83rem;line-height:1.25;white-space:normal}
-      .legal-nav a span:last-child{min-width:0;overflow-wrap:break-word}
       section.panel{padding:1.1rem .85rem;min-width:0}
       .hero{padding:1.6rem 1.1rem}
       .video-grid{grid-template-columns:minmax(0,1fr)}
@@ -139,7 +133,7 @@
       img,iframe{max-width:100%}
     }
 
-    /* Intro text lives in the left rail, underneath the F Start Here tab */
+    /* Intro text lives in the left rail, underneath the F Fitness tab */
     .hero{padding:1.4rem 1.8rem;margin-bottom:1.2rem}
     .hero h1{margin-bottom:0}
     .sidebar{max-height:calc(100vh - 6rem);overflow-y:auto;scrollbar-width:thin;padding-right:.15rem}
@@ -161,7 +155,7 @@
       .rail-intro .note{font-size:.76rem}
     }
 
-    /* Title at top only; F Start Here first in left rail, intro under it, then ULLPROOF */
+    /* Title at top only; F Fitness first in left rail, intro under it, then ULLPROOF (Unity, Lifestyle, Longevity, Purpose, Resilience, Ownership, Optimism, Focus) */
     .hero{text-align:center}
   </style>
 </head>
@@ -179,31 +173,31 @@
     </section>
 
     <div class="sidebar">
-    <div class="tablist" role="tablist" aria-label="Plan sections" aria-orientation="vertical">
-      <button class="tab" role="tab" id="tab-start" aria-controls="panel-start" aria-selected="true"><span class="letter-chip" aria-hidden="true">F</span><span>Start Here</span></button>
+    <div class="tablist" role="tablist" aria-label="FULLPROOF sections" aria-orientation="vertical">
+      <button class="tab" role="tab" id="tab-fitness" aria-controls="panel-fitness" aria-selected="true"><span class="letter-chip" aria-hidden="true">F</span><span>Fitness</span></button>
     <div class="rail-intro">
       <p class="motto">Your journey to a healthier you starts here.</p>
-      <p>A straightforward program built to help you lose weight and build healthier habits — workout plans split by experience level, cheap and tasty 7-day meal prep, and BMI and calorie tools to personalize your portions.</p>
+      <p>A fitness and lifestyle community, not just a workout program — training by experience level, community support, cheap and tasty meal prep, and tools to track your progress.</p>
       <p class="free-line"><strong>Completely free right now</strong> — no subscription, no payment, and no sign-up required.</p>
-      <p><button type="button" class="btn" data-goto-tab="tab-free-program">Read the Full Free Program</button></p>
+      <p><a class="btn" href="#free-program" data-jump-tab="tab-fitness">Read the Full Free Program</a></p>
       <p class="note">A paid membership may be offered later, but access today is free. Using the program now does not sign you up for anything.</p>
     </div>
-      <button class="tab" role="tab" id="tab-workouts" aria-controls="panel-workouts" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">U</span><span>Workouts</span></button>
-      <button class="tab" role="tab" id="tab-meals" aria-controls="panel-meals" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">L</span><span>Meal Prep</span></button>
-      <button class="tab" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">L</span><span>BMI &amp; Calories</span></button>
-      <button class="tab" role="tab" id="tab-products" aria-controls="panel-products" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">P</span><span>Products</span></button>
-      <button class="tab" role="tab" id="tab-free-program" aria-controls="panel-free-program" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">R</span><span>Free Program</span></button>
+      <button class="tab" role="tab" id="tab-unity" aria-controls="panel-ull" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">U</span><span>Unity</span></button>
+      <button class="tab" role="tab" id="tab-lifestyle" aria-controls="panel-ull" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">L</span><span>Lifestyle</span></button>
+      <button class="tab" role="tab" id="tab-longevity" aria-controls="panel-ull" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">L</span><span>Longevity</span></button>
+      <button class="tab" role="tab" id="tab-purpose" aria-controls="panel-purpose" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">P</span><span>Purpose</span></button>
+      <button class="tab" role="tab" id="tab-resilience" aria-controls="panel-resilience" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">R</span><span>Resilience</span></button>
+      <button class="tab" role="tab" id="tab-ownership" aria-controls="panel-ownership" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">O</span><span>Ownership</span></button>
+      <button class="tab" role="tab" id="tab-optimism" aria-controls="panel-optimism" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">O</span><span>Optimism</span></button>
+      <button class="tab" role="tab" id="tab-focus" aria-controls="panel-focus" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">F</span><span>Focus</span></button>
     </div>
-    <ul class="legal-nav" aria-label="Legal and pricing">
-      <li><a href="#privacy"><span class="letter-chip" aria-hidden="true">O</span><span>Privacy</span></a></li>
-      <li><a href="#terms"><span class="letter-chip" aria-hidden="true">O</span><span>Terms</span></a></li>
-      <li><a href="#pricing"><span class="letter-chip" aria-hidden="true">F</span><span>Pricing</span></a></li>
-    </ul>
     </div>
 
-    <!-- START HERE -->
-    <section class="panel" role="tabpanel" id="panel-start" aria-labelledby="tab-start" tabindex="0">
-      <h2>Start Here: What Is Your Experience?</h2>
+    <!-- F: FITNESS -->
+    <section class="panel" role="tabpanel" id="panel-fitness" aria-labelledby="tab-fitness" tabindex="0">
+      <h2>F — Fitness</h2>
+      <p>Training and workouts for every starting point. Whether you have never worked out or you are getting back into it, pick your experience level below, follow the plan, and use the demonstration videos for every movement. Low-impact options are built in — start where you are.</p>
+      <h3>Start Here: What Is Your Experience?</h3>
       <p>First question, so the plan fits you instead of the other way around:</p>
       <p><strong>Do you have no experience working out, or some experience?</strong></p>
       <div class="choice-grid">
@@ -219,17 +213,14 @@
       <p id="experience-result" aria-live="polite"></p>
       <h3>How the plan fits together</h3>
       <ul>
-        <li><strong>Workouts:</strong> a 4-week structure matched to your experience level.</li>
-        <li><strong>Meal prep:</strong> a cheap, easy, tasty 7-day framework you can repeat.</li>
-        <li><strong>BMI &amp; calories:</strong> estimate your needs, track food, and log your progress.</li>
-        <li><strong>Free Program:</strong> the complete guided program is free to read and use in the Free Program tab — no subscription, payment, or sign-up required.</li>
+        <li><strong>Fitness:</strong> a 4-week structure matched to your experience level.</li>
+        <li><strong>Unity, Lifestyle &amp; Longevity:</strong> community support, a cheap/easy/tasty 7-day meal-prep framework, and the habits that keep you healthy for the long run.</li>
+        <li><strong>Focus:</strong> outline your goals, estimate BMI and calorie needs, track food, and log your progress.</li>
+        <li><strong>Purpose, Resilience, Ownership &amp; Optimism:</strong> your why, getting back on track after setbacks, accountability, and mindset.</li>
+        <li><strong>Full free program:</strong> the complete guided program is free to read and use further down this Fitness section — no subscription, payment, or sign-up required.</li>
       </ul>
       <div class="disclaimer"><strong>Disclaimer:</strong> This plan is for general fitness and nutrition education only and is not medical advice. Consult a healthcare professional before starting a new exercise or diet program. Results vary and no specific outcome is guaranteed.</div>
-    </section>
-
-    <!-- WORKOUTS -->
-    <section class="panel" role="tabpanel" id="panel-workouts" aria-labelledby="tab-workouts" tabindex="0">
-      <h2>Workout Plans by Experience</h2>
+      <h3>Workout Plans by Experience</h3>
       <p>Both paths use the same session structure — <strong>Warm-Up Drill → strength work → Conditioning Circuit → Recovery Drill</strong> — scaled to your level. Every movement has a low-impact option. Stop if you feel sharp pain, dizziness, or chest discomfort, and talk to a healthcare professional about any concerns.</p>
       <div class="cards">
         <article class="card" id="path-none">
@@ -257,7 +248,7 @@
       </div>
       <div class="table-wrap">
         <table>
-          <caption>The 4-week structure (full guided program is free in the Free Program tab)</caption>
+          <caption>The 4-week structure (full guided program is free in the full free program below)</caption>
           <thead><tr><th scope="col">Week</th><th scope="col">Focus</th><th scope="col">No experience</th><th scope="col">Some experience</th></tr></thead>
           <tbody>
             <tr><td>1</td><td>Learn the movements</td><td>3 drill reps, 1 circuit round</td><td>5 drill reps, 2 circuit rounds</td></tr>
@@ -267,7 +258,7 @@
           </tbody>
         </table>
       </div>
-      <p>The complete week-by-week program and weekly check-ins are in the Free Program tab, completely free to use right now.</p>
+      <p>The complete week-by-week program and weekly check-ins are in the full free program below, completely free to use right now.</p>
 
       <h3>Watch the demonstrations</h3>
       <p>Every movement below has a video showing exactly the version described in this program, including the low-impact options. Tap Play to watch here, or use the Watch on YouTube link. Keep the written cues too — they tell you the easier option and when to stop.</p>
@@ -331,12 +322,339 @@
         <article class="video-card" id="video-chest-opener"><h4>Standing Chest Opener (doorway)</h4><button type="button" class="video-facade" data-video-id="bZ-eaBPOGiM" aria-label="Play demonstration video: Standing Chest Opener (doorway)"><img src="https://i.ytimg.com/vi/bZ-eaBPOGiM/hqdefault.jpg" alt="" loading="lazy"><span class="play"><span>&#9654; Play</span></span></button><p class="video-note">Forearms on door frame, lean chest gently forward.</p><p><a href="https://www.youtube.com/watch?v=bZ-eaBPOGiM" target="_blank" rel="noopener">Watch on YouTube</a></p></article>
         <article class="video-card" id="video-side-bend"><h4>Gentle Standing Side Bend</h4><button type="button" class="video-facade" data-video-id="PkRvuQP_31Y" aria-label="Play demonstration video: Gentle Standing Side Bend"><img src="https://i.ytimg.com/vi/PkRvuQP_31Y/hqdefault.jpg" alt="" loading="lazy"><span class="play"><span>&#9654; Play</span></span></button><p class="video-note">One arm overhead, stretch to the opposite side, switch.</p><p><a href="https://www.youtube.com/watch?v=PkRvuQP_31Y" target="_blank" rel="noopener">Watch on YouTube</a></p></article>
       </div>
+      <h3 id="free-program">The Full Free Program — Poorbaughs Full Proof Plan</h3>
+      <p><strong>Completely free right now — no subscription, no payment, and no sign-up required.</strong> The full program is right here on this page. Read it, use it, and share this link. A paid membership may be offered later, but access today is free.</p>
+      <p>Welcome to Poorbaughs Full Proof Plan. This is your full 4-week program: workouts split by experience level, a cheap/easy/tasty 7-day meal-prep framework, and guidance for using the BMI and calorie tools on the website.</p>
+      <p><strong>Support:</strong> Questions about the program? Email <a href="mailto:andrewpoorbaugh@gmail.com">andrewpoorbaugh@gmail.com</a>.</p>
+      <h4>Choose your experience path</h4>
+      <p>Pick the path that matches you today. You can move up when the easier path feels consistently manageable, and you can always use a low-impact option on any given day.</p>
+      <h5>No experience path</h5>
+      <ul>
+        <li>3 sessions a week, about 25–40 minutes, plus daily walking.</li>
+        <li>Warm-Up Drill: 3 repetitions of each movement in Week 1, building to 5 by Week 4. Use chair, wall, seated, and no-jump options freely.</li>
+        <li>Main strength work: Sessions A and B below at the listed beginner doses — chair sit-to-stands, wall or countertop push-ups, glute bridges, supported rows, and the other listed movements.</li>
+        <li>Conditioning Circuit: 1 round in Week 1, building to 2–3 rounds only if recovered; skip it on wiped-out days.</li>
+        <li>Recovery Drill after every session, with seated/chair options.</li>
+        <li>Walking: build gradually toward 7,000–10,000 steps a day by Week 4, or use walking minutes instead of steps.</li>
+      </ul>
+      <h5>Some experience path</h5>
+      <ul>
+        <li>3–4 sessions a week, about 35–50 minutes, plus daily walking.</li>
+        <li>Warm-Up Drill at full repetitions (5 of each movement), with floor push-ups if your form stays clean.</li>
+        <li>Main strength work: Sessions A and B below, progressed — fuller squats and lunges, floor push-ups, single-leg work, and optional dumbbells or household weights. Add reps first, then rounds/sets, then load, one change at a time.</li>
+        <li>Conditioning Circuits: 2–3 rounds, plus the optional Movement Intervals in Session C (verticals, laterals, shuttle walk/jog — never all-out sprinting).</li>
+        <li>Recovery Drill after every session; add an easy mobility day if you like.</li>
+        <li>Walking: daily, building toward or maintaining 7,000–10,000 steps a day as tolerated.</li>
+      </ul>
+      <p>Both paths use the same session structure — Warm-Up Drill, main strength work, Conditioning Circuit, Recovery Drill — detailed below. Every movement has a low-impact option.</p>
+      <h3>The Program</h3>
+      <h4>Who this is for</h4>
+      <p>This 4-week starter program is for beginners, people returning to exercise after a break, and anyone who wants a simple, structured way to get moving and build healthy habits that support weight loss. No gym required. No experience required. You work at your own pace, and every session includes easier, low-impact options.</p>
+      <p>Progress here is not about being perfect. It is about showing up, most weeks, and doing a little more than last time.</p>
+      <h4>Safety first — please read</h4>
+      <ul>
+        <li><strong>Check with a healthcare professional before starting</strong>, especially if you have a heart condition, diabetes, high blood pressure, joint problems, are pregnant, take medication that affects exercise, or have not exercised in a long time.</li>
+        <li><strong>Start easier than you think.</strong> Week 1 should feel manageable. Soreness for a day or two can be normal; sharp pain is not.</li>
+        <li><strong>Stop and rest</strong> if you feel dizzy, faint, nauseous, short of breath beyond normal effort, or have chest pain/pressure or sharp joint pain. Seek medical help promptly for chest pain, severe breathlessness, or fainting.</li>
+        <li><strong>Use good form over speed or weight.</strong> If your form falls apart, slow down, reduce the weight, or use the easier option.</li>
+        <li><strong>Warm up every session</strong> and give yourself rest days between strength sessions.</li>
+        <li><strong>Hydrate</strong>, wear supportive shoes, and exercise in a clear, safe space. Use a sturdy chair or wall for balance whenever you need it.</li>
+        <li>If an exercise hurts, skip it or use the modification. There is no prize for pushing through pain.</li>
+      </ul>
+      <p><em>Educational disclaimer: This program provides general fitness and lifestyle education only. It is not medical advice, diagnosis, or treatment, and it does not guarantee any particular result, including weight loss. Individual results vary. Always consult a qualified healthcare professional about your personal health, exercise, and nutrition needs.</em></p>
+      <h4>What you need</h4>
+      <ul>
+        <li>A sturdy chair (no wheels), a wall, and a bit of floor space</li>
+        <li>Comfortable clothes and supportive shoes</li>
+        <li>Optional: a pair of light dumbbells, filled water bottles, or a backpack with books for added resistance</li>
+        <li>Optional: a phone or notebook to track sessions and check-ins</li>
+      </ul>
+      <h4>How the week works</h4>
+      <p>Each week has <strong>3 main strength sessions (A, B, and A/B alternating)</strong> plus daily walking. An <strong>optional 4th session</strong> (easy cardio + mobility) is there if you want it and feel recovered.</p>
+      <p>Suggested schedule:</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Day</th><th scope="col">Session</th></tr></thead>
+        <tbody>
+          <tr><td>Monday</td><td>Session A — Full Body Strength</td></tr>
+          <tr><td>Tuesday</td><td>Walk</td></tr>
+          <tr><td>Wednesday</td><td>Session B — Full Body Strength</td></tr>
+          <tr><td>Thursday</td><td>Walk</td></tr>
+          <tr><td>Friday</td><td>Session A (Week 1 &amp; 3) or Session B (Week 2 &amp; 4)</td></tr>
+          <tr><td>Saturday</td><td>Optional Session C — Easy Cardio + Mobility, or walk</td></tr>
+          <tr><td>Sunday</td><td>Rest / gentle walk</td></tr>
+        </tbody></table></div>
+      <p>Swap days to fit your life. Just try not to do strength sessions on back-to-back days.</p>
+      <p><strong>Effort guide:</strong> Work at about 6–8 out of 10 effort — challenging, but you could do 2–3 more reps with good form if you had to. Rest 60–90 seconds between sets (or longer if needed).</p>
+      <p><strong>Session structure:</strong> Each strength session follows the same simple order, so you always know what comes next:</p>
+      <ol>
+        <li><strong>Warm-Up Drill</strong> (~5–7 minutes) — 10 guided movements, done slowly</li>
+        <li><strong>Main strength work</strong> (~15–20 minutes) — Session A or B below</li>
+        <li><strong>Conditioning Circuit</strong> (~4–6 minutes) — a short finisher, scaled to you</li>
+        <li><strong>Recovery Drill</strong> (~5 minutes) — gentle stretches to finish</li>
+      </ol>
+      <p>That keeps a full session around <strong>25–40 minutes</strong>. Short on time? Do the Warm-Up Drill, one round of the main work, and the Recovery Drill, and call it a win.</p>
+      <p><strong>Counting to cadence:</strong> Many drill movements below are done to a steady 4-count rhythm: count 1 = move into the position, count 2 = return, count 3 = move again (other side if the exercise alternates), count 4 = return. That full 1-2-3-4 cycle is one repetition. Count out loud or in your head at a slow, even pace — about one count per second. Slow and controlled beats fast and sloppy, every time.</p>
+      <p><strong>Progression:</strong> Each week adds a little — an extra rep or two, an extra set, a slightly longer walk. Small steps, stacked up.</p>
+      <hr>
+      <h4>Warm-Up Drill (every strength session, ~5–7 minutes)</h4>
+      <p>This 10-movement drill prepares your joints and muscles for the session. Do the movements in order, to a slow 4-count cadence (see &quot;Counting to cadence&quot; above). Start with <strong>3 repetitions of each in Week 1</strong>, building to 4 in Weeks 2–3 and 5 in Week 4 if it feels good. This is a warm-up, not a workout — it should feel easy to moderate, never exhausting.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">#</th><th scope="col">Movement</th><th scope="col">How to do it (brief)</th><th scope="col">Low-impact / easier option</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td><a href="#video-bend-and-reach" data-jump-tab="tab-fitness">Bend and Reach</a> &#9654;</td><td>Feet a bit wider than shoulders, arms overhead. Partial squat and reach down between your legs, then stand tall and reach up again.</td><td>Hands on hips, smaller squat, reach only to your knees with a flat back.</td></tr>
+          <tr><td>2</td><td><a href="#video-rear-lunge" data-jump-tab="tab-fitness">Rear Lunge</a> &#9654;</td><td>Hands on hips. Step one foot back, bend both knees a little, return, then switch sides.</td><td>Hold a chair; take a short step back and bend only slightly — or tap the toe back without bending.</td></tr>
+          <tr><td>3</td><td><a href="#video-high-jumper-hop" data-jump-tab="tab-fitness">High Jumper</a> &#9654;</td><td>Small hop as arms swing forward, then a slightly bigger hop as arms swing overhead. Land soft, knees bent.</td><td>No jumping: rise onto your toes and swing your arms, heels lifting only. Hold a chair if needed. (<a href="#video-high-jumper" data-jump-tab="tab-fitness">Low-impact video</a> &#9654;)</td></tr>
+          <tr><td>4</td><td><a href="#video-rower" data-jump-tab="tab-fitness">Rower</a> &#9654;</td><td>Lying on your back, arms overhead. Sit up partway as you bend your knees and reach your arms forward past them, then lower back down.</td><td>Arms crossed on your chest, knees bent, feet flat; lift just head and shoulders. Or do seated knee lifts in a chair.</td></tr>
+          <tr><td>5</td><td><a href="#video-squat-bender" data-jump-tab="tab-fitness">Squat Bender</a> &#9654;</td><td>Feet wide, hands on hips. Quarter-squat with arms reaching forward, stand, then hinge at the hips and reach toward the floor.</td><td>Smaller squat and hinge, hands sliding down your thighs only as far as comfortable.</td></tr>
+          <tr><td>6</td><td><a href="#video-windmill" data-jump-tab="tab-fitness">Windmill</a> &#9654;</td><td>Feet wide, arms out to the sides. Hinge and rotate, reaching one hand toward the opposite foot, then switch sides.</td><td>Reach only to the opposite knee or shin; keep the movement small and slow.</td></tr>
+          <tr><td>7</td><td><a href="#video-forward-lunge" data-jump-tab="tab-fitness">Forward Lunge</a> &#9654;</td><td>Hands on hips. Step forward, bend both knees a little with your chest tall, push back to standing, switch sides.</td><td>Hold a chair; short step forward, tiny knee bend — or tap the toe forward without bending.</td></tr>
+          <tr><td>8</td><td><a href="#video-prone-row" data-jump-tab="tab-fitness">Prone Row</a> &#9654;</td><td>Lying face down, arms overhead. Lift your chest slightly and pull your elbows back toward your ribs, then reach forward again.</td><td>Keep your forehead down and just pull the elbows back; or do it standing, hinged slightly, squeezing shoulder blades.</td></tr>
+          <tr><td>9</td><td><a href="#video-bent-leg-body-twist" data-jump-tab="tab-fitness">Bent-Leg Body Twist</a> &#9654;</td><td>On your back, hips and knees bent 90°, arms out to the sides. Lower both knees partway to one side, return to center, then the other side.</td><td>Feet flat on the floor, knees bent; rock knees a few inches side to side.</td></tr>
+          <tr><td>10</td><td><a href="#video-wall-push-up" data-jump-tab="tab-fitness">Push-Up</a> &#9654;</td><td>Hands under shoulders, body in one line. Lower partway, press back up. Choose wall, countertop, knees, or floor.</td><td>Wall push-ups with a small range of motion.</td></tr>
+        </tbody></table></div>
+      <p>Getting down to the floor and back up is part of the training — use a chair for support and take your time. If floor work isn&#x27;t right for you yet, use the standing/chair options for movements 4, 8, and 9 and keep moving.</p>
+      <hr>
+      <h4>Session A — Full Body Strength</h4>
+      <p>Rest 60–90 seconds between sets. Move slowly and with control.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Exercise</th><th scope="col">Week 1</th><th scope="col">Week 2</th><th scope="col">Week 3</th><th scope="col">Week 4</th></tr></thead>
+        <tbody>
+          <tr><td><a href="#video-chair-sit-to-stand" data-jump-tab="tab-fitness">Chair sit-to-stand</a> &#9654;</td><td>2 × 6–8</td><td>2 × 8–10</td><td>3 × 8–10</td><td>3 × 10–12</td></tr>
+          <tr><td><a href="#video-countertop-push-up" data-jump-tab="tab-fitness">Wall or countertop push-up</a> &#9654;</td><td>2 × 6–10</td><td>2 × 8–12</td><td>3 × 8–12</td><td>3 × 10–15</td></tr>
+          <tr><td><a href="#video-glute-bridge" data-jump-tab="tab-fitness">Glute bridge</a> &#9654;</td><td>2 × 8–10</td><td>2 × 10–12</td><td>3 × 10–12</td><td>3 × 12–15</td></tr>
+          <tr><td><a href="#video-standing-march" data-jump-tab="tab-fitness">Standing march / knee lifts</a> &#9654;</td><td>2 × 20 sec</td><td>2 × 30 sec</td><td>3 × 30 sec</td><td>3 × 40 sec</td></tr>
+          <tr><td><a href="#video-bird-dog" data-jump-tab="tab-fitness">Bird-dog (hands &amp; knees or standing)</a> &#9654;</td><td>2 × 4/side</td><td>2 × 5/side</td><td>3 × 5/side</td><td>3 × 6/side</td></tr>
+          <tr><td><a href="#video-calf-raises" data-jump-tab="tab-fitness">Calf raises (holding chair)</a> &#9654;</td><td>2 × 8–10</td><td>2 × 10–12</td><td>3 × 10–12</td><td>3 × 12–15</td></tr>
+        </tbody></table></div>
+      <p><strong>Form notes</strong></p>
+      <ul>
+        <li><em>Chair sit-to-stand:</em> Feet flat, stand up tall, sit back down with control. Use your hands on the chair/thighs if needed.</li>
+        <li><em>Push-up:</em> Body in one straight line. Wall = easiest, countertop = medium, floor on knees or toes = hardest. Choose your level.</li>
+        <li><em>Glute bridge:</em> Lying on your back, knees bent, lift hips until shoulders, hips, and knees form a line. Squeeze glutes at the top.</li>
+        <li><em>Bird-dog:</em> Reach opposite arm and leg out slowly, keep hips level. Standing version: hold a chair and reach one arm forward, opposite leg back.</li>
+      </ul>
+      <h5>Low-impact modifications — Session A</h5>
+      <ul>
+        <li>Sit-to-stand from a higher chair, using hands for help; reduce reps.</li>
+        <li>Push-ups against a wall only, smaller range of motion.</li>
+        <li>Glute bridge with a smaller lift, or standing hip extension holding a chair.</li>
+        <li>March at an easy pace without lifting knees high; hold a chair if needed.</li>
+        <li>Standing bird-dog holding a chair, moving only the arm or only the leg.</li>
+        <li>Calf raises seated, pressing toes into the floor.</li>
+      </ul>
+      <h5>Conditioning Circuit A (finisher, ~4–6 minutes)</h5>
+      <p>Do these 3 movements in order, resting 30–60 seconds between rounds. Week 1: 1 round. Weeks 2–3: 2 rounds. Week 4: 2–3 rounds if recovered.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Movement</th><th scope="col">Dose</th><th scope="col">Low-impact / easier option</th></tr></thead>
+        <tbody>
+          <tr><td><a href="#video-squat-to-calf-raise" data-jump-tab="tab-fitness">Squat to calf raise (power jump, scaled)</a> &#9654;</td><td>5–8 reps, slow 4-count: squat down, stand tall onto toes, lower heels, reset</td><td>Sit-to-stand from a chair, then rise onto toes holding the chair. No jumping.</td></tr>
+          <tr><td><a href="#video-mountain-climber" data-jump-tab="tab-fitness">Mountain climber, slow</a> &#9654;</td><td>20–30 seconds, alternating knees toward chest</td><td>Standing knee drives holding a chair, or step one foot forward and back at a time against a wall.</td></tr>
+          <tr><td><a href="#video-step-jack" data-jump-tab="tab-fitness">Half jack</a> &#9654;</td><td>20–30 seconds, arms and legs opening halfway</td><td>Step jack: step one foot out at a time while raising arms only to shoulder height.</td></tr>
+        </tbody></table></div>
+      <p>Stop the circuit if your form falls apart — finishing one clean round beats three sloppy ones.</p>
+      <hr>
+      <h4>Session B — Full Body Strength</h4>
+      <p>Rest 60–90 seconds between sets.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Exercise</th><th scope="col">Week 1</th><th scope="col">Week 2</th><th scope="col">Week 3</th><th scope="col">Week 4</th></tr></thead>
+        <tbody>
+          <tr><td><a href="#video-supported-split-squat" data-jump-tab="tab-fitness">Supported split squat or step-back tap</a> &#9654;</td><td>2 × 4–5/side</td><td>2 × 5–6/side</td><td>3 × 5–6/side</td><td>3 × 6–8/side</td></tr>
+          <tr><td><a href="#video-bent-over-row" data-jump-tab="tab-fitness">Bent-over row (dumbbells/bottles/backpack) or towel row*</a> &#9654;</td><td>2 × 6–8</td><td>2 × 8–10</td><td>3 × 8–10</td><td>3 × 10–12</td></tr>
+          <tr><td><a href="#video-romanian-deadlift" data-jump-tab="tab-fitness">Romanian deadlift / hip hinge (bodyweight or light weights)</a> &#9654;</td><td>2 × 6–8</td><td>2 × 8–10</td><td>3 × 8–10</td><td>3 × 10–12</td></tr>
+          <tr><td><a href="#video-dead-bug" data-jump-tab="tab-fitness">Dead bug or heel taps</a> &#9654;</td><td>2 × 4/side</td><td>2 × 5/side</td><td>3 × 5/side</td><td>3 × 6/side</td></tr>
+          <tr><td><a href="#video-side-leg-lift" data-jump-tab="tab-fitness">Standing side leg lift (holding chair)</a> &#9654;</td><td>2 × 6/side</td><td>2 × 8/side</td><td>3 × 8/side</td><td>3 × 10/side</td></tr>
+          <tr><td><a href="#video-wall-sit" data-jump-tab="tab-fitness">Wall sit or chair hold</a> &#9654;</td><td>2 × 15–20 sec</td><td>2 × 20–30 sec</td><td>3 × 20–30 sec</td><td>3 × 30–40 sec</td></tr>
+        </tbody></table></div>
+      <p>\<em> </em>No weights?* Loop a towel around a sturdy door handle (door fully closed), hold both ends, lean back slightly, and pull your chest toward the door. Only use a door/handle you trust to hold your weight — otherwise do a &quot;superman pull&quot;: lying face down, reach arms forward, then pull elbows back and squeeze shoulder blades.</p>
+      <p><strong>Form notes</strong></p>
+      <ul>
+        <li><em>Split squat / step-back tap:</em> Hold a chair. Step one foot back, bend both knees a little, return. Small range is fine.</li>
+        <li><em>Row:</em> Hinge at the hips with a flat back, pull weights toward your ribs, squeeze shoulder blades, lower slowly.</li>
+        <li><em>Hip hinge:</em> Soft knees, push hips back like closing a car door with your hips, flat back, stand tall and squeeze glutes.</li>
+        <li><em>Dead bug:</em> Lying on your back, arms up, knees bent 90°. Lower opposite arm and leg slowly while keeping your lower back gently pressed to the floor.</li>
+      </ul>
+      <h5>Low-impact modifications — Session B</h5>
+      <ul>
+        <li>Step-back taps only, holding a chair, very small knee bend — or sit-to-stands.</li>
+        <li>Row with no weight, just squeezing shoulder blades; or superman pull.</li>
+        <li>Hip hinge holding a chair, smaller range, no weight.</li>
+        <li>Heel taps only (one heel at a time), arms resting by your sides.</li>
+        <li>Side leg lift with a smaller lift, holding a chair with both hands if needed.</li>
+        <li>Seated leg extensions (straighten one knee at a time) instead of wall sit.</li>
+      </ul>
+      <h5>Conditioning Circuit B (finisher, ~4–6 minutes)</h5>
+      <p>Do these 3 movements in order, resting 30–60 seconds between rounds. Week 1: 1 round. Weeks 2–3: 2 rounds. Week 4: 2–3 rounds if recovered.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Movement</th><th scope="col">Dose</th><th scope="col">Low-impact / easier option</th></tr></thead>
+        <tbody>
+          <tr><td><a href="#video-turn-and-lunge" data-jump-tab="tab-fitness">Turn and lunge, scaled</a> &#9654;</td><td>4–6 reps total, slow 4-count: step back into a small lunge, return, turn to face the other way, repeat</td><td>Step-back toe taps holding a chair, no turn — just alternate sides.</td></tr>
+          <tr><td><a href="#video-supine-bicycle" data-jump-tab="tab-fitness">Supine bicycle, slow</a> &#9654;</td><td>20–30 seconds, elbow toward opposite knee, other leg extending</td><td>Heel taps lying on your back, arms by your sides; or seated alternating knee lifts.</td></tr>
+          <tr><td><a href="#video-swimmer" data-jump-tab="tab-fitness">Swimmer</a> &#9654;</td><td>20–30 seconds lying face down, lifting opposite arm and leg in a slow alternating rhythm</td><td>Standing version holding a chair: reach one arm forward and the opposite leg back, alternate. Or lift arms only, forehead down.</td></tr>
+        </tbody></table></div>
+      <p>As with Circuit A: clean form first, and skip the finisher entirely on days you feel wiped out — the main strength work is what matters most.</p>
+      <hr>
+      <h4>Optional Session C — Easy Cardio + Mobility (20–30 minutes)</h4>
+      <p>Only if you feel recovered. This should feel easy to moderate — you can talk in short sentences throughout.</p>
+      <ol>
+        <li>Walk (outside, treadmill, or march in place) — 15–25 minutes at a comfortable pace. Add 1-minute slightly brisker intervals every 5 minutes only if it feels good.</li>
+        <li><strong>Movement Intervals (optional, ~5 minutes, after the walk):</strong> Pick a short, flat stretch (about 10–20 yards, or across a room). Do each movement once down and once back, walking back to the start between movements to recover. Week 1: 1 round. Weeks 3–4: up to 2 rounds if it feels good.</li>
+      </ol>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Movement</th><th scope="col">How to do it</th><th scope="col">Low-impact / easier option</th></tr></thead>
+        <tbody>
+          <tr><td><a href="#video-verticals" data-jump-tab="tab-fitness">Verticals</a> &#9654;</td><td>March tall with a light bounce, swinging opposite arm and leg, lifting knees a little higher than a normal walk.</td><td>Regular marching in place or walking, holding a chair or wall.</td></tr>
+          <tr><td><a href="#video-laterals" data-jump-tab="tab-fitness">Laterals</a> &#9654;</td><td>Step sideways down the stretch, feet coming together between steps; face the same way coming back.</td><td>Small side steps in place, holding support.</td></tr>
+          <tr><td><a href="#video-shuttle-intervals" data-jump-tab="tab-fitness">Shuttle intervals</a> &#9654;</td><td>Walk briskly to the far marker, turn carefully, walk back. Only jog the straight parts if you already jog comfortably — never sprint.</td><td>Walk at your normal pace, shorter distance, or march in place for 30 seconds.</td></tr>
+          <tr><td><a href="#video-power-skip" data-jump-tab="tab-fitness">Power skip, scaled</a> &#9654;</td><td>Exaggerated marching step: drive one knee up as the opposite arm swings, step through, switch sides. A small hop is optional, never required.</td><td>Slow marching knee lifts, holding a chair.</td></tr>
+          <tr><td><a href="#video-crossover-step" data-jump-tab="tab-fitness">Crossover step</a> &#9654;</td><td>Step sideways, crossing one foot gently in front of the other, then behind, moving slowly down the stretch.</td><td>Side steps without crossing, holding a wall or chair the whole way.</td></tr>
+        </tbody></table></div>
+      <p>These are about coordination and getting your heart rate up a little — not speed. If balance is a concern, do the in-place options near support.</p>
+      <ol>
+        <li>Mobility, ~30 seconds each: - Neck half-circles (gentle) - Shoulder rolls - Standing chest opener (hands behind back or on a doorframe) - Standing hip flexor stretch (holding chair) - Calf stretch against a wall - Gentle standing side bend</li>
+      </ol>
+      <h5>Low-impact modifications — Session C</h5>
+      <ul>
+        <li>Shorten to 10 minutes, split into two 5-minute walks, or march gently indoors.</li>
+        <li>Do all stretches seated in a chair.</li>
+        <li>Skip the Movement Intervals entirely, or do only the in-place options near support — steady and easy is perfect.</li>
+      </ul>
+      <hr>
+      <h4>Recovery Drill — Cool-Down (after every session, ~5 minutes)</h4>
+      <p>First walk slowly for a minute or two until your breathing settles. Then do these 8 stretches in order. Hold each <strong>20–30 seconds per side</strong>, breathing slowly, gentle tension only — never bounce or force a stretch.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">#</th><th scope="col">Stretch</th><th scope="col">How to do it (brief)</th><th scope="col">Low-impact / easier option</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td><a href="#video-overhead-arm-pull" data-jump-tab="tab-fitness">Overhead Arm Pull</a> &#9654;</td><td>Raise one arm overhead, grasp above the elbow with the other hand, lean gently away. Switch sides.</td><td>Seated in a chair; smaller lean, or just reach the arm up without pulling.</td></tr>
+          <tr><td>2</td><td><a href="#video-hip-flexor-stretch" data-jump-tab="tab-fitness">Rear Lunge (stretch)</a> &#9654;</td><td>Long step back, back leg straight, front knee bent, chest tall. Hold, then switch sides.</td><td>Short step back holding a chair, both knees slightly bent.</td></tr>
+          <tr><td>3</td><td><a href="#video-extend-and-flex" data-jump-tab="tab-fitness">Extend and Flex</a> &#9654;</td><td>On hands and knees or in a push-up position: first let your hips sag gently with arms straight (extend), then push hips up and back (flex), holding each position.</td><td>Standing with hands on a chair seat or countertop, doing the same two positions with a small range.</td></tr>
+          <tr><td>4</td><td><a href="#video-thigh-stretch" data-jump-tab="tab-fitness">Thigh Stretch</a> &#9654;</td><td>Lying on your side or standing holding a chair, bend one knee and draw the heel toward your glute. Switch sides.</td><td>Seated: slide one foot back under the chair until you feel a gentle front-of-thigh stretch.</td></tr>
+          <tr><td>5</td><td><a href="#video-single-leg-over" data-jump-tab="tab-fitness">Single-Leg Over</a> &#9654;</td><td>On your back, bend one knee across your body toward the opposite side, shoulders staying down. Switch sides.</td><td>Feet flat, knees bent; let both knees rock a few inches to one side, then the other.</td></tr>
+          <tr><td>6</td><td><a href="#video-groin-stretch" data-jump-tab="tab-fitness">Groin Stretch</a> &#9654;</td><td>Wide stance, shift your weight to one side, bending that knee while the other leg stays straight. Switch sides.</td><td>Seated wide-leg position, leaning gently side to side; or a smaller standing shift holding a chair.</td></tr>
+          <tr><td>7</td><td><a href="#video-calf-stretch" data-jump-tab="tab-fitness">Calf Stretch</a> &#9654;</td><td>Step one foot back, heel pressed down, both knees slightly bent, lean gently forward. Switch sides.</td><td>Seated: extend one leg, heel on floor, toes pulled back toward you (a towel around the foot helps).</td></tr>
+          <tr><td>8</td><td><a href="#video-hamstring-stretch" data-jump-tab="tab-fitness">Hamstring Stretch</a> &#9654;</td><td>Seated with legs extended, hinge from the hips and reach toward your feet. Hold, sit up, then repeat once, reaching a little further only if comfortable.</td><td>One leg extended at a time, other foot flat; reach only to your shin, or do it standing with heel on the floor.</td></tr>
+        </tbody></table></div>
+      <h5>Low-impact recovery option</h5>
+      <p>Do every stretch seated or holding a chair, using the easier options above. Finishing with a few slow breaths is a perfectly good ending to any session.</p>
+      <hr>
+      <h4>Daily walking &amp; steps</h4>
+      <p>Walking is the backbone of this program. It is low-impact, free, and it adds up.</p>
+      <ul>
+        <li><strong>Start where you are.</strong> If you currently average 3,000 steps/day, aim for 4,000–4,500 in Week 1 — not 10,000 overnight.</li>
+        <li><strong>Build gradually:</strong> add roughly 500–1,000 steps/day each week, as tolerated, working toward <strong>7,000–10,000 steps/day by Week 4</strong> if that feels achievable for you. If it doesn&#x27;t, your personal best consistent number is the right target.</li>
+        <li><strong>Easy ways to add steps:</strong> 5–10 minute walk after meals, park farther away, take stairs for one flight, walk while on the phone, short walk breaks during the day.</li>
+        <li><strong>No step counter?</strong> Use time instead: start with 10–15 minutes of walking a day and add about 5 minutes per week.</li>
+        <li>Rest days still count: a gentle walk is great recovery. If you are very sore or unwell, rest fully — that is part of the program too.</li>
+      </ul>
+      <h4>Simple nutrition habits (general education only)</h4>
+      <p>No strict diet, no calorie counting required in this starter program. Focus on small habits you can repeat:</p>
+      <ol>
+        <li><strong>Protein at each meal</strong> — e.g. eggs, Greek yogurt, chicken, fish, beans, lentils, tofu. Protein helps you stay full and supports muscle as you train.</li>
+        <li><strong>Half-plate vegetables or fruit</strong> at lunch and dinner when you can.</li>
+        <li><strong>Swap sugary drinks</strong> for water, sparkling water, or unsweetened tea/coffee most of the time. Keep a water bottle handy.</li>
+        <li><strong>Eat slowly, stop at &quot;comfortably full&quot;</strong> (about 7–8 out of 10), rather than stuffed.</li>
+        <li><strong>Plan one thing ahead</strong> — tomorrow&#x27;s breakfast, or a protein snack — instead of trying to overhaul everything at once.</li>
+        <li><strong>Sleep matters.</strong> Aim for a regular sleep/wake time; poor sleep makes hunger and cravings harder to manage.</li>
+        <li><strong>80% consistency beats 100% for three days.</strong> One meal or one day never ruins progress. Just make the next choice a supportive one.</li>
+      </ol>
+      <p><em>This is general nutrition education, not a personal meal plan or medical advice. If you have diabetes, kidney disease, an eating disorder history, food allergies, or other medical conditions, please talk to your healthcare professional or a registered dietitian before changing how you eat.</em></p>
+      <h4>7-day meal prep: cheap, easy, tasty</h4>
+      <p>A repeatable framework, not a strict diet. Cook a few staples once, mix and match all week, and size your portions using the BMI and calorie tools.</p>
+      <p><strong>Cheap staples to keep on hand</strong></p>
+      <ul>
+        <li>Protein: eggs, chicken thighs or breast, ground turkey, canned tuna, Greek yogurt, beans and lentils.</li>
+        <li>Carbs: rice, oats, potatoes, tortillas, whole-grain bread or pasta.</li>
+        <li>Veg and fruit: frozen mixed vegetables, carrots, cabbage, onions, bananas, apples.</li>
+        <li>Flavor: hot sauce, salsa, garlic powder, taco seasoning, soy sauce, mustard, peanut butter.</li>
+      </ul>
+      <p><strong>One repeatable 7-day template</strong> (swap proteins and sauces to keep it tasty)</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Day</th><th scope="col">Breakfast</th><th scope="col">Lunch</th><th scope="col">Dinner</th></tr></thead>
+        <tbody>
+          <tr><td>Mon</td><td>Oats + peanut butter + banana</td><td>Chicken, rice &amp; frozen veg bowl</td><td>Turkey tacos with cabbage slaw</td></tr>
+          <tr><td>Tue</td><td>Eggs + toast + apple</td><td>Tuna tortilla wrap + carrots</td><td>Bean &amp; rice burrito bowl + salsa</td></tr>
+          <tr><td>Wed</td><td>Greek yogurt + oats + banana</td><td>Leftover turkey tacos</td><td>Chicken, potatoes &amp; green beans</td></tr>
+          <tr><td>Thu</td><td>Oats + peanut butter + banana</td><td>Chicken, rice &amp; veg bowl</td><td>Lentil soup + bread</td></tr>
+          <tr><td>Fri</td><td>Eggs + toast + apple</td><td>Bean &amp; rice bowl</td><td>Turkey pasta with frozen veg</td></tr>
+          <tr><td>Sat</td><td>Greek yogurt + oats + banana</td><td>Tuna wrap + carrots</td><td>Chicken stir-fry (soy + garlic) over rice</td></tr>
+          <tr><td>Sun</td><td>Eggs + potatoes</td><td>Clean-out-the-fridge bowl</td><td>Prep day: cook staples for the week</td></tr>
+        </tbody></table></div>
+      <p><strong>Macros and cooking videos:</strong> Estimated calories/protein/carbs/fat for every meal, daily totals, a dollar-store shopping list, and short how-to videos for each meal are in the Lifestyle section.</p>
+      <p><button type="button" class="btn secondary" data-goto-tab="tab-lifestyle">Open Lifestyle: Meal Prep, Macros &amp; Videos</button></p>
+      <p><strong>Simple prep steps (about 1–2 hours, once a week)</strong></p>
+      <ol>
+        <li>Cook a big pot of rice and a tray of potatoes.</li>
+        <li>Cook chicken and ground turkey with different seasonings.</li>
+        <li>Hard-boil eggs; wash and chop carrots, cabbage, and onions.</li>
+        <li>Portion into containers; label with the date and refrigerate.</li>
+      </ol>
+      <p><strong>Personalize your portions:</strong> Use the plate method as a starting point — half vegetables, a palm-and-a-half of protein, a fist of carbs, a thumb of fats — then use the BMI &amp; Calories tools on the website to estimate your daily needs and adjust portions up or down based on your progress over a few weeks. This is general education, not a medical meal plan or a calorie prescription.</p>
+      <p><strong>Food safety and allergies:</strong> Refrigerate cooked food promptly, use leftovers within 3–4 days, and reheat thoroughly. Check labels and swap any ingredient you are allergic or sensitive to.</p>
+      <h4>Using the BMI and calorie tools</h4>
+      <p>On <a href="https://poorbaughsfullproof.com/">poorbaughsfullproof.com</a>, open the <strong>BMI &amp; Calories</strong> tab:</p>
+      <ul>
+        <li><strong>BMI calculator:</strong> Enter height and weight (imperial or metric) for a BMI figure and range. BMI is a rough screening number — it does not measure body fat directly and can mislead for muscular, older, or pregnant people.</li>
+        <li><strong>Calorie estimator:</strong> Add age, sex, and activity level for an educational estimate of daily maintenance calories. Use it to size meal-prep portions; it is not a prescription.</li>
+        <li><strong>Calorie counter:</strong> Add foods and calories through the day for a running total.</li>
+        <li><strong>Progress tracking:</strong> Save dated weight/BMI entries and watch the trend over weeks, not single days.</li>
+      </ul>
+      <p>Everything you enter stays in your browser on your device — it is not sent to us.</p>
+      <h4>Weekly check-in template</h4>
+      <p>Copy this each week (notebook, phone notes, ):</p>
+      <div class="table-wrap"><pre>Poorbaughs Full Proof Plan — Weekly Check-In
+Week #: ___   Dates: ___ to ___
+
+Strength sessions completed (goal 3):  A ___   B ___   A/B ___
+Warm-Up Drill + Recovery Drill done each session?  Yes / Mostly / No
+Conditioning Circuit finisher done?  A ___   B ___   Skipped (fine!)
+Optional Session C / Movement Intervals done?  Yes / No
+Average daily steps (or walking minutes): ___
+Days I hit my walking target: ___ / 7
+
+Habits this week (tick what you did most days):
+[ ] Protein at each meal
+[ ] Vegetables/fruit at lunch &amp; dinner
+[ ] Mostly water / unsweetened drinks
+[ ] Ate slowly, stopped at comfortably full
+[ ] Regular sleep/wake times
+
+Energy (1–10): ___
+Sleep quality (1–10): ___
+Soreness or pain? Where, and how bad (1–10): ___
+Weight (optional, same time of day): ___
+Waist measurement (optional): ___
+
+One win this week, however small: ______________________
+One thing that was hard: ______________________________
+My one focus for next week: ___________________________</pre></div>
+      <p>Weighing is optional. If you do weigh, look at the weekly trend, not single days — weight naturally moves up and down with water, food, and hormones.</p>
+      <h4>After Week 4 — what next?</h4>
+      <ul>
+        <li>Repeat the 4 weeks with slightly heavier weights, harder push-up level, or extra reps — you will be stronger than when you started. You can also build the Warm-Up Drill toward 5 clean repetitions of each movement, add a round to the Conditioning Circuits, and make the Movement Intervals a little brisker — always keeping the low-impact options available.</li>
+        <li>Keep walking daily and keep the habits that worked.</li>
+        <li>Keep using your weekly check-in. If you want guidance on your next block, email <a href="mailto:andrewpoorbaugh@gmail.com">andrewpoorbaugh@gmail.com</a>.</li>
+      </ul>
+      <h4>A final word</h4>
+      <p>You do not need to be perfect. You need a plan you can repeat on ordinary weeks, including busy and tired ones. Show up for your sessions, walk a little every day, use the easier option when you need it, and check in each week.</p>
+      <p>Small steps, done consistently, are the whole plan. Welcome aboard.</p>
+      <hr>
+      <p><em>Poorbaughs Full Proof Plan. General fitness and nutrition education only; not medical advice. Consult a healthcare professional before starting a new exercise or diet program. Results vary; no outcome is guaranteed. Support: <a href="mailto:andrewpoorbaugh@gmail.com">andrewpoorbaugh@gmail.com</a>.</em></p>
+      <div class="disclaimer"><strong>Disclaimer:</strong> General fitness and nutrition education only, not medical advice. Consult a healthcare professional before starting a new exercise or diet program. Individual results vary. Questions: <a href="mailto:andrewpoorbaugh@gmail.com">andrewpoorbaugh@gmail.com</a>.</div>
     </section>
 
-    <!-- MEAL PREP -->
-    <section class="panel" role="tabpanel" id="panel-meals" aria-labelledby="tab-meals" tabindex="0">
-      <h2>7-Day Meal Prep: Cheap, Easy, Tasty</h2>
-      <p>A repeatable framework, not a strict diet. Cook a few staples once, mix and match all week, and size your portions using the BMI &amp; Calories tab.</p>
+    <!-- U-L-L: UNITY / LIFESTYLE / LONGEVITY (one combined section) -->
+    <section class="panel" role="tabpanel" id="panel-ull" aria-labelledby="tab-unity tab-lifestyle tab-longevity" tabindex="0">
+      <h2>Unity, Lifestyle &amp; Longevity</h2>
+      <p>These three letters are one combined section: <strong>Unity</strong> (community and support), <strong>Lifestyle</strong> (daily habits, food, sleep, and routines), and <strong>Longevity</strong> (staying healthy for the long run). Together they are the life around the workouts — the part that makes results last.</p>
+      <h3>Unity — Community &amp; Support</h3>
+      <p>Poorbaughs Full Proof Plan is being built as a fitness and lifestyle community, not just a workout program. Nobody sticks with a plan for long doing it completely alone — support, encouragement, and people going through the same thing make the difference on the hard weeks.</p>
+      <p><strong>Being honest about where things stand:</strong> the community chat is not open yet, and there are no member accounts to sign up for right now. That part is coming. Until it launches, you are not on your own — questions, encouragement, or just telling somebody you showed up today: email <a href="mailto:andrewpoorbaugh@gmail.com">andrewpoorbaugh@gmail.com</a> and you will get a real reply.</p>
+      <ul>
+        <li><strong>Share the link:</strong> invite a friend or family member to do the plan with you — a walking or workout partner is the simplest form of community there is.</li>
+        <li><strong>Check in weekly:</strong> use the weekly check-in in the Fitness section and tell somebody how your week went.</li>
+        <li><strong>Ask for help early:</strong> stuck, sore, or losing motivation? Reach out before you quit, not after.</li>
+      </ul>
+      <h3>Lifestyle — 7-Day Meal Prep: Cheap, Easy, Tasty</h3>
+      <p>A repeatable framework, not a strict diet. Cook a few staples once, mix and match all week, and size your portions using the Focus tab.</p>
       <h3>Cheap staples to keep on hand</h3>
       <ul>
         <li><strong>Protein:</strong> eggs, chicken thighs or breast, ground turkey, canned tuna, Greek yogurt, beans and lentils.</li>
@@ -368,24 +686,24 @@
         <div class="card"><h3>Healthy swaps that cost nothing</h3><p>Rinse canned beans, choose tuna in water, frozen veg with no sauce, watch sodium and added sugar on labels, use mustard/hot sauce/salsa instead of creamy sauces, and drink water instead of soda.</p></div>
       </div>
       <h3>Calories and macros per meal (estimates)</h3>
-      <p>Estimated calories, protein, carbs and fat per serving using the standard portions listed. Brands and exact portions change the numbers, so treat these as a guide for sizing portions, not a prescription. The base day totals about 1,180-1,390 calories before snacks — most people should add a snack or bigger portions to match the calorie estimate in the BMI &amp; Calories tab.</p>
+      <p>Estimated calories, protein, carbs and fat per serving using the standard portions listed. Brands and exact portions change the numbers, so treat these as a guide for sizing portions, not a prescription. The base day totals about 1,180-1,390 calories before snacks — most people should add a snack or bigger portions to match the calorie estimate in the Focus tab.</p>
       <div class="table-wrap"><table>
         <caption>Estimated macros per serving</caption>
         <thead><tr><th scope="col">Meal</th><th scope="col">Standard portion</th><th scope="col">Calories</th><th scope="col">Protein</th><th scope="col">Carbs</th><th scope="col">Fat</th></tr></thead>
         <tbody>
-          <tr><td><a href="#meal-oats-pb-banana" data-jump-tab="tab-meals">Oats + peanut butter + banana</a></td><td>1/2 cup dry oats (40g), 1 Tbsp peanut butter, 1 medium banana</td><td>350</td><td>10g</td><td>57g</td><td>11g</td></tr>
-          <tr><td><a href="#meal-eggs-toast-apple" data-jump-tab="tab-meals">Eggs + toast + apple</a></td><td>2 eggs, 1 slice whole-grain toast, 1 medium apple</td><td>315</td><td>17g</td><td>40g</td><td>11g</td></tr>
-          <tr><td><a href="#meal-yogurt-oats-banana" data-jump-tab="tab-meals">Greek yogurt + oats + banana</a></td><td>3/4 cup plain nonfat Greek yogurt (store-brand tub), 1/2 cup dry oats, 1 banana</td><td>355</td><td>23g</td><td>60g</td><td>3g</td></tr>
-          <tr><td><a href="#meal-eggs-potatoes" data-jump-tab="tab-meals">Eggs + potatoes</a></td><td>2 eggs, 1 medium potato (about 200g), 1 tsp oil</td><td>335</td><td>16g</td><td>36g</td><td>15g</td></tr>
-          <tr><td><a href="#meal-chicken-rice-veg-bowl" data-jump-tab="tab-meals">Chicken, rice &amp; frozen veg bowl</a></td><td>5 oz cooked skinless chicken, 1 cup cooked rice, 1 cup frozen veg</td><td>505</td><td>47g</td><td>57g</td><td>8g</td></tr>
-          <tr><td><a href="#meal-turkey-tacos-slaw" data-jump-tab="tab-meals">Turkey tacos with cabbage slaw</a></td><td>2 corn tortillas, about 5 oz cooked ground turkey, 1 cup cabbage slaw, salsa</td><td>390</td><td>38g</td><td>28g</td><td>13g</td></tr>
-          <tr><td><a href="#meal-tuna-wrap" data-jump-tab="tab-meals">Tuna tortilla wrap + carrots</a></td><td>1 can tuna in water drained, 1 medium flour tortilla, 1 Tbsp light mayo or mustard, 1 cup carrots</td><td>375</td><td>37g</td><td>37g</td><td>7g</td></tr>
-          <tr><td><a href="#meal-bean-rice-bowl" data-jump-tab="tab-meals">Bean &amp; rice burrito bowl + salsa</a></td><td>1 cup rinsed canned black beans, 1 cup cooked rice, salsa, 1/2 cup frozen veg/corn</td><td>490</td><td>20g</td><td>92g</td><td>2g</td></tr>
-          <tr><td><a href="#meal-chicken-potatoes-green-beans" data-jump-tab="tab-meals">Chicken, potatoes &amp; green beans</a></td><td>5 oz cooked skinless chicken, 1 medium potato (200g), 1.5 cups green beans, 1 tsp oil</td><td>480</td><td>47g</td><td>45g</td><td>12g</td></tr>
-          <tr><td><a href="#meal-lentil-soup" data-jump-tab="tab-meals">Lentil soup + bread</a></td><td>1.5 cups lentil soup, 1 slice bread</td><td>380</td><td>20g</td><td>64g</td><td>4g</td></tr>
-          <tr><td><a href="#meal-turkey-pasta" data-jump-tab="tab-meals">Turkey pasta with frozen veg</a></td><td>1.25 cups cooked pasta, 4 oz cooked ground turkey, 1 cup frozen veg, 1/2 cup tomato sauce</td><td>585</td><td>44g</td><td>82g</td><td>11g</td></tr>
-          <tr><td><a href="#meal-chicken-stir-fry" data-jump-tab="tab-meals">Chicken stir-fry over rice</a></td><td>5 oz cooked skinless chicken, 1 cup cooked rice, 1.5 cups frozen stir-fry veg, soy + garlic, 1 tsp oil</td><td>570</td><td>46g</td><td>70g</td><td>12g</td></tr>
-          <tr><td><a href="#meal-clean-out-bowl" data-jump-tab="tab-meals">Clean-out-the-fridge bowl</a></td><td>Example: leftover chicken + rice + frozen veg (varies with your leftovers)</td><td>500</td><td>40g</td><td>55g</td><td>10g</td></tr>
+          <tr><td><a href="#meal-oats-pb-banana" data-jump-tab="tab-lifestyle">Oats + peanut butter + banana</a></td><td>1/2 cup dry oats (40g), 1 Tbsp peanut butter, 1 medium banana</td><td>350</td><td>10g</td><td>57g</td><td>11g</td></tr>
+          <tr><td><a href="#meal-eggs-toast-apple" data-jump-tab="tab-lifestyle">Eggs + toast + apple</a></td><td>2 eggs, 1 slice whole-grain toast, 1 medium apple</td><td>315</td><td>17g</td><td>40g</td><td>11g</td></tr>
+          <tr><td><a href="#meal-yogurt-oats-banana" data-jump-tab="tab-lifestyle">Greek yogurt + oats + banana</a></td><td>3/4 cup plain nonfat Greek yogurt (store-brand tub), 1/2 cup dry oats, 1 banana</td><td>355</td><td>23g</td><td>60g</td><td>3g</td></tr>
+          <tr><td><a href="#meal-eggs-potatoes" data-jump-tab="tab-lifestyle">Eggs + potatoes</a></td><td>2 eggs, 1 medium potato (about 200g), 1 tsp oil</td><td>335</td><td>16g</td><td>36g</td><td>15g</td></tr>
+          <tr><td><a href="#meal-chicken-rice-veg-bowl" data-jump-tab="tab-lifestyle">Chicken, rice &amp; frozen veg bowl</a></td><td>5 oz cooked skinless chicken, 1 cup cooked rice, 1 cup frozen veg</td><td>505</td><td>47g</td><td>57g</td><td>8g</td></tr>
+          <tr><td><a href="#meal-turkey-tacos-slaw" data-jump-tab="tab-lifestyle">Turkey tacos with cabbage slaw</a></td><td>2 corn tortillas, about 5 oz cooked ground turkey, 1 cup cabbage slaw, salsa</td><td>390</td><td>38g</td><td>28g</td><td>13g</td></tr>
+          <tr><td><a href="#meal-tuna-wrap" data-jump-tab="tab-lifestyle">Tuna tortilla wrap + carrots</a></td><td>1 can tuna in water drained, 1 medium flour tortilla, 1 Tbsp light mayo or mustard, 1 cup carrots</td><td>375</td><td>37g</td><td>37g</td><td>7g</td></tr>
+          <tr><td><a href="#meal-bean-rice-bowl" data-jump-tab="tab-lifestyle">Bean &amp; rice burrito bowl + salsa</a></td><td>1 cup rinsed canned black beans, 1 cup cooked rice, salsa, 1/2 cup frozen veg/corn</td><td>490</td><td>20g</td><td>92g</td><td>2g</td></tr>
+          <tr><td><a href="#meal-chicken-potatoes-green-beans" data-jump-tab="tab-lifestyle">Chicken, potatoes &amp; green beans</a></td><td>5 oz cooked skinless chicken, 1 medium potato (200g), 1.5 cups green beans, 1 tsp oil</td><td>480</td><td>47g</td><td>45g</td><td>12g</td></tr>
+          <tr><td><a href="#meal-lentil-soup" data-jump-tab="tab-lifestyle">Lentil soup + bread</a></td><td>1.5 cups lentil soup, 1 slice bread</td><td>380</td><td>20g</td><td>64g</td><td>4g</td></tr>
+          <tr><td><a href="#meal-turkey-pasta" data-jump-tab="tab-lifestyle">Turkey pasta with frozen veg</a></td><td>1.25 cups cooked pasta, 4 oz cooked ground turkey, 1 cup frozen veg, 1/2 cup tomato sauce</td><td>585</td><td>44g</td><td>82g</td><td>11g</td></tr>
+          <tr><td><a href="#meal-chicken-stir-fry" data-jump-tab="tab-lifestyle">Chicken stir-fry over rice</a></td><td>5 oz cooked skinless chicken, 1 cup cooked rice, 1.5 cups frozen stir-fry veg, soy + garlic, 1 tsp oil</td><td>570</td><td>46g</td><td>70g</td><td>12g</td></tr>
+          <tr><td><a href="#meal-clean-out-bowl" data-jump-tab="tab-lifestyle">Clean-out-the-fridge bowl</a></td><td>Example: leftover chicken + rice + frozen veg (varies with your leftovers)</td><td>500</td><td>40g</td><td>55g</td><td>10g</td></tr>
         </tbody></table></div>
       <div class="table-wrap"><table>
         <caption>Estimated daily totals (3 meals, before snacks/drinks)</caption>
@@ -425,14 +743,98 @@
         <li>Portion into containers; label with the date and refrigerate.</li>
       </ol>
       <h3>Personalize your portions</h3>
-      <p>Use the plate method as a starting point — half vegetables, a palm-and-a-half of protein, a fist of carbs, a thumb of fats — then check the BMI &amp; Calories tab to estimate your daily needs and adjust portions up or down based on your progress over a few weeks. This is general education, not a medical meal plan or a calorie prescription.</p>
-      <p><button type="button" class="btn secondary" data-goto-tab="tab-tools">Open the BMI &amp; Calorie Tools</button></p>
+      <p>Use the plate method as a starting point — half vegetables, a palm-and-a-half of protein, a fist of carbs, a thumb of fats — then check the Focus tab to estimate your daily needs and adjust portions up or down based on your progress over a few weeks. This is general education, not a medical meal plan or a calorie prescription.</p>
+      <p><button type="button" class="btn secondary" data-goto-tab="tab-focus">Open the Focus Tools (BMI &amp; Calories)</button></p>
       <div class="disclaimer"><strong>Food safety &amp; allergies:</strong> Refrigerate cooked food promptly, use leftovers within 3–4 days, and reheat thoroughly. Check labels and swap any ingredient you are allergic or sensitive to.</div>
+      <h3>Longevity — Healthy for the Long Run</h3>
+      <p>Longevity is the long game: building a body and a routine that still work for you years from now, not just for the next four weeks. Small daily habits, repeated, beat short bursts of intensity every time.</p>
+      <ul>
+        <li><strong>Sleep:</strong> aim for a regular sleep and wake time. Poor sleep drives hunger, cravings, and skipped workouts the next day.</li>
+        <li><strong>Daily movement:</strong> walk every day, take stairs when you can, and break up long sitting with a few minutes of moving around.</li>
+        <li><strong>Strength and balance:</strong> keep doing the strength work in the Fitness section — muscle and balance are what keep you independent as you age.</li>
+        <li><strong>Food habits:</strong> mostly whole, simple foods (see the Lifestyle meal prep above), water instead of soda, and portions sized to your needs using the Focus tools.</li>
+        <li><strong>Routine:</strong> anchor workouts, walks, and meal prep to the same days and times each week so they run on habit, not willpower.</li>
+        <li><strong>Check-ups:</strong> keep up with regular healthcare visits and screenings, and talk to a healthcare professional about your individual risks and goals.</li>
+      </ul>
+      <p class="note">General education only — not medical advice, and no outcome is guaranteed. What works is consistency over months and years, adjusted as your life changes.</p>
     </section>
 
-    <!-- BMI & CALORIES -->
-    <section class="panel" role="tabpanel" id="panel-tools" aria-labelledby="tab-tools" tabindex="0">
-      <h2>BMI Calculator, Calorie Estimator &amp; Counter</h2>
+    <!-- P: PURPOSE -->
+    <section class="panel" role="tabpanel" id="panel-purpose" aria-labelledby="tab-purpose" tabindex="0">
+      <h2>P — Purpose</h2>
+      <p>Purpose is your <strong>why</strong> — the real reason you want to get fitter and healthier. Motivation fades on tired, busy days. A clear why is what you come back to when it does.</p>
+      <h3>Find your why</h3>
+      <ul>
+        <li><strong>Go past the first answer.</strong> "Lose weight" is a start. Why does that matter to you — energy for your kids or grandkids, keeping up at work, feeling good in your clothes, staying independent, proving something to yourself?</li>
+        <li><strong>Make it personal.</strong> Your why does not have to impress anybody. It just has to be true enough to get you out the door on a rough day.</li>
+        <li><strong>Write it down.</strong> One or two sentences, somewhere you will see them — phone lock screen, fridge, bathroom mirror.</li>
+        <li><strong>Connect it to the plan.</strong> Every workout in the Fitness section and every meal-prep day in Lifestyle is a vote for that why.</li>
+      </ul>
+      <h3>Turn purpose into goals</h3>
+      <p>A purpose points the direction; goals mark the steps. Outline specific, measurable goals — sessions per week, daily steps, a target weight range — in the <strong>Focus</strong> section, and check them against your why at each weekly check-in. If a goal stops serving your purpose, change the goal, not the purpose.</p>
+      <p class="note">No hype and no guarantees here: results vary, and this is general education, not medical advice. A clear why plus consistent small steps is the honest formula.</p>
+    </section>
+
+    <!-- R: RESILIENCE -->
+    <section class="panel" role="tabpanel" id="panel-resilience" aria-labelledby="tab-resilience" tabindex="0">
+      <h2>R — Resilience</h2>
+      <p>Resilience is what happens after a setback — because setbacks are coming. A missed week, a holiday, an illness, a scale that will not move, life getting loud. The plan is not ruined by a bad week. It is only ruined by not coming back.</p>
+      <h3>Getting back on track</h3>
+      <ul>
+        <li><strong>Restart smaller than you left off.</strong> First session back: use the easier options, fewer reps, one circuit round. Rebuild over a week or two instead of punishing yourself.</li>
+        <li><strong>Never miss twice on purpose.</strong> One missed workout is life. The next scheduled one is the comeback — protect that one.</li>
+        <li><strong>Walk first.</strong> If a full session feels like too much, walk. Ten minutes counts, and it usually makes the next day easier.</li>
+        <li><strong>Fix the setup, not just the effort.</strong> Ask what actually got in the way — schedule, sleep, food in the house, soreness — and change that one thing.</li>
+        <li><strong>Expect plateaus.</strong> Weight and strength stall sometimes even when you are doing things right. Check portions with the Focus tools, keep showing up, and judge progress over weeks, not days.</li>
+      </ul>
+      <h3>When to get help instead</h3>
+      <p>Pain that is sharp, new, or getting worse, dizziness, or chest discomfort are stop signals, not toughness tests. Rest, use the low-impact options, and talk to a healthcare professional about anything that concerns you.</p>
+      <p>Everybody who has ever gotten in shape has a pile of imperfect weeks behind them. Resilience is just refusing to let one of them be the last one.</p>
+    </section>
+
+    <!-- O: OWNERSHIP -->
+    <section class="panel" role="tabpanel" id="panel-ownership" aria-labelledby="tab-ownership" tabindex="0">
+      <h2>O — Ownership</h2>
+      <p>Ownership is accountability: your results respond to what you actually do, day after day — not what you meant to do. That is not blame. It is good news, because it means the levers are in your hands.</p>
+      <h3>Own the inputs</h3>
+      <ul>
+        <li><strong>Sessions:</strong> put workouts on the calendar like appointments, and mark them done when they are done.</li>
+        <li><strong>Food:</strong> prep the staples from the Lifestyle section so the easy choice at home is the healthy one.</li>
+        <li><strong>Tracking:</strong> log weight and progress in the Focus tools. What gets measured gets managed — and honest numbers beat hopeful guesses.</li>
+        <li><strong>Environment:</strong> shoes by the door, water bottle filled, junk food out of easy reach. Set the house up so willpower has less work to do.</li>
+      </ul>
+      <h3>Own the check-in</h3>
+      <p>Once a week, answer honestly: How many sessions did I do? How was my walking? How did eating go? What is the one thing I will fix next week? Write it down. If you want another set of eyes on it, email your check-in to <a href="mailto:andrewpoorbaugh@gmail.com">andrewpoorbaugh@gmail.com</a>.</p>
+      <p>Ownership also means owning the limits: results vary, bodies differ, and medical questions belong with a healthcare professional. Own your effort completely; do not carry blame for things outside your control.</p>
+    </section>
+
+    <!-- O: OPTIMISM -->
+    <section class="panel" role="tabpanel" id="panel-optimism" aria-labelledby="tab-optimism" tabindex="0">
+      <h2>O — Optimism</h2>
+      <p>Optimism here is not pretending everything is great. It is the mindset that effort is worth it — that showing up today moves you somewhere better, even when progress is slow and nobody is clapping.</p>
+      <h3>Train the mindset</h3>
+      <ul>
+        <li><strong>Count wins, not just pounds.</strong> A finished session, a longer walk, a meal you prepped instead of ordered — those are progress the scale cannot see yet.</li>
+        <li><strong>Talk to yourself like a coach, not a critic.</strong> "That was a rough week; next session is Tuesday" beats "I always quit." The second sentence is a prediction you do not have to fulfill.</li>
+        <li><strong>Compare to last month, not to other people.</strong> Your only fair competition is the version of you that had not started.</li>
+        <li><strong>Expect it to work slowly.</strong> Healthy change is usually gradual. Believing the process works — while doing the work — is what carries you through the slow middle.</li>
+      </ul>
+      <p>Pair optimism with the rest of FULLPROOF: purpose gives it direction, resilience keeps it alive after setbacks, ownership keeps it honest, and focus turns it into a plan. That combination is hard to beat.</p>
+      <p class="note">Mindset supports the work; it does not replace medical care. If low mood or anything else is weighing on you, please reach out to a healthcare professional or someone you trust.</p>
+    </section>
+
+    <!-- F: FOCUS -->
+    <section class="panel" role="tabpanel" id="panel-focus" aria-labelledby="tab-focus" tabindex="0">
+      <h2>F — Focus</h2>
+      <p>Focus is where purpose becomes a plan: outline your goals, track your progress, and use the tools below to size your portions and check in on yourself. The BMI calculator, calorie estimator and counter, and progress tracker all live here.</p>
+      <h3>Outline your goals</h3>
+      <ul>
+        <li><strong>Pick 2–3 goals max.</strong> For example: 3 sessions a week, walk daily building toward 7,000–10,000 steps, and meal-prep twice a week.</li>
+        <li><strong>Make them measurable.</strong> "Get in shape" is a wish; "3 sessions a week for 4 weeks" is a goal you can check off.</li>
+        <li><strong>Review weekly.</strong> Use the weekly check-in, log your weight below, and adjust one thing at a time — reps, rounds, portions, or steps.</li>
+        <li><strong>Keep the why visible.</strong> Your goals serve your purpose (see the Purpose section). If they stop serving it, rewrite them.</li>
+      </ul>
+      <h3>BMI Calculator, Calorie Estimator &amp; Counter</h3>
       <p>Educational tools to help you personalize portions and track progress. Everything you enter stays in your browser on this device — nothing is sent anywhere.</p>
 
       <form class="tool" id="bmi-form" novalidate>
@@ -515,340 +917,6 @@
       </form>
     </section>
 
-    <!-- PRODUCTS -->
-    <section class="panel" role="tabpanel" id="panel-products" aria-labelledby="tab-products" tabindex="0">
-      <h2>Products</h2>
-      <p><strong>Products are coming soon.</strong> We are putting together a small set of helpful items for program users — nothing is for sale here yet, and we will not list anything until it is real, priced, and ready to ship.</p>
-      <div class="cards">
-        <!-- Add real products here later: name, photo, price, and buy link. Do not add placeholder prices or links. -->
-        <article class="card"><h3>Training Gear</h3><p>Coming soon.</p></article>
-        <article class="card"><h3>Nutrition Staples</h3><p>Coming soon.</p></article>
-        <article class="card"><h3>Recovery Tools</h3><p>Coming soon.</p></article>
-      </div>
-      <p class="note">You do not need to buy anything to do this plan — bodyweight training and grocery-store staples are enough to start.</p>
-    </section>
-
-    <!-- FREE PROGRAM -->
-    <section class="panel" role="tabpanel" id="panel-free-program" aria-labelledby="tab-free-program" tabindex="0">
-      <h2>Free Program — The Full Poorbaughs Full Proof Plan</h2>
-      <p><strong>Completely free right now — no subscription, no payment, and no sign-up required.</strong> The full program is right here on this page. Read it, use it, and share this link. A paid membership may be offered later, but access today is free.</p>
-      <p>Welcome to Poorbaughs Full Proof Plan. This is your full 4-week program: workouts split by experience level, a cheap/easy/tasty 7-day meal-prep framework, and guidance for using the BMI and calorie tools on the website.</p>
-      <p><strong>Support:</strong> Questions about the program? Email <a href="mailto:andrewpoorbaugh@gmail.com">andrewpoorbaugh@gmail.com</a>.</p>
-      <h4>Choose your experience path</h4>
-      <p>Pick the path that matches you today. You can move up when the easier path feels consistently manageable, and you can always use a low-impact option on any given day.</p>
-      <h5>No experience path</h5>
-      <ul>
-        <li>3 sessions a week, about 25–40 minutes, plus daily walking.</li>
-        <li>Warm-Up Drill: 3 repetitions of each movement in Week 1, building to 5 by Week 4. Use chair, wall, seated, and no-jump options freely.</li>
-        <li>Main strength work: Sessions A and B below at the listed beginner doses — chair sit-to-stands, wall or countertop push-ups, glute bridges, supported rows, and the other listed movements.</li>
-        <li>Conditioning Circuit: 1 round in Week 1, building to 2–3 rounds only if recovered; skip it on wiped-out days.</li>
-        <li>Recovery Drill after every session, with seated/chair options.</li>
-        <li>Walking: build gradually toward 7,000–10,000 steps a day by Week 4, or use walking minutes instead of steps.</li>
-      </ul>
-      <h5>Some experience path</h5>
-      <ul>
-        <li>3–4 sessions a week, about 35–50 minutes, plus daily walking.</li>
-        <li>Warm-Up Drill at full repetitions (5 of each movement), with floor push-ups if your form stays clean.</li>
-        <li>Main strength work: Sessions A and B below, progressed — fuller squats and lunges, floor push-ups, single-leg work, and optional dumbbells or household weights. Add reps first, then rounds/sets, then load, one change at a time.</li>
-        <li>Conditioning Circuits: 2–3 rounds, plus the optional Movement Intervals in Session C (verticals, laterals, shuttle walk/jog — never all-out sprinting).</li>
-        <li>Recovery Drill after every session; add an easy mobility day if you like.</li>
-        <li>Walking: daily, building toward or maintaining 7,000–10,000 steps a day as tolerated.</li>
-      </ul>
-      <p>Both paths use the same session structure — Warm-Up Drill, main strength work, Conditioning Circuit, Recovery Drill — detailed below. Every movement has a low-impact option.</p>
-      <h3>The Program</h3>
-      <h4>Who this is for</h4>
-      <p>This 4-week starter program is for beginners, people returning to exercise after a break, and anyone who wants a simple, structured way to get moving and build healthy habits that support weight loss. No gym required. No experience required. You work at your own pace, and every session includes easier, low-impact options.</p>
-      <p>Progress here is not about being perfect. It is about showing up, most weeks, and doing a little more than last time.</p>
-      <h4>Safety first — please read</h4>
-      <ul>
-        <li><strong>Check with a healthcare professional before starting</strong>, especially if you have a heart condition, diabetes, high blood pressure, joint problems, are pregnant, take medication that affects exercise, or have not exercised in a long time.</li>
-        <li><strong>Start easier than you think.</strong> Week 1 should feel manageable. Soreness for a day or two can be normal; sharp pain is not.</li>
-        <li><strong>Stop and rest</strong> if you feel dizzy, faint, nauseous, short of breath beyond normal effort, or have chest pain/pressure or sharp joint pain. Seek medical help promptly for chest pain, severe breathlessness, or fainting.</li>
-        <li><strong>Use good form over speed or weight.</strong> If your form falls apart, slow down, reduce the weight, or use the easier option.</li>
-        <li><strong>Warm up every session</strong> and give yourself rest days between strength sessions.</li>
-        <li><strong>Hydrate</strong>, wear supportive shoes, and exercise in a clear, safe space. Use a sturdy chair or wall for balance whenever you need it.</li>
-        <li>If an exercise hurts, skip it or use the modification. There is no prize for pushing through pain.</li>
-      </ul>
-      <p><em>Educational disclaimer: This program provides general fitness and lifestyle education only. It is not medical advice, diagnosis, or treatment, and it does not guarantee any particular result, including weight loss. Individual results vary. Always consult a qualified healthcare professional about your personal health, exercise, and nutrition needs.</em></p>
-      <h4>What you need</h4>
-      <ul>
-        <li>A sturdy chair (no wheels), a wall, and a bit of floor space</li>
-        <li>Comfortable clothes and supportive shoes</li>
-        <li>Optional: a pair of light dumbbells, filled water bottles, or a backpack with books for added resistance</li>
-        <li>Optional: a phone or notebook to track sessions and check-ins</li>
-      </ul>
-      <h4>How the week works</h4>
-      <p>Each week has <strong>3 main strength sessions (A, B, and A/B alternating)</strong> plus daily walking. An <strong>optional 4th session</strong> (easy cardio + mobility) is there if you want it and feel recovered.</p>
-      <p>Suggested schedule:</p>
-      <div class="table-wrap"><table>
-        <thead><tr><th scope="col">Day</th><th scope="col">Session</th></tr></thead>
-        <tbody>
-          <tr><td>Monday</td><td>Session A — Full Body Strength</td></tr>
-          <tr><td>Tuesday</td><td>Walk</td></tr>
-          <tr><td>Wednesday</td><td>Session B — Full Body Strength</td></tr>
-          <tr><td>Thursday</td><td>Walk</td></tr>
-          <tr><td>Friday</td><td>Session A (Week 1 &amp; 3) or Session B (Week 2 &amp; 4)</td></tr>
-          <tr><td>Saturday</td><td>Optional Session C — Easy Cardio + Mobility, or walk</td></tr>
-          <tr><td>Sunday</td><td>Rest / gentle walk</td></tr>
-        </tbody></table></div>
-      <p>Swap days to fit your life. Just try not to do strength sessions on back-to-back days.</p>
-      <p><strong>Effort guide:</strong> Work at about 6–8 out of 10 effort — challenging, but you could do 2–3 more reps with good form if you had to. Rest 60–90 seconds between sets (or longer if needed).</p>
-      <p><strong>Session structure:</strong> Each strength session follows the same simple order, so you always know what comes next:</p>
-      <ol>
-        <li><strong>Warm-Up Drill</strong> (~5–7 minutes) — 10 guided movements, done slowly</li>
-        <li><strong>Main strength work</strong> (~15–20 minutes) — Session A or B below</li>
-        <li><strong>Conditioning Circuit</strong> (~4–6 minutes) — a short finisher, scaled to you</li>
-        <li><strong>Recovery Drill</strong> (~5 minutes) — gentle stretches to finish</li>
-      </ol>
-      <p>That keeps a full session around <strong>25–40 minutes</strong>. Short on time? Do the Warm-Up Drill, one round of the main work, and the Recovery Drill, and call it a win.</p>
-      <p><strong>Counting to cadence:</strong> Many drill movements below are done to a steady 4-count rhythm: count 1 = move into the position, count 2 = return, count 3 = move again (other side if the exercise alternates), count 4 = return. That full 1-2-3-4 cycle is one repetition. Count out loud or in your head at a slow, even pace — about one count per second. Slow and controlled beats fast and sloppy, every time.</p>
-      <p><strong>Progression:</strong> Each week adds a little — an extra rep or two, an extra set, a slightly longer walk. Small steps, stacked up.</p>
-      <hr>
-      <h4>Warm-Up Drill (every strength session, ~5–7 minutes)</h4>
-      <p>This 10-movement drill prepares your joints and muscles for the session. Do the movements in order, to a slow 4-count cadence (see &quot;Counting to cadence&quot; above). Start with <strong>3 repetitions of each in Week 1</strong>, building to 4 in Weeks 2–3 and 5 in Week 4 if it feels good. This is a warm-up, not a workout — it should feel easy to moderate, never exhausting.</p>
-      <div class="table-wrap"><table>
-        <thead><tr><th scope="col">#</th><th scope="col">Movement</th><th scope="col">How to do it (brief)</th><th scope="col">Low-impact / easier option</th></tr></thead>
-        <tbody>
-          <tr><td>1</td><td><a href="#video-bend-and-reach" data-jump-tab="tab-workouts">Bend and Reach</a> &#9654;</td><td>Feet a bit wider than shoulders, arms overhead. Partial squat and reach down between your legs, then stand tall and reach up again.</td><td>Hands on hips, smaller squat, reach only to your knees with a flat back.</td></tr>
-          <tr><td>2</td><td><a href="#video-rear-lunge" data-jump-tab="tab-workouts">Rear Lunge</a> &#9654;</td><td>Hands on hips. Step one foot back, bend both knees a little, return, then switch sides.</td><td>Hold a chair; take a short step back and bend only slightly — or tap the toe back without bending.</td></tr>
-          <tr><td>3</td><td><a href="#video-high-jumper-hop" data-jump-tab="tab-workouts">High Jumper</a> &#9654;</td><td>Small hop as arms swing forward, then a slightly bigger hop as arms swing overhead. Land soft, knees bent.</td><td>No jumping: rise onto your toes and swing your arms, heels lifting only. Hold a chair if needed. (<a href="#video-high-jumper" data-jump-tab="tab-workouts">Low-impact video</a> &#9654;)</td></tr>
-          <tr><td>4</td><td><a href="#video-rower" data-jump-tab="tab-workouts">Rower</a> &#9654;</td><td>Lying on your back, arms overhead. Sit up partway as you bend your knees and reach your arms forward past them, then lower back down.</td><td>Arms crossed on your chest, knees bent, feet flat; lift just head and shoulders. Or do seated knee lifts in a chair.</td></tr>
-          <tr><td>5</td><td><a href="#video-squat-bender" data-jump-tab="tab-workouts">Squat Bender</a> &#9654;</td><td>Feet wide, hands on hips. Quarter-squat with arms reaching forward, stand, then hinge at the hips and reach toward the floor.</td><td>Smaller squat and hinge, hands sliding down your thighs only as far as comfortable.</td></tr>
-          <tr><td>6</td><td><a href="#video-windmill" data-jump-tab="tab-workouts">Windmill</a> &#9654;</td><td>Feet wide, arms out to the sides. Hinge and rotate, reaching one hand toward the opposite foot, then switch sides.</td><td>Reach only to the opposite knee or shin; keep the movement small and slow.</td></tr>
-          <tr><td>7</td><td><a href="#video-forward-lunge" data-jump-tab="tab-workouts">Forward Lunge</a> &#9654;</td><td>Hands on hips. Step forward, bend both knees a little with your chest tall, push back to standing, switch sides.</td><td>Hold a chair; short step forward, tiny knee bend — or tap the toe forward without bending.</td></tr>
-          <tr><td>8</td><td><a href="#video-prone-row" data-jump-tab="tab-workouts">Prone Row</a> &#9654;</td><td>Lying face down, arms overhead. Lift your chest slightly and pull your elbows back toward your ribs, then reach forward again.</td><td>Keep your forehead down and just pull the elbows back; or do it standing, hinged slightly, squeezing shoulder blades.</td></tr>
-          <tr><td>9</td><td><a href="#video-bent-leg-body-twist" data-jump-tab="tab-workouts">Bent-Leg Body Twist</a> &#9654;</td><td>On your back, hips and knees bent 90°, arms out to the sides. Lower both knees partway to one side, return to center, then the other side.</td><td>Feet flat on the floor, knees bent; rock knees a few inches side to side.</td></tr>
-          <tr><td>10</td><td><a href="#video-wall-push-up" data-jump-tab="tab-workouts">Push-Up</a> &#9654;</td><td>Hands under shoulders, body in one line. Lower partway, press back up. Choose wall, countertop, knees, or floor.</td><td>Wall push-ups with a small range of motion.</td></tr>
-        </tbody></table></div>
-      <p>Getting down to the floor and back up is part of the training — use a chair for support and take your time. If floor work isn&#x27;t right for you yet, use the standing/chair options for movements 4, 8, and 9 and keep moving.</p>
-      <hr>
-      <h4>Session A — Full Body Strength</h4>
-      <p>Rest 60–90 seconds between sets. Move slowly and with control.</p>
-      <div class="table-wrap"><table>
-        <thead><tr><th scope="col">Exercise</th><th scope="col">Week 1</th><th scope="col">Week 2</th><th scope="col">Week 3</th><th scope="col">Week 4</th></tr></thead>
-        <tbody>
-          <tr><td><a href="#video-chair-sit-to-stand" data-jump-tab="tab-workouts">Chair sit-to-stand</a> &#9654;</td><td>2 × 6–8</td><td>2 × 8–10</td><td>3 × 8–10</td><td>3 × 10–12</td></tr>
-          <tr><td><a href="#video-countertop-push-up" data-jump-tab="tab-workouts">Wall or countertop push-up</a> &#9654;</td><td>2 × 6–10</td><td>2 × 8–12</td><td>3 × 8–12</td><td>3 × 10–15</td></tr>
-          <tr><td><a href="#video-glute-bridge" data-jump-tab="tab-workouts">Glute bridge</a> &#9654;</td><td>2 × 8–10</td><td>2 × 10–12</td><td>3 × 10–12</td><td>3 × 12–15</td></tr>
-          <tr><td><a href="#video-standing-march" data-jump-tab="tab-workouts">Standing march / knee lifts</a> &#9654;</td><td>2 × 20 sec</td><td>2 × 30 sec</td><td>3 × 30 sec</td><td>3 × 40 sec</td></tr>
-          <tr><td><a href="#video-bird-dog" data-jump-tab="tab-workouts">Bird-dog (hands &amp; knees or standing)</a> &#9654;</td><td>2 × 4/side</td><td>2 × 5/side</td><td>3 × 5/side</td><td>3 × 6/side</td></tr>
-          <tr><td><a href="#video-calf-raises" data-jump-tab="tab-workouts">Calf raises (holding chair)</a> &#9654;</td><td>2 × 8–10</td><td>2 × 10–12</td><td>3 × 10–12</td><td>3 × 12–15</td></tr>
-        </tbody></table></div>
-      <p><strong>Form notes</strong></p>
-      <ul>
-        <li><em>Chair sit-to-stand:</em> Feet flat, stand up tall, sit back down with control. Use your hands on the chair/thighs if needed.</li>
-        <li><em>Push-up:</em> Body in one straight line. Wall = easiest, countertop = medium, floor on knees or toes = hardest. Choose your level.</li>
-        <li><em>Glute bridge:</em> Lying on your back, knees bent, lift hips until shoulders, hips, and knees form a line. Squeeze glutes at the top.</li>
-        <li><em>Bird-dog:</em> Reach opposite arm and leg out slowly, keep hips level. Standing version: hold a chair and reach one arm forward, opposite leg back.</li>
-      </ul>
-      <h5>Low-impact modifications — Session A</h5>
-      <ul>
-        <li>Sit-to-stand from a higher chair, using hands for help; reduce reps.</li>
-        <li>Push-ups against a wall only, smaller range of motion.</li>
-        <li>Glute bridge with a smaller lift, or standing hip extension holding a chair.</li>
-        <li>March at an easy pace without lifting knees high; hold a chair if needed.</li>
-        <li>Standing bird-dog holding a chair, moving only the arm or only the leg.</li>
-        <li>Calf raises seated, pressing toes into the floor.</li>
-      </ul>
-      <h5>Conditioning Circuit A (finisher, ~4–6 minutes)</h5>
-      <p>Do these 3 movements in order, resting 30–60 seconds between rounds. Week 1: 1 round. Weeks 2–3: 2 rounds. Week 4: 2–3 rounds if recovered.</p>
-      <div class="table-wrap"><table>
-        <thead><tr><th scope="col">Movement</th><th scope="col">Dose</th><th scope="col">Low-impact / easier option</th></tr></thead>
-        <tbody>
-          <tr><td><a href="#video-squat-to-calf-raise" data-jump-tab="tab-workouts">Squat to calf raise (power jump, scaled)</a> &#9654;</td><td>5–8 reps, slow 4-count: squat down, stand tall onto toes, lower heels, reset</td><td>Sit-to-stand from a chair, then rise onto toes holding the chair. No jumping.</td></tr>
-          <tr><td><a href="#video-mountain-climber" data-jump-tab="tab-workouts">Mountain climber, slow</a> &#9654;</td><td>20–30 seconds, alternating knees toward chest</td><td>Standing knee drives holding a chair, or step one foot forward and back at a time against a wall.</td></tr>
-          <tr><td><a href="#video-step-jack" data-jump-tab="tab-workouts">Half jack</a> &#9654;</td><td>20–30 seconds, arms and legs opening halfway</td><td>Step jack: step one foot out at a time while raising arms only to shoulder height.</td></tr>
-        </tbody></table></div>
-      <p>Stop the circuit if your form falls apart — finishing one clean round beats three sloppy ones.</p>
-      <hr>
-      <h4>Session B — Full Body Strength</h4>
-      <p>Rest 60–90 seconds between sets.</p>
-      <div class="table-wrap"><table>
-        <thead><tr><th scope="col">Exercise</th><th scope="col">Week 1</th><th scope="col">Week 2</th><th scope="col">Week 3</th><th scope="col">Week 4</th></tr></thead>
-        <tbody>
-          <tr><td><a href="#video-supported-split-squat" data-jump-tab="tab-workouts">Supported split squat or step-back tap</a> &#9654;</td><td>2 × 4–5/side</td><td>2 × 5–6/side</td><td>3 × 5–6/side</td><td>3 × 6–8/side</td></tr>
-          <tr><td><a href="#video-bent-over-row" data-jump-tab="tab-workouts">Bent-over row (dumbbells/bottles/backpack) or towel row*</a> &#9654;</td><td>2 × 6–8</td><td>2 × 8–10</td><td>3 × 8–10</td><td>3 × 10–12</td></tr>
-          <tr><td><a href="#video-romanian-deadlift" data-jump-tab="tab-workouts">Romanian deadlift / hip hinge (bodyweight or light weights)</a> &#9654;</td><td>2 × 6–8</td><td>2 × 8–10</td><td>3 × 8–10</td><td>3 × 10–12</td></tr>
-          <tr><td><a href="#video-dead-bug" data-jump-tab="tab-workouts">Dead bug or heel taps</a> &#9654;</td><td>2 × 4/side</td><td>2 × 5/side</td><td>3 × 5/side</td><td>3 × 6/side</td></tr>
-          <tr><td><a href="#video-side-leg-lift" data-jump-tab="tab-workouts">Standing side leg lift (holding chair)</a> &#9654;</td><td>2 × 6/side</td><td>2 × 8/side</td><td>3 × 8/side</td><td>3 × 10/side</td></tr>
-          <tr><td><a href="#video-wall-sit" data-jump-tab="tab-workouts">Wall sit or chair hold</a> &#9654;</td><td>2 × 15–20 sec</td><td>2 × 20–30 sec</td><td>3 × 20–30 sec</td><td>3 × 30–40 sec</td></tr>
-        </tbody></table></div>
-      <p>\<em> </em>No weights?* Loop a towel around a sturdy door handle (door fully closed), hold both ends, lean back slightly, and pull your chest toward the door. Only use a door/handle you trust to hold your weight — otherwise do a &quot;superman pull&quot;: lying face down, reach arms forward, then pull elbows back and squeeze shoulder blades.</p>
-      <p><strong>Form notes</strong></p>
-      <ul>
-        <li><em>Split squat / step-back tap:</em> Hold a chair. Step one foot back, bend both knees a little, return. Small range is fine.</li>
-        <li><em>Row:</em> Hinge at the hips with a flat back, pull weights toward your ribs, squeeze shoulder blades, lower slowly.</li>
-        <li><em>Hip hinge:</em> Soft knees, push hips back like closing a car door with your hips, flat back, stand tall and squeeze glutes.</li>
-        <li><em>Dead bug:</em> Lying on your back, arms up, knees bent 90°. Lower opposite arm and leg slowly while keeping your lower back gently pressed to the floor.</li>
-      </ul>
-      <h5>Low-impact modifications — Session B</h5>
-      <ul>
-        <li>Step-back taps only, holding a chair, very small knee bend — or sit-to-stands.</li>
-        <li>Row with no weight, just squeezing shoulder blades; or superman pull.</li>
-        <li>Hip hinge holding a chair, smaller range, no weight.</li>
-        <li>Heel taps only (one heel at a time), arms resting by your sides.</li>
-        <li>Side leg lift with a smaller lift, holding a chair with both hands if needed.</li>
-        <li>Seated leg extensions (straighten one knee at a time) instead of wall sit.</li>
-      </ul>
-      <h5>Conditioning Circuit B (finisher, ~4–6 minutes)</h5>
-      <p>Do these 3 movements in order, resting 30–60 seconds between rounds. Week 1: 1 round. Weeks 2–3: 2 rounds. Week 4: 2–3 rounds if recovered.</p>
-      <div class="table-wrap"><table>
-        <thead><tr><th scope="col">Movement</th><th scope="col">Dose</th><th scope="col">Low-impact / easier option</th></tr></thead>
-        <tbody>
-          <tr><td><a href="#video-turn-and-lunge" data-jump-tab="tab-workouts">Turn and lunge, scaled</a> &#9654;</td><td>4–6 reps total, slow 4-count: step back into a small lunge, return, turn to face the other way, repeat</td><td>Step-back toe taps holding a chair, no turn — just alternate sides.</td></tr>
-          <tr><td><a href="#video-supine-bicycle" data-jump-tab="tab-workouts">Supine bicycle, slow</a> &#9654;</td><td>20–30 seconds, elbow toward opposite knee, other leg extending</td><td>Heel taps lying on your back, arms by your sides; or seated alternating knee lifts.</td></tr>
-          <tr><td><a href="#video-swimmer" data-jump-tab="tab-workouts">Swimmer</a> &#9654;</td><td>20–30 seconds lying face down, lifting opposite arm and leg in a slow alternating rhythm</td><td>Standing version holding a chair: reach one arm forward and the opposite leg back, alternate. Or lift arms only, forehead down.</td></tr>
-        </tbody></table></div>
-      <p>As with Circuit A: clean form first, and skip the finisher entirely on days you feel wiped out — the main strength work is what matters most.</p>
-      <hr>
-      <h4>Optional Session C — Easy Cardio + Mobility (20–30 minutes)</h4>
-      <p>Only if you feel recovered. This should feel easy to moderate — you can talk in short sentences throughout.</p>
-      <ol>
-        <li>Walk (outside, treadmill, or march in place) — 15–25 minutes at a comfortable pace. Add 1-minute slightly brisker intervals every 5 minutes only if it feels good.</li>
-        <li><strong>Movement Intervals (optional, ~5 minutes, after the walk):</strong> Pick a short, flat stretch (about 10–20 yards, or across a room). Do each movement once down and once back, walking back to the start between movements to recover. Week 1: 1 round. Weeks 3–4: up to 2 rounds if it feels good.</li>
-      </ol>
-      <div class="table-wrap"><table>
-        <thead><tr><th scope="col">Movement</th><th scope="col">How to do it</th><th scope="col">Low-impact / easier option</th></tr></thead>
-        <tbody>
-          <tr><td><a href="#video-verticals" data-jump-tab="tab-workouts">Verticals</a> &#9654;</td><td>March tall with a light bounce, swinging opposite arm and leg, lifting knees a little higher than a normal walk.</td><td>Regular marching in place or walking, holding a chair or wall.</td></tr>
-          <tr><td><a href="#video-laterals" data-jump-tab="tab-workouts">Laterals</a> &#9654;</td><td>Step sideways down the stretch, feet coming together between steps; face the same way coming back.</td><td>Small side steps in place, holding support.</td></tr>
-          <tr><td><a href="#video-shuttle-intervals" data-jump-tab="tab-workouts">Shuttle intervals</a> &#9654;</td><td>Walk briskly to the far marker, turn carefully, walk back. Only jog the straight parts if you already jog comfortably — never sprint.</td><td>Walk at your normal pace, shorter distance, or march in place for 30 seconds.</td></tr>
-          <tr><td><a href="#video-power-skip" data-jump-tab="tab-workouts">Power skip, scaled</a> &#9654;</td><td>Exaggerated marching step: drive one knee up as the opposite arm swings, step through, switch sides. A small hop is optional, never required.</td><td>Slow marching knee lifts, holding a chair.</td></tr>
-          <tr><td><a href="#video-crossover-step" data-jump-tab="tab-workouts">Crossover step</a> &#9654;</td><td>Step sideways, crossing one foot gently in front of the other, then behind, moving slowly down the stretch.</td><td>Side steps without crossing, holding a wall or chair the whole way.</td></tr>
-        </tbody></table></div>
-      <p>These are about coordination and getting your heart rate up a little — not speed. If balance is a concern, do the in-place options near support.</p>
-      <ol>
-        <li>Mobility, ~30 seconds each: - Neck half-circles (gentle) - Shoulder rolls - Standing chest opener (hands behind back or on a doorframe) - Standing hip flexor stretch (holding chair) - Calf stretch against a wall - Gentle standing side bend</li>
-      </ol>
-      <h5>Low-impact modifications — Session C</h5>
-      <ul>
-        <li>Shorten to 10 minutes, split into two 5-minute walks, or march gently indoors.</li>
-        <li>Do all stretches seated in a chair.</li>
-        <li>Skip the Movement Intervals entirely, or do only the in-place options near support — steady and easy is perfect.</li>
-      </ul>
-      <hr>
-      <h4>Recovery Drill — Cool-Down (after every session, ~5 minutes)</h4>
-      <p>First walk slowly for a minute or two until your breathing settles. Then do these 8 stretches in order. Hold each <strong>20–30 seconds per side</strong>, breathing slowly, gentle tension only — never bounce or force a stretch.</p>
-      <div class="table-wrap"><table>
-        <thead><tr><th scope="col">#</th><th scope="col">Stretch</th><th scope="col">How to do it (brief)</th><th scope="col">Low-impact / easier option</th></tr></thead>
-        <tbody>
-          <tr><td>1</td><td><a href="#video-overhead-arm-pull" data-jump-tab="tab-workouts">Overhead Arm Pull</a> &#9654;</td><td>Raise one arm overhead, grasp above the elbow with the other hand, lean gently away. Switch sides.</td><td>Seated in a chair; smaller lean, or just reach the arm up without pulling.</td></tr>
-          <tr><td>2</td><td><a href="#video-hip-flexor-stretch" data-jump-tab="tab-workouts">Rear Lunge (stretch)</a> &#9654;</td><td>Long step back, back leg straight, front knee bent, chest tall. Hold, then switch sides.</td><td>Short step back holding a chair, both knees slightly bent.</td></tr>
-          <tr><td>3</td><td><a href="#video-extend-and-flex" data-jump-tab="tab-workouts">Extend and Flex</a> &#9654;</td><td>On hands and knees or in a push-up position: first let your hips sag gently with arms straight (extend), then push hips up and back (flex), holding each position.</td><td>Standing with hands on a chair seat or countertop, doing the same two positions with a small range.</td></tr>
-          <tr><td>4</td><td><a href="#video-thigh-stretch" data-jump-tab="tab-workouts">Thigh Stretch</a> &#9654;</td><td>Lying on your side or standing holding a chair, bend one knee and draw the heel toward your glute. Switch sides.</td><td>Seated: slide one foot back under the chair until you feel a gentle front-of-thigh stretch.</td></tr>
-          <tr><td>5</td><td><a href="#video-single-leg-over" data-jump-tab="tab-workouts">Single-Leg Over</a> &#9654;</td><td>On your back, bend one knee across your body toward the opposite side, shoulders staying down. Switch sides.</td><td>Feet flat, knees bent; let both knees rock a few inches to one side, then the other.</td></tr>
-          <tr><td>6</td><td><a href="#video-groin-stretch" data-jump-tab="tab-workouts">Groin Stretch</a> &#9654;</td><td>Wide stance, shift your weight to one side, bending that knee while the other leg stays straight. Switch sides.</td><td>Seated wide-leg position, leaning gently side to side; or a smaller standing shift holding a chair.</td></tr>
-          <tr><td>7</td><td><a href="#video-calf-stretch" data-jump-tab="tab-workouts">Calf Stretch</a> &#9654;</td><td>Step one foot back, heel pressed down, both knees slightly bent, lean gently forward. Switch sides.</td><td>Seated: extend one leg, heel on floor, toes pulled back toward you (a towel around the foot helps).</td></tr>
-          <tr><td>8</td><td><a href="#video-hamstring-stretch" data-jump-tab="tab-workouts">Hamstring Stretch</a> &#9654;</td><td>Seated with legs extended, hinge from the hips and reach toward your feet. Hold, sit up, then repeat once, reaching a little further only if comfortable.</td><td>One leg extended at a time, other foot flat; reach only to your shin, or do it standing with heel on the floor.</td></tr>
-        </tbody></table></div>
-      <h5>Low-impact recovery option</h5>
-      <p>Do every stretch seated or holding a chair, using the easier options above. Finishing with a few slow breaths is a perfectly good ending to any session.</p>
-      <hr>
-      <h4>Daily walking &amp; steps</h4>
-      <p>Walking is the backbone of this program. It is low-impact, free, and it adds up.</p>
-      <ul>
-        <li><strong>Start where you are.</strong> If you currently average 3,000 steps/day, aim for 4,000–4,500 in Week 1 — not 10,000 overnight.</li>
-        <li><strong>Build gradually:</strong> add roughly 500–1,000 steps/day each week, as tolerated, working toward <strong>7,000–10,000 steps/day by Week 4</strong> if that feels achievable for you. If it doesn&#x27;t, your personal best consistent number is the right target.</li>
-        <li><strong>Easy ways to add steps:</strong> 5–10 minute walk after meals, park farther away, take stairs for one flight, walk while on the phone, short walk breaks during the day.</li>
-        <li><strong>No step counter?</strong> Use time instead: start with 10–15 minutes of walking a day and add about 5 minutes per week.</li>
-        <li>Rest days still count: a gentle walk is great recovery. If you are very sore or unwell, rest fully — that is part of the program too.</li>
-      </ul>
-      <h4>Simple nutrition habits (general education only)</h4>
-      <p>No strict diet, no calorie counting required in this starter program. Focus on small habits you can repeat:</p>
-      <ol>
-        <li><strong>Protein at each meal</strong> — e.g. eggs, Greek yogurt, chicken, fish, beans, lentils, tofu. Protein helps you stay full and supports muscle as you train.</li>
-        <li><strong>Half-plate vegetables or fruit</strong> at lunch and dinner when you can.</li>
-        <li><strong>Swap sugary drinks</strong> for water, sparkling water, or unsweetened tea/coffee most of the time. Keep a water bottle handy.</li>
-        <li><strong>Eat slowly, stop at &quot;comfortably full&quot;</strong> (about 7–8 out of 10), rather than stuffed.</li>
-        <li><strong>Plan one thing ahead</strong> — tomorrow&#x27;s breakfast, or a protein snack — instead of trying to overhaul everything at once.</li>
-        <li><strong>Sleep matters.</strong> Aim for a regular sleep/wake time; poor sleep makes hunger and cravings harder to manage.</li>
-        <li><strong>80% consistency beats 100% for three days.</strong> One meal or one day never ruins progress. Just make the next choice a supportive one.</li>
-      </ol>
-      <p><em>This is general nutrition education, not a personal meal plan or medical advice. If you have diabetes, kidney disease, an eating disorder history, food allergies, or other medical conditions, please talk to your healthcare professional or a registered dietitian before changing how you eat.</em></p>
-      <h4>7-day meal prep: cheap, easy, tasty</h4>
-      <p>A repeatable framework, not a strict diet. Cook a few staples once, mix and match all week, and size your portions using the BMI and calorie tools.</p>
-      <p><strong>Cheap staples to keep on hand</strong></p>
-      <ul>
-        <li>Protein: eggs, chicken thighs or breast, ground turkey, canned tuna, Greek yogurt, beans and lentils.</li>
-        <li>Carbs: rice, oats, potatoes, tortillas, whole-grain bread or pasta.</li>
-        <li>Veg and fruit: frozen mixed vegetables, carrots, cabbage, onions, bananas, apples.</li>
-        <li>Flavor: hot sauce, salsa, garlic powder, taco seasoning, soy sauce, mustard, peanut butter.</li>
-      </ul>
-      <p><strong>One repeatable 7-day template</strong> (swap proteins and sauces to keep it tasty)</p>
-      <div class="table-wrap"><table>
-        <thead><tr><th scope="col">Day</th><th scope="col">Breakfast</th><th scope="col">Lunch</th><th scope="col">Dinner</th></tr></thead>
-        <tbody>
-          <tr><td>Mon</td><td>Oats + peanut butter + banana</td><td>Chicken, rice &amp; frozen veg bowl</td><td>Turkey tacos with cabbage slaw</td></tr>
-          <tr><td>Tue</td><td>Eggs + toast + apple</td><td>Tuna tortilla wrap + carrots</td><td>Bean &amp; rice burrito bowl + salsa</td></tr>
-          <tr><td>Wed</td><td>Greek yogurt + oats + banana</td><td>Leftover turkey tacos</td><td>Chicken, potatoes &amp; green beans</td></tr>
-          <tr><td>Thu</td><td>Oats + peanut butter + banana</td><td>Chicken, rice &amp; veg bowl</td><td>Lentil soup + bread</td></tr>
-          <tr><td>Fri</td><td>Eggs + toast + apple</td><td>Bean &amp; rice bowl</td><td>Turkey pasta with frozen veg</td></tr>
-          <tr><td>Sat</td><td>Greek yogurt + oats + banana</td><td>Tuna wrap + carrots</td><td>Chicken stir-fry (soy + garlic) over rice</td></tr>
-          <tr><td>Sun</td><td>Eggs + potatoes</td><td>Clean-out-the-fridge bowl</td><td>Prep day: cook staples for the week</td></tr>
-        </tbody></table></div>
-      <p><strong>Macros and cooking videos:</strong> Estimated calories/protein/carbs/fat for every meal, daily totals, a dollar-store shopping list, and short how-to videos for each meal are in the Meal Prep tab.</p>
-      <p><button type="button" class="btn secondary" data-goto-tab="tab-meals">Open Meal Prep: Macros &amp; Videos</button></p>
-      <p><strong>Simple prep steps (about 1–2 hours, once a week)</strong></p>
-      <ol>
-        <li>Cook a big pot of rice and a tray of potatoes.</li>
-        <li>Cook chicken and ground turkey with different seasonings.</li>
-        <li>Hard-boil eggs; wash and chop carrots, cabbage, and onions.</li>
-        <li>Portion into containers; label with the date and refrigerate.</li>
-      </ol>
-      <p><strong>Personalize your portions:</strong> Use the plate method as a starting point — half vegetables, a palm-and-a-half of protein, a fist of carbs, a thumb of fats — then use the BMI &amp; Calories tools on the website to estimate your daily needs and adjust portions up or down based on your progress over a few weeks. This is general education, not a medical meal plan or a calorie prescription.</p>
-      <p><strong>Food safety and allergies:</strong> Refrigerate cooked food promptly, use leftovers within 3–4 days, and reheat thoroughly. Check labels and swap any ingredient you are allergic or sensitive to.</p>
-      <h4>Using the BMI and calorie tools</h4>
-      <p>On <a href="https://poorbaughsfullproof.com/">poorbaughsfullproof.com</a>, open the <strong>BMI &amp; Calories</strong> tab:</p>
-      <ul>
-        <li><strong>BMI calculator:</strong> Enter height and weight (imperial or metric) for a BMI figure and range. BMI is a rough screening number — it does not measure body fat directly and can mislead for muscular, older, or pregnant people.</li>
-        <li><strong>Calorie estimator:</strong> Add age, sex, and activity level for an educational estimate of daily maintenance calories. Use it to size meal-prep portions; it is not a prescription.</li>
-        <li><strong>Calorie counter:</strong> Add foods and calories through the day for a running total.</li>
-        <li><strong>Progress tracking:</strong> Save dated weight/BMI entries and watch the trend over weeks, not single days.</li>
-      </ul>
-      <p>Everything you enter stays in your browser on your device — it is not sent to us.</p>
-      <h4>Weekly check-in template</h4>
-      <p>Copy this each week (notebook, phone notes, ):</p>
-      <div class="table-wrap"><pre>Poorbaughs Full Proof Plan — Weekly Check-In
-Week #: ___   Dates: ___ to ___
-
-Strength sessions completed (goal 3):  A ___   B ___   A/B ___
-Warm-Up Drill + Recovery Drill done each session?  Yes / Mostly / No
-Conditioning Circuit finisher done?  A ___   B ___   Skipped (fine!)
-Optional Session C / Movement Intervals done?  Yes / No
-Average daily steps (or walking minutes): ___
-Days I hit my walking target: ___ / 7
-
-Habits this week (tick what you did most days):
-[ ] Protein at each meal
-[ ] Vegetables/fruit at lunch &amp; dinner
-[ ] Mostly water / unsweetened drinks
-[ ] Ate slowly, stopped at comfortably full
-[ ] Regular sleep/wake times
-
-Energy (1–10): ___
-Sleep quality (1–10): ___
-Soreness or pain? Where, and how bad (1–10): ___
-Weight (optional, same time of day): ___
-Waist measurement (optional): ___
-
-One win this week, however small: ______________________
-One thing that was hard: ______________________________
-My one focus for next week: ___________________________</pre></div>
-      <p>Weighing is optional. If you do weigh, look at the weekly trend, not single days — weight naturally moves up and down with water, food, and hormones.</p>
-      <h4>After Week 4 — what next?</h4>
-      <ul>
-        <li>Repeat the 4 weeks with slightly heavier weights, harder push-up level, or extra reps — you will be stronger than when you started. You can also build the Warm-Up Drill toward 5 clean repetitions of each movement, add a round to the Conditioning Circuits, and make the Movement Intervals a little brisker — always keeping the low-impact options available.</li>
-        <li>Keep walking daily and keep the habits that worked.</li>
-        <li>Keep using your weekly check-in. If you want guidance on your next block, email <a href="mailto:andrewpoorbaugh@gmail.com">andrewpoorbaugh@gmail.com</a>.</li>
-      </ul>
-      <h4>A final word</h4>
-      <p>You do not need to be perfect. You need a plan you can repeat on ordinary weeks, including busy and tired ones. Show up for your sessions, walk a little every day, use the easier option when you need it, and check in each week.</p>
-      <p>Small steps, done consistently, are the whole plan. Welcome aboard.</p>
-      <hr>
-      <p><em>Poorbaughs Full Proof Plan. General fitness and nutrition education only; not medical advice. Consult a healthcare professional before starting a new exercise or diet program. Results vary; no outcome is guaranteed. Support: <a href="mailto:andrewpoorbaugh@gmail.com">andrewpoorbaugh@gmail.com</a>.</em></p>
-      <div class="disclaimer"><strong>Disclaimer:</strong> General fitness and nutrition education only, not medical advice. Consult a healthcare professional before starting a new exercise or diet program. Individual results vary. Questions: <a href="mailto:andrewpoorbaugh@gmail.com">andrewpoorbaugh@gmail.com</a>.</div>
-    </section>
-
     <!-- PRIVACY -->
     <section class="panel legal" id="privacy" aria-labelledby="privacy-heading" tabindex="-1">
       <h2 id="privacy-heading">Privacy Policy</h2>
@@ -923,13 +991,17 @@ My one focus for next week: ___________________________</pre></div>
       /* ---------- Tabs ---------- */
       var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
       function activateTab(tab, focusPanel) {
+        /* Unity/Lifestyle/Longevity share one combined panel, so hide all
+           panels first, then show only the selected tab's panel. */
         tabs.forEach(function (t) {
           var panel = document.getElementById(t.getAttribute("aria-controls"));
           var selected = t === tab;
           t.setAttribute("aria-selected", selected ? "true" : "false");
           t.tabIndex = selected ? 0 : -1;
-          if (panel) { panel.hidden = !selected; }
+          if (panel) { panel.hidden = true; }
         });
+        var activePanel = document.getElementById(tab.getAttribute("aria-controls"));
+        if (activePanel) { activePanel.hidden = false; }
         if (focusPanel) {
           var p = document.getElementById(tab.getAttribute("aria-controls"));
           if (p) { p.focus(); }
@@ -1001,9 +1073,9 @@ My one focus for next week: ___________________________</pre></div>
           document.getElementById("path-none").classList.toggle("selected", level === "none");
           document.getElementById("path-some").classList.toggle("selected", level === "some");
           expResult.textContent = level === "none"
-            ? "You picked: no experience. Your path is highlighted in the Workouts tab — start easy and build up."
-            : "You picked: some experience. Your progressed path is highlighted in the Workouts tab.";
-          gotoTab("tab-workouts");
+            ? "You picked: no experience. Your path is highlighted below in Fitness — start easy and build up."
+            : "You picked: some experience. Your progressed path is highlighted below in Fitness.";
+          gotoTab("tab-fitness");
         });
       });
 
