@@ -32,9 +32,6 @@
     .header-inner{max-width:var(--max);margin:0 auto;padding:.8rem 1.25rem;display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;align-items:center;justify-content:space-between}
     .brand{font-size:1.15rem;font-weight:800;color:var(--gold);text-decoration:none}
     .brand span{color:var(--text);font-weight:600}
-    nav.main-nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.1rem}
-    nav.main-nav a{color:var(--text);text-decoration:none;font-weight:600}
-    nav.main-nav a:hover{color:var(--gold);text-decoration:underline}
     main{max-width:var(--max);margin:0 auto;padding:1.5rem 1.25rem 3rem}
     section.panel,.hero{margin-bottom:2rem;padding:1.8rem;background:var(--card);border-radius:var(--radius);border-left:4px solid var(--gold)}
     h1{font-size:clamp(1.9rem,5vw,2.8rem);color:var(--gold);line-height:1.15;margin-bottom:.7rem}
@@ -95,7 +92,6 @@
     @media (max-width:640px){
       section.panel,.hero{padding:1.25rem 1.1rem}
       .header-inner{justify-content:center;text-align:center}
-      nav.main-nav ul{justify-content:center}
       .btn{display:block;text-align:center;width:100%}
       .btn.small{display:inline-block;width:auto}
     }
@@ -123,12 +119,54 @@
     .video-note{color:var(--muted);font-size:.92rem;margin:.5rem 0}
     .macro-line{font-weight:700;color:var(--gold);margin:.4rem 0}
     @media (max-width:820px){
-      main{grid-template-columns:minmax(0,1fr)}
-      .sidebar{position:static}
-      .tablist{flex-direction:row;overflow-x:auto}
-      .tab{width:auto}
-      .legal-nav{flex-direction:row;overflow-x:auto}
-      .legal-nav a{white-space:nowrap}
+      /* FULLPROOF tabs stay on the left on phones too — slim rail, content right */
+      main{grid-template-columns:122px minmax(0,1fr);gap:.65rem;padding:1rem .7rem 2.5rem}
+      .sidebar{position:sticky;top:4.3rem;min-width:0}
+      .tablist{flex-direction:column;overflow:visible;padding:.1rem;margin-bottom:.4rem}
+      .tab{width:100%;min-height:44px;gap:.45rem;padding:.45rem .5rem;font-size:.83rem;line-height:1.25;border-radius:var(--radius)}
+      .tab span:last-child{min-width:0;overflow-wrap:break-word}
+      .letter-chip{width:1.6rem;height:1.6rem;font-size:1rem;border-radius:6px}
+      .legal-nav{flex-direction:column;overflow:visible;padding:.1rem}
+      .legal-nav a{min-height:44px;gap:.45rem;padding:.45rem .5rem;font-size:.83rem;line-height:1.25;white-space:normal}
+      .legal-nav a span:last-child{min-width:0;overflow-wrap:break-word}
+      section.panel{padding:1.1rem .85rem;min-width:0}
+      .hero{padding:1.6rem 1.1rem}
+      .video-grid{grid-template-columns:minmax(0,1fr)}
+      .video-card{padding:.7rem}
+      .cards,.choice-grid,.field-grid{grid-template-columns:minmax(0,1fr)}
+      table{font-size:.85rem}
+      th,td{padding:.4rem .45rem}
+      img,iframe{max-width:100%}
+    }
+
+    /* Intro text lives in the left rail, above the FULLPROOF tabs */
+    .hero{padding:1.4rem 1.8rem;margin-bottom:1.2rem}
+    .hero h1{margin-bottom:0}
+    .sidebar{max-height:calc(100vh - 6rem);overflow-y:auto;scrollbar-width:thin;padding-right:.15rem}
+    .rail-intro{background:var(--card);border:1px solid var(--red-dark);border-left:4px solid var(--gold);border-radius:var(--radius);padding:1rem;margin-bottom:.8rem;font-size:.92rem;line-height:1.5}
+    .rail-intro .motto{font-size:1rem;padding:.7rem .8rem;margin:0 0 .8rem}
+    .rail-intro .free-line{font-size:1rem;margin:.8rem 0 .3rem}
+    .rail-intro .free-line strong{font-size:1.15rem}
+    .rail-intro .btn{display:block;width:100%;text-align:center;padding:.7rem .6rem;font-size:.95rem;white-space:normal}
+    .rail-intro .note{font-size:.85rem}
+    @media (max-width:820px){
+      main{grid-template-columns:140px minmax(0,1fr);gap:.6rem}
+      .hero{padding:1.1rem}
+      .sidebar{top:4.3rem;max-height:calc(100vh - 5rem)}
+      .rail-intro{padding:.7rem .6rem;font-size:.8rem;line-height:1.45}
+      .rail-intro .motto{font-size:.88rem;padding:.55rem .6rem}
+      .rail-intro .free-line{font-size:.85rem}
+      .rail-intro .free-line strong{font-size:1rem}
+      .rail-intro .btn{font-size:.82rem;padding:.6rem .4rem}
+      .rail-intro .note{font-size:.76rem}
+    }
+
+    /* Start Here centered under the title; everything else in the left rail */
+    .hero{text-align:center}
+    .start-here-wrap{display:flex;justify-content:center;margin-top:1.1rem}
+    .tab.start-tab{width:auto;justify-content:center;padding:.7rem 1.6rem;border-radius:var(--radius);font-size:1.05rem}
+    @media (max-width:820px){
+      .tab.start-tab{width:auto;padding:.55rem 1.2rem;font-size:.95rem}
     }
   </style>
 </head>
@@ -137,32 +175,26 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="#top">Poorbaughs <span>Full Proof Plan</span></a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <ul>
-          <li><a href="#panel-start" data-tab-link="tab-start">Start Here</a></li>
-          <li><a href="#panel-workouts" data-tab-link="tab-workouts">Workouts</a></li>
-          <li><a href="#panel-meals" data-tab-link="tab-meals">Meal Prep</a></li>
-          <li><a href="#panel-tools" data-tab-link="tab-tools">BMI &amp; Calories</a></li>
-          <li><a href="#panel-products" data-tab-link="tab-products">Products</a></li>
-          <li><a href="#panel-free-program" data-tab-link="tab-free-program">Free Program</a></li>
-        </ul>
-      </nav>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="page-title">
       <h1 id="page-title">Poorbaughs Full Proof Plan</h1>
+      <div class="start-here-wrap">
+        <button class="tab start-tab" role="tab" id="tab-start" aria-controls="panel-start" aria-selected="true"><span class="letter-chip" aria-hidden="true">F</span><span>Start Here</span></button>
+      </div>
+    </section>
+
+    <div class="sidebar">
+    <div class="rail-intro">
       <p class="motto">Your journey to a healthier you starts here.</p>
       <p>A straightforward program built to help you lose weight and build healthier habits — workout plans split by experience level, cheap and tasty 7-day meal prep, and BMI and calorie tools to personalize your portions.</p>
       <p class="free-line"><strong>Completely free right now</strong> — no subscription, no payment, and no sign-up required.</p>
       <p><button type="button" class="btn" data-goto-tab="tab-free-program">Read the Full Free Program</button></p>
       <p class="note">A paid membership may be offered later, but access today is free. Using the program now does not sign you up for anything.</p>
-    </section>
-
-    <div class="sidebar">
-    <div class="tablist" role="tablist" aria-label="Plan sections">
-      <button class="tab" role="tab" id="tab-start" aria-controls="panel-start" aria-selected="true"><span class="letter-chip" aria-hidden="true">F</span><span>Start Here</span></button>
+    </div>
+    <div class="tablist" role="tablist" aria-label="Plan sections" aria-orientation="vertical" aria-owns="tab-start">
       <button class="tab" role="tab" id="tab-workouts" aria-controls="panel-workouts" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">U</span><span>Workouts</span></button>
       <button class="tab" role="tab" id="tab-meals" aria-controls="panel-meals" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">L</span><span>Meal Prep</span></button>
       <button class="tab" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">L</span><span>BMI &amp; Calories</span></button>
@@ -914,8 +946,8 @@ My one focus for next week: ___________________________</pre></div>
         tab.addEventListener("click", function () { activateTab(tab, false); });
         tab.addEventListener("keydown", function (e) {
           var idx = null;
-          if (e.key === "ArrowRight") { idx = (i + 1) % tabs.length; }
-          else if (e.key === "ArrowLeft") { idx = (i - 1 + tabs.length) % tabs.length; }
+          if (e.key === "ArrowRight" || e.key === "ArrowDown") { idx = (i + 1) % tabs.length; }
+          else if (e.key === "ArrowLeft" || e.key === "ArrowUp") { idx = (i - 1 + tabs.length) % tabs.length; }
           else if (e.key === "Home") { idx = 0; }
           else if (e.key === "End") { idx = tabs.length - 1; }
           if (idx !== null) {
