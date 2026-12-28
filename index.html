@@ -157,6 +157,16 @@
 
     /* Title at top only; F Fitness first in left rail, intro under it, then ULLPROOF (Unity, Lifestyle, Longevity, Purpose, Resilience, Ownership, Optimism, Focus) */
     .hero{text-align:center}
+
+    /* F Fitness dropdown: clicking F drops down / collapses the intro + ULLPROOF tabs under it */
+    .f-chevron{margin-left:auto;flex:0 0 auto;font-size:1.05rem;line-height:1;transition:transform .3s ease}
+    #tab-fitness[aria-expanded="true"] .f-chevron{transform:rotate(180deg)}
+    .f-dropdown{display:grid;grid-template-rows:1fr;transition:grid-template-rows .35s ease}
+    .f-dropdown-inner{overflow:hidden;min-height:0;display:flex;flex-direction:column;gap:.5rem}
+    .f-dropdown.collapsed{grid-template-rows:0fr}
+    @media (prefers-reduced-motion:reduce){
+      .f-dropdown,.f-chevron{transition:none}
+    }
   </style>
 </head>
 <body>
@@ -174,7 +184,9 @@
 
     <div class="sidebar">
     <div class="tablist" role="tablist" aria-label="FULLPROOF sections" aria-orientation="vertical">
-      <button class="tab" role="tab" id="tab-fitness" aria-controls="panel-fitness" aria-selected="true"><span class="letter-chip" aria-hidden="true">F</span><span>Fitness</span></button>
+      <button class="tab" role="tab" id="tab-fitness" aria-controls="panel-fitness f-dropdown" aria-selected="true" aria-expanded="true" title="Click to drop down or collapse the sections below"><span class="letter-chip" aria-hidden="true">F</span><span>Fitness</span><span class="f-chevron" aria-hidden="true">&#9662;</span></button>
+    <div class="f-dropdown" id="f-dropdown">
+    <div class="f-dropdown-inner">
     <div class="rail-intro">
       <p class="motto">Your journey to a healthier you starts here.</p>
       <p>A fitness and lifestyle community, not just a workout program — training by experience level, community support, cheap and tasty meal prep, and tools to track your progress.</p>
@@ -190,6 +202,8 @@
       <button class="tab" role="tab" id="tab-ownership" aria-controls="panel-ownership" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">O</span><span>Ownership</span></button>
       <button class="tab" role="tab" id="tab-optimism" aria-controls="panel-optimism" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">O</span><span>Optimism</span></button>
       <button class="tab" role="tab" id="tab-focus" aria-controls="panel-focus" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">F</span><span>Focus</span></button>
+    </div>
+    </div>
     </div>
     </div>
 
@@ -990,25 +1004,50 @@ My one focus for next week: ___________________________</pre></div>
 
       /* ---------- Tabs ---------- */
       var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+
+      /* F Fitness dropdown: clicking F toggles the intro + ULLPROOF tabs
+         dropping down under it. Default expanded on load. Selecting any
+         non-F tab keeps (or re-opens) the dropdown so navigation stays visible. */
+      var fitnessTab = document.getElementById("tab-fitness");
+      var fDropdown = document.getElementById("f-dropdown");
+      function setDropdown(expanded) {
+        fDropdown.classList.toggle("collapsed", !expanded);
+        fitnessTab.setAttribute("aria-expanded", expanded ? "true" : "false");
+        if (expanded) { fDropdown.removeAttribute("inert"); }
+        else { fDropdown.setAttribute("inert", ""); }
+      }
+      function toggleDropdown() {
+        setDropdown(fitnessTab.getAttribute("aria-expanded") !== "true");
+      }
+
+      function panelFor(tab) {
+        /* F tab's aria-controls lists its panel plus the dropdown region;
+           the panel is always the first id. */
+        return document.getElementById(tab.getAttribute("aria-controls").split(" ")[0]);
+      }
       function activateTab(tab, focusPanel) {
+        if (tab !== fitnessTab) { setDropdown(true); }
         /* Unity/Lifestyle/Longevity share one combined panel, so hide all
            panels first, then show only the selected tab's panel. */
         tabs.forEach(function (t) {
-          var panel = document.getElementById(t.getAttribute("aria-controls"));
+          var panel = panelFor(t);
           var selected = t === tab;
           t.setAttribute("aria-selected", selected ? "true" : "false");
           t.tabIndex = selected ? 0 : -1;
           if (panel) { panel.hidden = true; }
         });
-        var activePanel = document.getElementById(tab.getAttribute("aria-controls"));
+        var activePanel = panelFor(tab);
         if (activePanel) { activePanel.hidden = false; }
         if (focusPanel) {
-          var p = document.getElementById(tab.getAttribute("aria-controls"));
+          var p = panelFor(tab);
           if (p) { p.focus(); }
         }
       }
       tabs.forEach(function (tab, i) {
-        tab.addEventListener("click", function () { activateTab(tab, false); });
+        tab.addEventListener("click", function () {
+          activateTab(tab, false);
+          if (tab === fitnessTab) { toggleDropdown(); }
+        });
         tab.addEventListener("keydown", function (e) {
           var idx = null;
           if (e.key === "ArrowRight" || e.key === "ArrowDown") { idx = (i + 1) % tabs.length; }
