@@ -158,14 +158,24 @@
     /* Title at top only; F Fitness first in left rail, intro under it, then ULLPROOF (Unity, Lifestyle, Longevity, Purpose, Resilience, Ownership, Optimism, Focus) */
     .hero{text-align:center}
 
-    /* F Fitness dropdown: clicking F drops down / collapses the intro + ULLPROOF tabs under it */
+    /* F Fitness dropdown: ALL 9 FULLPROOF tabs are always visible in the left rail.
+       Clicking F drops down / folds up ONLY the intro block under F; the
+       ULLPROOF tabs below stay visible and just shift down/up. */
     .f-chevron{margin-left:auto;flex:0 0 auto;font-size:1.05rem;line-height:1;transition:transform .3s ease}
     #tab-fitness[aria-expanded="true"] .f-chevron{transform:rotate(180deg)}
     .f-dropdown{display:grid;grid-template-rows:1fr;transition:grid-template-rows .35s ease}
-    .f-dropdown-inner{overflow:hidden;min-height:0;display:flex;flex-direction:column;gap:.5rem}
+    .f-dropdown-inner{overflow:hidden;min-height:0}
+    .f-dropdown-inner .rail-intro{margin:0}
     .f-dropdown.collapsed{grid-template-rows:0fr}
+    /* Clicking a tab drops its content down in the main area */
+    section.panel{scroll-margin-top:5.6rem}
+    .panel h3[id]{scroll-margin-top:5.6rem}
+    @keyframes panel-drop{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+    .js .panel.panel-enter{animation:panel-drop .38s ease both}
+    @media (max-width:820px){section.panel,.panel h3[id]{scroll-margin-top:4.9rem}}
     @media (prefers-reduced-motion:reduce){
       .f-dropdown,.f-chevron{transition:none}
+      .js .panel.panel-enter{animation:none}
     }
   </style>
 </head>
@@ -184,8 +194,8 @@
 
     <div class="sidebar">
     <div class="tablist" role="tablist" aria-label="FULLPROOF sections" aria-orientation="vertical">
-      <button class="tab" role="tab" id="tab-fitness" aria-controls="panel-fitness f-dropdown" aria-selected="true" aria-expanded="false" title="Click the F to drop down the sections below"><span class="letter-chip" aria-hidden="true">F</span><span>Fitness</span><span class="f-chevron" aria-hidden="true">&#9662;</span></button>
-    <div class="f-dropdown collapsed" id="f-dropdown" inert>
+      <button class="tab" role="tab" id="tab-fitness" aria-controls="panel-fitness f-dropdown" aria-selected="true" aria-expanded="true" title="Click F Fitness to show or hide the intro below it"><span class="letter-chip" aria-hidden="true">F</span><span>Fitness</span><span class="f-chevron" aria-hidden="true">&#9662;</span></button>
+    <div class="f-dropdown" id="f-dropdown">
     <div class="f-dropdown-inner">
     <div class="rail-intro">
       <p class="motto">Your journey to a healthier you starts here.</p>
@@ -194,16 +204,16 @@
       <p><a class="btn" href="#free-program" data-jump-tab="tab-fitness">Read the Full Free Program</a></p>
       <p class="note">A paid membership may be offered later, but access today is free. Using the program now does not sign you up for anything.</p>
     </div>
-      <button class="tab" role="tab" id="tab-unity" aria-controls="panel-ull" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">U</span><span>Unity</span></button>
-      <button class="tab" role="tab" id="tab-lifestyle" aria-controls="panel-ull" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">L</span><span>Lifestyle</span></button>
-      <button class="tab" role="tab" id="tab-longevity" aria-controls="panel-ull" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">L</span><span>Longevity</span></button>
+    </div>
+    </div>
+      <button class="tab" role="tab" id="tab-unity" data-scroll-target="ull-unity" aria-controls="panel-ull" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">U</span><span>Unity</span></button>
+      <button class="tab" role="tab" id="tab-lifestyle" data-scroll-target="ull-lifestyle" aria-controls="panel-ull" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">L</span><span>Lifestyle</span></button>
+      <button class="tab" role="tab" id="tab-longevity" data-scroll-target="ull-longevity" aria-controls="panel-ull" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">L</span><span>Longevity</span></button>
       <button class="tab" role="tab" id="tab-purpose" aria-controls="panel-purpose" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">P</span><span>Purpose</span></button>
       <button class="tab" role="tab" id="tab-resilience" aria-controls="panel-resilience" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">R</span><span>Resilience</span></button>
       <button class="tab" role="tab" id="tab-ownership" aria-controls="panel-ownership" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">O</span><span>Ownership</span></button>
       <button class="tab" role="tab" id="tab-optimism" aria-controls="panel-optimism" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">O</span><span>Optimism</span></button>
       <button class="tab" role="tab" id="tab-focus" aria-controls="panel-focus" aria-selected="false" tabindex="-1"><span class="letter-chip" aria-hidden="true">F</span><span>Focus</span></button>
-    </div>
-    </div>
     </div>
     </div>
 
@@ -659,7 +669,7 @@ My one focus for next week: ___________________________</pre></div>
     <section class="panel" role="tabpanel" id="panel-ull" aria-labelledby="tab-unity tab-lifestyle tab-longevity" tabindex="0">
       <h2>Unity, Lifestyle &amp; Longevity</h2>
       <p>These three letters are one combined section: <strong>Unity</strong> (community and support), <strong>Lifestyle</strong> (daily habits, food, sleep, and routines), and <strong>Longevity</strong> (staying healthy for the long run). Together they are the life around the workouts — the part that makes results last.</p>
-      <h3>Unity — Community &amp; Support</h3>
+      <h3 id="ull-unity">Unity — Community &amp; Support</h3>
       <p>Poorbaughs Full Proof Plan is being built as a fitness and lifestyle community, not just a workout program. Nobody sticks with a plan for long doing it completely alone — support, encouragement, and people going through the same thing make the difference on the hard weeks.</p>
       <p><strong>Being honest about where things stand:</strong> the community chat is not open yet, and there are no member accounts to sign up for right now. That part is coming. Until it launches, you are not on your own — questions, encouragement, or just telling somebody you showed up today: email <a href="mailto:andrewpoorbaugh@gmail.com">andrewpoorbaugh@gmail.com</a> and you will get a real reply.</p>
       <ul>
@@ -667,7 +677,7 @@ My one focus for next week: ___________________________</pre></div>
         <li><strong>Check in weekly:</strong> use the weekly check-in in the Fitness section and tell somebody how your week went.</li>
         <li><strong>Ask for help early:</strong> stuck, sore, or losing motivation? Reach out before you quit, not after.</li>
       </ul>
-      <h3>Lifestyle — 7-Day Meal Prep: Cheap, Easy, Tasty</h3>
+      <h3 id="ull-lifestyle">Lifestyle — 7-Day Meal Prep: Cheap, Easy, Tasty</h3>
       <p>A repeatable framework, not a strict diet. Cook a few staples once, mix and match all week, and size your portions using the Focus tab.</p>
       <h3>Cheap staples to keep on hand</h3>
       <ul>
@@ -760,7 +770,7 @@ My one focus for next week: ___________________________</pre></div>
       <p>Use the plate method as a starting point — half vegetables, a palm-and-a-half of protein, a fist of carbs, a thumb of fats — then check the Focus tab to estimate your daily needs and adjust portions up or down based on your progress over a few weeks. This is general education, not a medical meal plan or a calorie prescription.</p>
       <p><button type="button" class="btn secondary" data-goto-tab="tab-focus">Open the Focus Tools (BMI &amp; Calories)</button></p>
       <div class="disclaimer"><strong>Food safety &amp; allergies:</strong> Refrigerate cooked food promptly, use leftovers within 3–4 days, and reheat thoroughly. Check labels and swap any ingredient you are allergic or sensitive to.</div>
-      <h3>Longevity — Healthy for the Long Run</h3>
+      <h3 id="ull-longevity">Longevity — Healthy for the Long Run</h3>
       <p>Longevity is the long game: building a body and a routine that still work for you years from now, not just for the next four weeks. Small daily habits, repeated, beat short bursts of intensity every time.</p>
       <ul>
         <li><strong>Sleep:</strong> aim for a regular sleep and wake time. Poor sleep drives hunger, cravings, and skipped workouts the next day.</li>
@@ -1005,9 +1015,11 @@ My one focus for next week: ___________________________</pre></div>
       /* ---------- Tabs ---------- */
       var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
 
-      /* F Fitness dropdown: clicking F toggles the intro + ULLPROOF tabs
-         dropping down under it. Default collapsed: just the F showing until clicked. Selecting any
-         non-F tab keeps (or re-opens) the dropdown so navigation stays visible. */
+      /* FULLPROOF rail: all 9 tabs are ALWAYS visible, spelling FULLPROOF.
+         Clicking F Fitness toggles ONLY the intro block dropping down under F
+         (default open on load) and shows the Fitness panel. Clicking any tab
+         drops its content down in the main area and takes you to it.
+         Non-F tabs never force the intro open or closed. */
       var fitnessTab = document.getElementById("tab-fitness");
       var fDropdown = document.getElementById("f-dropdown");
       function setDropdown(expanded) {
@@ -1025,8 +1037,19 @@ My one focus for next week: ___________________________</pre></div>
            the panel is always the first id. */
         return document.getElementById(tab.getAttribute("aria-controls").split(" ")[0]);
       }
-      function activateTab(tab, focusPanel) {
-        if (tab !== fitnessTab) { setDropdown(true); }
+      var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      function scrollToEl(el) {
+        if (!el) { return; }
+        var top = el.getBoundingClientRect().top;
+        /* Only scroll when the content is not already in view, so tapping
+           tabs on a phone does not jar the page around. scroll-margin-top
+           in CSS leaves room for the sticky header. */
+        if (top < 76 || top > window.innerHeight * 0.6) {
+          el.scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth", block: "start" });
+        }
+      }
+      function activateTab(tab, opts) {
+        opts = opts || {};
         /* Unity/Lifestyle/Longevity share one combined panel, so hide all
            panels first, then show only the selected tab's panel. */
         tabs.forEach(function (t) {
@@ -1034,19 +1057,27 @@ My one focus for next week: ___________________________</pre></div>
           var selected = t === tab;
           t.setAttribute("aria-selected", selected ? "true" : "false");
           t.tabIndex = selected ? 0 : -1;
-          if (panel) { panel.hidden = true; }
+          if (panel) { panel.hidden = true; panel.classList.remove("panel-enter"); }
         });
         var activePanel = panelFor(tab);
-        if (activePanel) { activePanel.hidden = false; }
-        if (focusPanel) {
-          var p = panelFor(tab);
-          if (p) { p.focus(); }
+        if (activePanel) {
+          activePanel.hidden = false;
+          if (opts.animate !== false) {
+            void activePanel.offsetWidth; /* restart the drop-down animation */
+            activePanel.classList.add("panel-enter");
+          }
+        }
+        if (opts.focus && activePanel) { activePanel.focus({ preventScroll: true }); }
+        if (opts.scroll) {
+          var targetId = tab.getAttribute("data-scroll-target");
+          var target = targetId ? document.getElementById(targetId) : activePanel;
+          scrollToEl(target || activePanel);
         }
       }
       tabs.forEach(function (tab, i) {
         tab.addEventListener("click", function () {
-          activateTab(tab, false);
           if (tab === fitnessTab) { toggleDropdown(); }
+          activateTab(tab, { scroll: true });
         });
         tab.addEventListener("keydown", function (e) {
           var idx = null;
@@ -1057,15 +1088,15 @@ My one focus for next week: ___________________________</pre></div>
           if (idx !== null) {
             e.preventDefault();
             tabs[idx].focus();
-            activateTab(tabs[idx], false);
+            activateTab(tabs[idx], {});
           }
         });
       });
-      activateTab(tabs[0], false);
+      activateTab(tabs[0], { animate: false });
 
       function gotoTab(id) {
         var tab = document.getElementById(id);
-        if (tab) { activateTab(tab, true); }
+        if (tab) { activateTab(tab, { focus: true, scroll: true }); }
       }
       document.querySelectorAll("[data-tab-link]").forEach(function (link) {
         link.addEventListener("click", function (e) {
@@ -1095,9 +1126,10 @@ My one focus for next week: ___________________________</pre></div>
       document.querySelectorAll("[data-jump-tab]").forEach(function (link) {
         link.addEventListener("click", function (e) {
           e.preventDefault();
-          gotoTab(link.getAttribute("data-jump-tab"));
+          var jumpTab = document.getElementById(link.getAttribute("data-jump-tab"));
+          if (jumpTab) { activateTab(jumpTab, {}); }
           var target = document.querySelector(link.getAttribute("href"));
-          if (target) { target.scrollIntoView(); target.setAttribute("tabindex", "-1"); target.focus({ preventScroll: true }); }
+          if (target) { target.scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth", block: "start" }); target.setAttribute("tabindex", "-1"); target.focus({ preventScroll: true }); }
         });
       });
 
