@@ -184,8 +184,8 @@
 
     <div class="sidebar">
     <div class="tablist" role="tablist" aria-label="FULLPROOF sections" aria-orientation="vertical">
-      <button class="tab" role="tab" id="tab-fitness" aria-controls="panel-fitness f-dropdown" aria-selected="true" aria-expanded="true" title="Click to drop down or collapse the sections below"><span class="letter-chip" aria-hidden="true">F</span><span>Fitness</span><span class="f-chevron" aria-hidden="true">&#9662;</span></button>
-    <div class="f-dropdown" id="f-dropdown">
+      <button class="tab" role="tab" id="tab-fitness" aria-controls="panel-fitness f-dropdown" aria-selected="true" aria-expanded="false" title="Click the F to drop down the sections below"><span class="letter-chip" aria-hidden="true">F</span><span>Fitness</span><span class="f-chevron" aria-hidden="true">&#9662;</span></button>
+    <div class="f-dropdown collapsed" id="f-dropdown" inert>
     <div class="f-dropdown-inner">
     <div class="rail-intro">
       <p class="motto">Your journey to a healthier you starts here.</p>
@@ -1006,7 +1006,7 @@ My one focus for next week: ___________________________</pre></div>
       var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
 
       /* F Fitness dropdown: clicking F toggles the intro + ULLPROOF tabs
-         dropping down under it. Default expanded on load. Selecting any
+         dropping down under it. Default collapsed: just the F showing until clicked. Selecting any
          non-F tab keeps (or re-opens) the dropdown so navigation stays visible. */
       var fitnessTab = document.getElementById("tab-fitness");
       var fDropdown = document.getElementById("f-dropdown");
