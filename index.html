@@ -194,8 +194,8 @@
 
     <div class="sidebar">
     <div class="tablist" role="tablist" aria-label="FULLPROOF sections" aria-orientation="vertical">
-      <button class="tab" role="tab" id="tab-fitness" aria-controls="panel-fitness f-dropdown" aria-selected="true" aria-expanded="true" title="Click F Fitness to show or hide the intro below it"><span class="letter-chip" aria-hidden="true">F</span><span>Fitness</span><span class="f-chevron" aria-hidden="true">&#9662;</span></button>
-    <div class="f-dropdown" id="f-dropdown">
+      <button class="tab" role="tab" id="tab-fitness" aria-controls="panel-fitness f-dropdown" aria-selected="true" aria-expanded="false" title="Click F Fitness to drop down the intro below it"><span class="letter-chip" aria-hidden="true">F</span><span>Fitness</span><span class="f-chevron" aria-hidden="true">&#9662;</span></button>
+    <div class="f-dropdown collapsed" id="f-dropdown" inert>
     <div class="f-dropdown-inner">
     <div class="rail-intro">
       <p class="motto">Your journey to a healthier you starts here.</p>
@@ -1017,7 +1017,7 @@ My one focus for next week: ___________________________</pre></div>
 
       /* FULLPROOF rail: all 9 tabs are ALWAYS visible, spelling FULLPROOF.
          Clicking F Fitness toggles ONLY the intro block dropping down under F
-         (default open on load) and shows the Fitness panel. Clicking any tab
+         (default pulled up; click F to drop it down) and shows the Fitness panel. Clicking any tab
          drops its content down in the main area and takes you to it.
          Non-F tabs never force the intro open or closed. */
       var fitnessTab = document.getElementById("tab-fitness");
